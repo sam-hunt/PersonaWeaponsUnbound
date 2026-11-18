@@ -13,7 +13,11 @@ namespace PersonaWeaponsUnbound
             var report = new InitDiagnostics();
 
             var harmony = new Harmony("shunter.personaweaponsunbound");
-            report.Time("Harmony patching", () => harmony.PatchAll());
+            // The assembly is named through a type of ours: Harmony 3 obsoletes the
+            // parameterless PatchAll(), whose caller detection can fail after inlining or
+            // tail calls, and Assembly.GetExecutingAssembly() has returned Harmony's own
+            // assembly from a constructor another mod patched (HarmonyRimWorld #52).
+            report.Time("Harmony patching", () => harmony.PatchAll(typeof(ModInitializer).Assembly));
 
             // Def-derived caches and def-mutating settings live in
             // PWU_Startup.Run, which must fire once per play-data LOAD (a
