@@ -119,6 +119,7 @@ Forked from [Unique Weapons Unbound](https://github.com/sam-hunt/UniqueWeaponsUn
 
 **Special Thanks**:
 
+- Hero art by [IcingWithCheeseCake](https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100)
 - [Ludeon Studios](https://ludeon.com) for RimWorld and modding API
 - [The RimWorld modding community](https://steamcommunity.com/app/294100/workshop/) for inspiration and working examples
 - [Claude Code](https://claude.com/claude-code) for `monodis`, `ilspycmd` and C#

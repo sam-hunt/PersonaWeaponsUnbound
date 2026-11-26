@@ -90,4 +90,4 @@ A: 一部の定型コードと大半のローカライズに使用していま�
 [h2]リンク[/h2]
 [url=https://github.com/sam-hunt/PersonaWeaponsUnbound]GitHub[/url] - ソースコード,バグ報告,機能リクエスト
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] - Odysseyのユニークな武器向けの姉妹MOD
-メインイラスト: [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcyWithCheeseCake[/url]
+メインイラスト: [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]

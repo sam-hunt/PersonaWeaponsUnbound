@@ -90,4 +90,4 @@ R: Parte del código repetitivo y la mayoría de las traducciones. Soy ingeniero
 [h2]Enlaces[/h2]
 [url=https://github.com/sam-hunt/PersonaWeaponsUnbound]GitHub[/url]: código fuente, informes de errores y peticiones de funciones
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url]: el mod hermano para las armas únicas de Odyssey
-Ilustración principal por [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcyWithCheeseCake[/url]
+Ilustración principal por [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]

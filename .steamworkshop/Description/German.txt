@@ -90,4 +90,4 @@ A: Ein Teil des Routinecodes und die meisten Übersetzungen. Ich bin von Beruf S
 [h2]Links[/h2]
 [url=https://github.com/sam-hunt/PersonaWeaponsUnbound]GitHub[/url]: Quellcode, Fehlerberichte und Funktionswünsche
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url]: der Schwestermod für Odysseys einzigartige Waffen
-Titelbild von [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcyWithCheeseCake[/url]
+Titelbild von [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]
