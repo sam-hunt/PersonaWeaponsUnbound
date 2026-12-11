@@ -54,10 +54,10 @@ Un único proyecto de investigación de ultratecnología, "personalización de a
 [*]Requiere el DLC Royalty
 [*]Seguro de añadir a partidas guardadas ya existentes
 [*]Seguro de quitar de las partidas guardadas (solo mostrará errores en rojo que se pueden ignorar sin problema)
-[*]Coexiste sin problemas con Unique Weapons Unbound (el mod hermano de este para las armas únicas de Odyssey): usan identificadores distintos y filtros de características complementarios, así que ambos pueden funcionar juntos
+[*]Coexiste sin problemas con [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (el mod hermano de este para las armas únicas de Odyssey): usan identificadores distintos y filtros de características complementarios, así que ambos pueden funcionar juntos
 [*]Compatible de forma automática con la mayoría de los mods que añaden nuevas armas vinculadas o nuevas características, como [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. No usa referencias fijas a defs
 [*]Las mesas de trabajo de otros mods que heredan las recetas de la mesa de ensamblaje (RecipeInheritanceExtension de VEF, como la mesa de ensamblaje compacta de VFE) se detectan automáticamente
-[*]Funciona con CE, PUAH e Ideology, y se integra con [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
+[*]Funciona con [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url] e Ideology, y se integra con [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
 [/list]
 
 [hr][/hr]

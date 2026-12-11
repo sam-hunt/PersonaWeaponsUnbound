@@ -54,10 +54,10 @@
 [*]需要皇权DLC
 [*]可安全添加到现有存档
 [*]可安全从存档中移除（仅会出现可以忽略的红色报错信息）
-[*]可与Unique Weapons Unbound（本模组面向奥德赛特化武器的姊妹模组）完全共存：两者的标识符互不重叠，特性过滤逻辑也彼此互补，因此可以同时启用
+[*]可与[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url]（本模组面向奥德赛特化武器的姊妹模组）完全共存：两者的标识符互不重叠，特性过滤逻辑也彼此互补，因此可以同时启用
 [*]可自动兼容大多数添加新人格武器或人格特性的模组，例如[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]。不依赖任何硬编码的def引用
 [*]继承精密装配台配方的模组工作台（通过VEF的RecipeInheritanceExtension实现，例如VFE的紧凑型精密装配台）会被自动识别
-[*]兼容CE、PUAH、文化DLC，并与[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]相互整合
+[*]兼容[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url]、文化DLC，并与[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]相互整合
 [/list]
 
 [hr][/hr]

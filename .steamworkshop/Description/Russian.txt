@@ -54,10 +54,10 @@
 [*]Требуется дополнение Royalty
 [*]Безопасно добавлять в начатые сохранения
 [*]Безопасно удалять из сохранений (только неопасные красные ошибки)
-[*]Уживается с Unique Weapons Unbound (родственный мод, оружие Odyssey): раздельные идентификаторы и фильтры черт
+[*]Уживается с [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (родственный мод, оружие Odyssey): раздельные идентификаторы и фильтры черт
 [*]Совместим с модами на оружие с личностью и черты синхрооружия, например [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. Без жёстко прописанных defName
 [*]Модовые верстаки с рецептами станка (RecipeInheritanceExtension из VEF, например компактный станок VFE) определяются автоматически
-[*]Совместим с CE, PUAH, Ideology, интегрируется с [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
+[*]Совместим с [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology, интегрируется с [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
 [/list]
 
 [hr][/hr]

@@ -54,10 +54,10 @@ Ein einziges Ultratech-Forschungsprojekt, 'Personawaffen anpassen', schaltet all
 [*]Erfordert das Royalty-DLC
 [*]Kann sicher zu bestehenden Spielständen hinzugefügt werden
 [*]Kann sicher aus Spielständen entfernt werden (nur unbedenkliche rote Fehlermeldungen)
-[*]Funktioniert reibungslos neben Unique Weapons Unbound (dem Schwestermod dieses Mods für Odysseys einzigartige Waffen): getrennte Bezeichner und einander ergänzende Merkmalsfilter, sodass beide gemeinsam laufen können
+[*]Funktioniert reibungslos neben [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (dem Schwestermod dieses Mods für Odysseys einzigartige Waffen): getrennte Bezeichner und einander ergänzende Merkmalsfilter, sodass beide gemeinsam laufen können
 [*]Automatisch kompatibel mit den meisten Mods, die neue Personawaffen oder Merkmale hinzufügen, z. B. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. Keine hartcodierten Def-Verweise
 [*]Modifizierte Werkbänke, die Fabrikationstisch-Aufträge erben (VEFs RecipeInheritanceExtension, z. B. VFEs kompakter Fabrikationstisch), werden automatisch erkannt
-[*]Funktioniert mit CE, PUAH, Ideology, integriert sich mit [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
+[*]Funktioniert mit [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology, integriert sich mit [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
 [/list]
 
 [hr][/hr]

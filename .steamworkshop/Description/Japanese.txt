@@ -54,10 +54,10 @@
 [*]Royalty DLCが必要です
 [*]既存のセーブデータへの追加も安全です
 [*]セーブデータからの削除も安全です(赤いエラー表示は無視して問題ありません)
-[*]Unique Weapons Unbound(Odyssey姉妹MOD)とも共存可能です。識別子や特性フィルターが競合しないため両方導入できます
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url](Odyssey姉妹MOD)とも共存可能です。識別子や特性フィルターが競合しないため両方導入できます
 [*]新規ペルソナ武器や特性・特徴を追加するMOD(例: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url])の多くと自動互換です。defへのハードコード参照はありません
 [*]工作台レシピを継承するMOD製作業台(VEFのRecipeInheritanceExtension,例: VFEのコンパクト工作台)も自動検出します
-[*]CE,PUAH,Ideologyに対応しているほか,[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]とも統合します
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url],[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url],Ideologyに対応しているほか,[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]とも統合します
 [/list]
 
 [hr][/hr]

@@ -54,10 +54,10 @@
 [*]需要「皇權」DLC
 [*]可安全加入現有存檔
 [*]可安全從存檔中移除(只會出現可忽略的紅色錯誤)
-[*]與 Unique Weapons Unbound(本模組專為「漫遊」獨特武器打造的姊妹作)完全並存：識別碼互不重疊，特性篩選互補，兩者可同時執行
+[*]與 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url](本模組專為「漫遊」獨特武器打造的姊妹作)完全並存：識別碼互不重疊，特性篩選互補，兩者可同時執行
 [*]自動相容大多數新增羈絆武器或羈絆特性的模組，例如 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]。不含任何寫死的 def 參照
 [*]會自動偵測繼承精密製作桌配方的模組工作桌(VEF 的 RecipeInheritanceExtension，例如 VFE 的小型精密製作桌)
-[*]支援 CE、PUAH、「理念」，並整合 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
+[*]支援 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url]、「理念」，並整合 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
 [/list]
 
 [hr][/hr]

@@ -54,10 +54,10 @@
 [*]Royalty DLC 필요
 [*]기존 저장 파일에 추가해도 안전합니다
 [*]저장 파일에서 제거해도 안전합니다(무시해도 되는 빨간 오류만 발생합니다)
-[*]Unique Weapons Unbound(Odyssey 고유 무기용 자매 모드)와 깔끔하게 공존합니다. 식별자가 겹치지 않고 특성 필터도 상호 보완적이라 함께 사용할 수 있습니다
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url](Odyssey 고유 무기용 자매 모드)와 깔끔하게 공존합니다. 식별자가 겹치지 않고 특성 필터도 상호 보완적이라 함께 사용할 수 있습니다
 [*]결속 무기나 특성을 추가하는 대부분의 모드와 자동으로 호환됩니다(예: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]). 하드코딩된 def 참조가 없습니다
 [*]조립 작업대의 레시피를 상속하는 모드 작업대(VEF의 RecipeInheritanceExtension, 예: VFE의 소형 조립 작업대)는 자동으로 인식됩니다
-[*]CE, PUAH, Ideology와 함께 사용할 수 있으며, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]와 통합됩니다
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology와 함께 사용할 수 있으며, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]와 통합됩니다
 [/list]
 
 [hr][/hr]

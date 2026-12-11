@@ -54,10 +54,10 @@ Um único projeto de pesquisa ultratecnológico, personalização de armas perso
 [*]Requer o DLC Royalty
 [*]Seguro para adicionar a jogos salvos existentes
 [*]Seguro para remover de jogos salvos (apenas erros em vermelho que podem ser ignorados com segurança)
-[*]Coexiste perfeitamente com o Unique Weapons Unbound (o mod irmão deste para as armas únicas do Odyssey): identificadores distintos e filtros de traços complementares, permitindo rodar os dois juntos
+[*]Coexiste perfeitamente com o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (o mod irmão deste para as armas únicas do Odyssey): identificadores distintos e filtros de traços complementares, permitindo rodar os dois juntos
 [*]Compatível automaticamente com a maioria dos mods que adicionam novas armas persona ou traços de armas persona, por exemplo o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. Nenhuma referência fixa a defs
 [*]Bancadas de mods que herdam as receitas da bancada de fabricação (RecipeInheritanceExtension da VEF, por exemplo a bancada de fabricação compacta da VFE) são detectadas automaticamente
-[*]Funciona com CE, PUAH, Ideology, e se integra com o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
+[*]Funciona com [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology, e se integra com o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
 [/list]
 
 [hr][/hr]
