@@ -259,6 +259,8 @@
   <PWU_ExperimentalSuffix>（实验性）</PWU_ExperimentalSuffix>
   <!-- EN:  (requires restart) -->
   <PWU_RestartRequiredSuffix>（需要重启）</PWU_RestartRequiredSuffix>
+  <!-- EN:  (unavailable) -->
+  <PWU_UnavailableSuffix>（不可用）</PWU_UnavailableSuffix>
 
   <!-- Settings: Persona costs -->
   <!-- EN: First trait costs an AI persona core -->
@@ -307,6 +309,9 @@
   <PWU_TechprintCount>所需科研蓝图数量：{0}</PWU_TechprintCount>
   <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
   <PWU_TechprintCountDesc>在研究点数消耗之外，完成该研究还需要的“{0}”科研蓝图数量。设为0将完全移除科研蓝图要求，并使商人不再进货该蓝图。设置立即生效，无需重启。</PWU_TechprintCountDesc>
+  <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
+  <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
+  <PWU_TechprintCountUnavailableDesc>其他mod已将“{0}”科研蓝图从游戏中移除，因此该研究不再需要科研蓝图。</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>要求最低技能</PWU_SkillCheckEnable>
   <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->

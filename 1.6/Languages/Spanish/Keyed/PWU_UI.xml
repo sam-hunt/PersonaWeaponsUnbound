@@ -259,6 +259,8 @@
   <PWU_ExperimentalSuffix> (experimental)</PWU_ExperimentalSuffix>
   <!-- EN:  (requires restart) -->
   <PWU_RestartRequiredSuffix> (requiere reiniciar)</PWU_RestartRequiredSuffix>
+  <!-- EN:  (unavailable) -->
+  <PWU_UnavailableSuffix> (no disponible)</PWU_UnavailableSuffix>
 
   <!-- Settings: Persona costs -->
   <!-- EN: First trait costs an AI persona core -->
@@ -310,6 +312,9 @@
   <!-- {0} = bladelink customization (research label) -->
   <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
   <PWU_TechprintCountDesc>Número de tecnoplanos de "{0}" necesarios para completar la investigación, además de su coste en puntos de investigación. Ponerlo a 0 elimina por completo el requisito de tecnoplanos y hace que los comerciantes dejen de tenerlos en stock. Se aplica de inmediato, sin necesidad de reiniciar.</PWU_TechprintCountDesc>
+  <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
+  <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
+  <PWU_TechprintCountUnavailableDesc>Otro mod ha eliminado del juego el tecnoplano de "{0}", así que la investigación no exigirá ninguno.</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>Exigir habilidad mínima</PWU_SkillCheckEnable>
   <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
