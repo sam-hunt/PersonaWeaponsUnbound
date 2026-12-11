@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Smaller download: the shipped XML no longer carries developer comments, and every image is recompressed without any change to the pixels
 
+### Fixed
+
+- Traders no longer arrive with empty stock when another mod removes techprints. The techprint setting locks at 0 in that case.
+
 ## [1.4.2] - 2026-10-18
 
 ### Changed

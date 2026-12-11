@@ -176,12 +176,36 @@ namespace PersonaWeaponsUnbound
 
             listing.Gap();
 
-            string techprintLabel = "PWU_TechprintCount".Translate(Settings.techprintCount);
-            if (Settings.techprintCount == 1)
-                techprintLabel += "PWU_DefaultSuffix".Translate();
-            listing.Label(techprintLabel, tooltip: "PWU_TechprintCountDesc".Translate(
-                PWU_ResearchDefOf.PWU_BladelinkCustomization.label));
-            Settings.techprintCount = Mathf.RoundToInt(listing.Slider(Settings.techprintCount, 0f, 3f));
+            if (PWU_ResearchDefOf.TechprintAvailable)
+            {
+                string techprintLabel = "PWU_TechprintCount".Translate(Settings.techprintCount);
+                if (Settings.techprintCount == 1)
+                    techprintLabel += "PWU_DefaultSuffix".Translate();
+                listing.Label(techprintLabel, tooltip: "PWU_TechprintCountDesc".Translate(
+                    PWU_ResearchDefOf.PWU_BladelinkCustomization.label));
+                Settings.techprintCount = Mathf.RoundToInt(listing.Slider(Settings.techprintCount, 0f, 3f));
+            }
+            else
+            {
+                // The game has no techprint item for the project this load
+                // (another mod removed it or zeroed techprint counts), so the
+                // def is held at 0 (PWU_ResearchDefOf.ApplyTechprintCount) and
+                // the row shows that forced 0, grey and inert. The stored
+                // count is left alone and comes back once the item does. No
+                // restart suffix: the item only returns with a mod list
+                // change, which restarts the game anyway.
+                Color prevTechprintColor = GUI.color;
+                GUI.color = Color.gray;
+                listing.Label(
+                    "PWU_TechprintCount".Translate(0) + "PWU_UnavailableSuffix".Translate(),
+                    tooltip: "PWU_TechprintCountUnavailableDesc".Translate(
+                        PWU_ResearchDefOf.PWU_BladelinkCustomization.label));
+                // Widgets directly, result discarded: Listing_Standard.Slider
+                // is the same rect and gap.
+                Widgets.HorizontalSlider(listing.GetRect(22f), 0f, 0f, 3f);
+                listing.Gap(listing.verticalSpacing);
+                GUI.color = prevTechprintColor;
+            }
 
             listing.Gap();
 

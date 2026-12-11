@@ -148,6 +148,7 @@
   <PWU_VanillaSuffix> (vanilla)</PWU_VanillaSuffix>
   <PWU_ExperimentalSuffix> (experimental)</PWU_ExperimentalSuffix>
   <PWU_RestartRequiredSuffix> (requires restart)</PWU_RestartRequiredSuffix>
+  <PWU_UnavailableSuffix> (unavailable)</PWU_UnavailableSuffix>
 
   <!-- Settings: Persona costs -->
   <PWU_FirstTraitCostsPersonaCore>First trait costs an AI persona core</PWU_FirstTraitCostsPersonaCore>
@@ -180,6 +181,8 @@
   <PWU_TechprintCount>Techprints required: {0}</PWU_TechprintCount>
   <!-- {0} = bladelink customization (research label) -->
   <PWU_TechprintCountDesc>Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed.</PWU_TechprintCountDesc>
+  <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
+  <PWU_TechprintCountUnavailableDesc>Another mod has removed the {0} techprint from the game, so the research will not require one.</PWU_TechprintCountUnavailableDesc>
   <PWU_SkillCheckEnable>Require minimum skill</PWU_SkillCheckEnable>
   <PWU_SkillCheckEnableDesc>Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below.</PWU_SkillCheckEnableDesc>
   <PWU_SkillCheckSubject>Skill check applies to</PWU_SkillCheckSubject>

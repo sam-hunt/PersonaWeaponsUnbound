@@ -77,7 +77,7 @@ A single ultratech research project: **Bladelink Customization** (`PWU_Bladelink
 | Cost         | 4000                                    |
 | Techprint    | 1 × Empire-sourced (market value 2000)  |
 
-The required techprint count is a mod setting (0–3, default 1), applied live to the def — 0 removes the requirement entirely. The research also gates the crafting recipes below.
+The required techprint count is a mod setting (0–3, default 1), applied live to the def — 0 removes the requirement entirely. The count is only applied while the game has a techprint item for the project: when another mod zeroes techprint counts or removes the item, the def is held at 0 and the setting row locks, since a count without an item makes every techprint-stocking trader generate empty. The research also gates the crafting recipes below.
 
 ---
 
