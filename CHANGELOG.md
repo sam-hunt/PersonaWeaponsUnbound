@@ -7,15 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Entries are short one-liners ready to paste as Steam Workshop change notes: what changed for the player, no rationale, no def names, no sub-bullets. -->
 
-## [Unreleased]
+## [1.4.3] - 2026-12-11
 
 ### Changed
 
-- Smaller download: the shipped XML no longer carries developer comments, and every image is recompressed without any change to the pixels
+- Smaller download, with no change to content or visuals.
 
 ### Fixed
 
-- Traders no longer arrive with empty stock when another mod removes techprints. The techprint setting locks at 0 in that case.
+- Traders no longer arrive with empty stock when another mod removes techprints.
 
 ## [1.4.2] - 2026-10-18
 
@@ -118,6 +118,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - VEF recipe-inheritance benches (e.g. VFE's compact fabrication bench) are recognized as customization benches automatically
 - Deep Vanilla Persona Weapons Expanded / Vanilla Expanded Framework integration: preserves composed weapon skins across persona conversion and dialog previews, adds a Texture tab to PWU's customization dialog for editing appearance parts directly (suppressing VEF's redundant float-menu entry), and links cross-mod persona weapons to their base by reused art when defName conventions don't match
 
+[1.4.3]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.4.3
 [1.4.2]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.4.2
 [1.4.1]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.4.1
 [1.4.0]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.4.0
