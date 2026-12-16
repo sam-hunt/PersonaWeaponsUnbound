@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Entries are short one-liners ready to paste as Steam Workshop change notes: what changed for the player, no rationale, no def names, no sub-bullets. -->
 
+## [Unreleased]
+
+### Changed
+
+- Customization dialog buttons now use the game's own translations.
+
+### Fixed
+
+- Confirm stays disabled until something has actually changed.
+- Weapons in outfit stands, transporters and other containers you own now count as discovered.
+- Resetting a relic's customization no longer changes the name shown.
+
 ## [1.4.3] - 2026-12-11
 
 ### Changed
