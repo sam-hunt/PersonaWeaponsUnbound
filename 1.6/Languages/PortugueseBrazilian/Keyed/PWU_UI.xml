@@ -40,16 +40,6 @@
   <!-- EN: base variant upgrades disabled -->
   <PWU_DevDefConversionDisabled>melhorias da variante base desativadas</PWU_DevDefConversionDisabled>
 
-  <!-- Dialog: Buttons -->
-  <!-- EN: Cancel -->
-  <PWU_Cancel>Cancelar</PWU_Cancel>
-  <!-- EN: Reset -->
-  <PWU_Reset>Redefinir</PWU_Reset>
-  <!-- EN: Confirm -->
-  <PWU_Confirm>Aceitar</PWU_Confirm>
-  <!-- EN: Randomize -->
-  <PWU_Randomize>Aleatorizar</PWU_Randomize>
-
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
   <PWU_TabTraits>Traços</PWU_TabTraits>
@@ -115,8 +105,6 @@
   <PWU_ConflictsWith>Conflita com {0}</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>Não pode ser o único traço</PWU_CannotBeOnlyTrait>
-  <!-- EN: {0} cannot be the only trait -->
-  <PWU_TraitCannotBeOnlyTrait>{0} não pode ser o único traço</PWU_TraitCannotBeOnlyTrait>
   <!-- EN: Must disarm from hostile -->
   <PWU_OnlyOnHostiles>Somente ao desarmar um hostil</PWU_OnlyOnHostiles>
   <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->

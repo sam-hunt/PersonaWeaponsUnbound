@@ -40,16 +40,6 @@
   <!-- EN: base variant upgrades disabled -->
   <PWU_DevDefConversionDisabled>기본 형태 업그레이드 비활성화됨</PWU_DevDefConversionDisabled>
 
-  <!-- Dialog: Buttons -->
-  <!-- EN: Cancel -->
-  <PWU_Cancel>취소</PWU_Cancel>
-  <!-- EN: Reset -->
-  <PWU_Reset>초기화</PWU_Reset>
-  <!-- EN: Confirm -->
-  <PWU_Confirm>확인</PWU_Confirm>
-  <!-- EN: Randomize -->
-  <PWU_Randomize>섞기</PWU_Randomize>
-
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
   <PWU_TabTraits>무기 특성</PWU_TabTraits>
@@ -115,8 +105,6 @@
   <PWU_ConflictsWith>'{0}'(와)과 충돌</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>단독 특성이 될 수 없음</PWU_CannotBeOnlyTrait>
-  <!-- EN: {0} cannot be the only trait -->
-  <PWU_TraitCannotBeOnlyTrait>'{0}'(은)는 단독 특성이 될 수 없습니다</PWU_TraitCannotBeOnlyTrait>
   <!-- EN: Must disarm from hostile -->
   <PWU_OnlyOnHostiles>적에게서 무장 해제해야 함</PWU_OnlyOnHostiles>
   <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->

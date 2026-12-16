@@ -40,16 +40,6 @@
   <!-- EN: base variant upgrades disabled -->
   <PWU_DevDefConversionDisabled>基础形态升级已禁用</PWU_DevDefConversionDisabled>
 
-  <!-- Dialog: Buttons -->
-  <!-- EN: Cancel -->
-  <PWU_Cancel>取消</PWU_Cancel>
-  <!-- EN: Reset -->
-  <PWU_Reset>重设</PWU_Reset>
-  <!-- EN: Confirm -->
-  <PWU_Confirm>确定</PWU_Confirm>
-  <!-- EN: Randomize -->
-  <PWU_Randomize>随机</PWU_Randomize>
-
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
   <PWU_TabTraits>特性</PWU_TabTraits>
@@ -115,8 +105,6 @@
   <PWU_ConflictsWith>与“{0}”冲突</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>不能作为唯一特性</PWU_CannotBeOnlyTrait>
-  <!-- EN: {0} cannot be the only trait -->
-  <PWU_TraitCannotBeOnlyTrait>“{0}”不能作为唯一特性</PWU_TraitCannotBeOnlyTrait>
   <!-- EN: Must disarm from hostile -->
   <PWU_OnlyOnHostiles>须从敌人手中缴获</PWU_OnlyOnHostiles>
   <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->

@@ -112,7 +112,7 @@ namespace PersonaWeaponsUnbound
                 buttonY,
                 ButtonSize.x,
                 ButtonSize.y);
-            if (Widgets.ButtonText(cancelRect, "PWU_Cancel".Translate()))
+            if (Widgets.ButtonText(cancelRect, "Cancel".Translate()))
             {
                 Close();
             }
@@ -125,7 +125,7 @@ namespace PersonaWeaponsUnbound
                 ButtonSize.y);
             if (HasChanges)
             {
-                if (Widgets.ButtonText(resetRect, "PWU_Reset".Translate()))
+                if (Widgets.ButtonText(resetRect, "Reset".Translate()))
                 {
                     ResetToOriginal();
                 }
@@ -134,7 +134,7 @@ namespace PersonaWeaponsUnbound
             {
                 Color prevColor = GUI.color;
                 GUI.color = Color.gray;
-                Widgets.ButtonText(resetRect, "PWU_Reset".Translate());
+                Widgets.ButtonText(resetRect, "Reset".Translate());
                 GUI.color = prevColor;
             }
 
@@ -159,7 +159,7 @@ namespace PersonaWeaponsUnbound
 
             if (canConfirm)
             {
-                if (Widgets.ButtonText(confirmRect, "PWU_Confirm".Translate()))
+                if (Widgets.ButtonText(confirmRect, "Confirm".Translate()))
                 {
                     // Reverting a BONDED persona weapon to base severs its bond
                     // (UnCode runs during conversion) — confirm first (spec D5/§9).
@@ -184,7 +184,7 @@ namespace PersonaWeaponsUnbound
             {
                 Color prevColor = GUI.color;
                 GUI.color = Color.gray;
-                Widgets.ButtonText(confirmRect, "PWU_Confirm".Translate());
+                Widgets.ButtonText(confirmRect, "Confirm".Translate());
                 GUI.color = prevColor;
 
                 if (insufficientForConfirm)

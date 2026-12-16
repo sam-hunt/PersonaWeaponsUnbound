@@ -24,12 +24,6 @@
   <PWU_DevNoPersonaVariant>no persona variant</PWU_DevNoPersonaVariant>
   <PWU_DevDefConversionDisabled>base variant upgrades disabled</PWU_DevDefConversionDisabled>
 
-  <!-- Dialog: Buttons -->
-  <PWU_Cancel>Cancel</PWU_Cancel>
-  <PWU_Reset>Reset</PWU_Reset>
-  <PWU_Confirm>Confirm</PWU_Confirm>
-  <PWU_Randomize>Randomize</PWU_Randomize>
-
   <!-- Dialog: Tabs -->
   <PWU_TabTraits>Traits</PWU_TabTraits>
   <PWU_TabMemory>Memory</PWU_TabMemory>
@@ -67,7 +61,6 @@
   <PWU_MaxTraitsReached>Maximum traits reached</PWU_MaxTraitsReached>
   <PWU_ConflictsWith>Conflicts with {0}</PWU_ConflictsWith>
   <PWU_CannotBeOnlyTrait>Cannot be the only trait</PWU_CannotBeOnlyTrait>
-  <PWU_TraitCannotBeOnlyTrait>{0} cannot be the only trait</PWU_TraitCannotBeOnlyTrait>
   <PWU_OnlyOnHostiles>Must disarm from hostile</PWU_OnlyOnHostiles>
   <PWU_LastTraitSourceWarning>Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons.</PWU_LastTraitSourceWarning>
   <PWU_NeverBondSeversBond>Adding this trait makes the weapon free-wielding, severing its bond with {0}.</PWU_NeverBondSeversBond>

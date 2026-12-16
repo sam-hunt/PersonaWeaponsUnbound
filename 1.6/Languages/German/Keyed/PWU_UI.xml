@@ -40,16 +40,6 @@
   <!-- EN: base variant upgrades disabled -->
   <PWU_DevDefConversionDisabled>Aufwertung von Basisvarianten deaktiviert</PWU_DevDefConversionDisabled>
 
-  <!-- Dialog: Buttons -->
-  <!-- EN: Cancel -->
-  <PWU_Cancel>Abbrechen</PWU_Cancel>
-  <!-- EN: Reset -->
-  <PWU_Reset>Zurücksetzen</PWU_Reset>
-  <!-- EN: Confirm -->
-  <PWU_Confirm>Bestätigen</PWU_Confirm>
-  <!-- EN: Randomize -->
-  <PWU_Randomize>Zufällig</PWU_Randomize>
-
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
   <PWU_TabTraits>Merkmale</PWU_TabTraits>
@@ -115,8 +105,6 @@
   <PWU_ConflictsWith>Konflikt mit '{0}'</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>Kann nicht das einzige Merkmal sein</PWU_CannotBeOnlyTrait>
-  <!-- EN: {0} cannot be the only trait -->
-  <PWU_TraitCannotBeOnlyTrait>'{0}' kann nicht das einzige Merkmal sein</PWU_TraitCannotBeOnlyTrait>
   <!-- EN: Must disarm from hostile -->
   <PWU_OnlyOnHostiles>Muss einem Feind abgenommen werden</PWU_OnlyOnHostiles>
   <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->

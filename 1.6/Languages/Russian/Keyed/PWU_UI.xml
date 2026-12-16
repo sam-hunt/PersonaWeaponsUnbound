@@ -40,16 +40,6 @@
   <!-- EN: base variant upgrades disabled -->
   <PWU_DevDefConversionDisabled>преобразование базового варианта отключено</PWU_DevDefConversionDisabled>
 
-  <!-- Dialog: Buttons -->
-  <!-- EN: Cancel -->
-  <PWU_Cancel>Отменить</PWU_Cancel>
-  <!-- EN: Reset -->
-  <PWU_Reset>Сбросить</PWU_Reset>
-  <!-- EN: Confirm -->
-  <PWU_Confirm>Подтвердить</PWU_Confirm>
-  <!-- EN: Randomize -->
-  <PWU_Randomize>Случайно</PWU_Randomize>
-
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
   <PWU_TabTraits>Черты</PWU_TabTraits>
@@ -115,8 +105,6 @@
   <PWU_ConflictsWith>Конфликтует с {0}</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>Не может быть единственной чертой</PWU_CannotBeOnlyTrait>
-  <!-- EN: {0} cannot be the only trait -->
-  <PWU_TraitCannotBeOnlyTrait>{0} не может быть единственной чертой</PWU_TraitCannotBeOnlyTrait>
   <!-- EN: Must disarm from hostile -->
   <PWU_OnlyOnHostiles>Должна быть отобрана у враждебного</PWU_OnlyOnHostiles>
   <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
