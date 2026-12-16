@@ -20,8 +20,7 @@ Scanned 2026-12-16 up to UWU `10ea930`. Hashes are UWU commits. Not applicable: 
 
 ## Workshop
 
-- **English Workshop page wording** (UWU `ede8bd0`): `.steamworkshop/Description/English.txt` still says "AI persona core" and "sole-trait restrictions" where the game text now says persona core and lone trait. Reword it, then carry the change into the nine translated pages.
-- **Japanese Workshop page punctuation:** `.steamworkshop/Description/Japanese.txt` ends sentences with `。` where the rest of the family follows vanilla ja's ASCII `.` and `,` (`l10n/languages/Japanese.md`); convert it in a clean session
+- **The English page does not mention the Memory tab or the Texture tab** (found 2026-12-16): the bond and kill memory wipes and the Vanilla Persona Weapons Expanded restyle appear only as "cosmetic change" in one FAQ answer. Add a section, then carry it into the nine translated pages, watching the 7700 byte budget (Russian has about 70 bytes left).
 
 ## Features
 
@@ -32,8 +31,4 @@ Scanned 2026-12-16 up to UWU `10ea930`. Hashes are UWU commits. Not applicable: 
 
 Left over from the 2026-12-16 update pass, each outside that pass's key list.
 
-- **Simplified Chinese says 定制 for customize** throughout, where `l10n/languages/ChineseSimplified.md` asks for 自定义. The research label 智能人格定制 is a recorded coinage, so decide whether the rule or the glossary gives way before touching the labels.
-- **Japanese and Simplified Chinese surcharge threshold label** (`PWU_TraitChangeQualitySurchargeThreshold`) reads as the quality the surcharge starts at. The threshold is the highest quality that pays none, as the tooltip now says.
-- **Japanese quote styles are mixed**: the new strings quote UI elements with ASCII quotes per `l10n/languages/Japanese.md`, and `PWU_NoTraitsAfterHideNegative` still uses 「」.
-- **German Sweep mode is Sammelgang here and Sammelnd in UWU.** Pick one for the family.
 - **Family colour table**: add Vanilla Expanded Framework (`ColorLibrary.Orange`) and Vanilla Persona Weapons Expanded (`ColorLibrary.Turquoise`), picked 2026-12-16, to `~/dev/RimworldModTemplate/Source/1.7/Settings/CLAUDE.md`.
