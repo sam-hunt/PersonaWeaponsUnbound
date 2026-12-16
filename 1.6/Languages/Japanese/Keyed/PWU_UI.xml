@@ -118,7 +118,7 @@
   <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
   <PWU_NoTraitsDiscovered>利用できる特性・特徴がまだありません.\n\n落日の帝国の貿易商,クエスト,レリック,敵対者からペルソナ武器を見つけると,その特性・特徴が解放されます.</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
-  <PWU_NoTraitsAfterHideNegative>この武器に利用できる特性・特徴は全てマイナスのものです.表示するには,下の「マイナスの特性・特徴を隠す」を解除してください.</PWU_NoTraitsAfterHideNegative>
+  <PWU_NoTraitsAfterHideNegative>この武器に利用できる特性・特徴は全てマイナスのものです.表示するには,下の"マイナスの特性・特徴を隠す"を解除してください.</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <PWU_NoTraitsAvailable>この武器に対応する特性・特徴がありません.</PWU_NoTraitsAvailable>
 

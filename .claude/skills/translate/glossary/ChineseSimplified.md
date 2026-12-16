@@ -17,9 +17,11 @@ the style reference for any zh naming-grammar work here.
 **"Bladelink" has no standalone zh rendering anywhere in vanilla.** Vanilla
 zh marks bladelink weapons with the Δ' label prefix and calls the mind 智能
 人格 in prose; the `Bladelink*` keyed strings sidestep the term entirely
-(这把武器…). So `PWU_BladelinkCustomization.label` is a coinage: 智能人格定制,
+(这把武器…). So `PWU_BladelinkCustomization.label` is a coinage: 智能人格自定义,
 chosen to match vanilla's terse research-label style (人工代谢, 枪械联控器)
-while staying grounded in 智能人格. Flagged for native review in the
+while staying grounded in 智能人格, with 自定义 as a trailing noun like the
+common game term 角色自定义 (changed 2026-12-16 from 智能人格定制, when the
+family's 自定义 rule was applied to this mod). Flagged for native review in the
 2026-07-28 commit — do not silently "correct" it toward a literal 刃链/剑链
 rendering without a native speaker's call.
 
@@ -41,9 +43,10 @@ counterpart).
 | wielder | 使用者 | | Royalty `SpeedBoost` desc |
 | freewielder (trait label) | 自由 | 自由持有 | Royalty `NeverBond.label` — quote it as “自由”特性 when naming it |
 | stopping power / burst count / burst speed | 抑止能力 / 连射次数 / 射速 | | Core `StoppingPower`, `BurstShotCount`, `BurstShotFireRate` |
-| bladelink customization (this mod's research) | 智能人格定制 | | **Coined** — see above |
+| bladelink customization (this mod's research) | 智能人格自定义 | 智能人格定制 | **Coined**, native review pending — see above |
 | hacking (VSE expertise fallback label) | 黑客技术 | | **Coined**: VSE zh label unverified; plain noun for mid-sentence use before 专精 |
 | Intellectual (skill) | 智识 | 智力 | Core `Intellectual.skillLabel` |
+| customize | 自定义 | 定制 | Core `CustomizeIdeoligion`; family rule in `l10n/languages/ChineseSimplified.md`; changed 2026-12-16 from 定制. 定制 stays where it means custom-made, as in Odyssey's 配有定制部件: the Workshop page's 定制人格武器 for "bespoke persona weapon" |
 
 ## Landmine — ShipComputerCore research prerequisite
 
@@ -63,7 +66,7 @@ is mod-specific and lives here.)
 Royalty zh's prose term for persona weapons (`Royalty.description`:
 "挥舞具有独特特性的人格武器"), the searchable anchor since the Δ' label prefix
 is not prose-usable. 解放 renders "Unbound" without colliding with the mod's
-自由 (freewielder) or 定制 (customize) vocabulary.
+自由 (freewielder) or 自定义 (customize) vocabulary.
 
 Workshop-description-only notes from this pass: vanilla zh localizes the DLC
 brand names, so the description uses 皇权 / 奥德赛 / 文化 (unlike the other 7

@@ -131,7 +131,9 @@ vocabulary (bladelink weapons literally bond to a wielder).
   the engine capitalizes. The weapon label stays in single quotes
   (`passt '{0}' an.`), as in the `Anpassung von '{0}' unterbrochen` frame,
   which differs from UWU's unquoted form.
-- The haul planner Sweep mode is `Sammelgang` here (UWU says `Sammelnd`);
-  the Sweep and Thorough tooltips cite the label, so they follow this file.
+- The haul planner Sweep mode is `Sammelgang`, the family's word since
+  2026-12-16 (UWU said `Sammelnd` until then). A noun like the English
+  label, where a bare participle does not read as an option name or survive
+  being cited in the Sweep and Thorough tooltips (`Wie 'Sammelgang', ...`).
 - The settings frame is `Standard: {N}.` with `aktiviert` / `deaktiviert`,
   shared with UWU. "Workbench" is `Werkbank` here (UWU says `Arbeitsstation`).
