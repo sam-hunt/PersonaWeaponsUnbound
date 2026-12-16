@@ -1,7 +1,7 @@
 Armes intelligentes libérées
 
 [h1]À propos[/h1]
-Les commerçants impériaux et les quêtes ne vous donnent jamais la conscience que vous voulez. Vous pouvez désormais combler cet écart : à l'atelier de fabrication, avec un verrouillage par schéma technique, des coûts en composants, et des paramètres d'équilibrage qui font que tout reste mérité.
+Les commerçants impériaux et les quêtes ne vous donnent jamais la conscience que vous voulez. Désormais, façonnez-la vous-même à l'atelier de fabrication : un schéma technique à obtenir, des coûts en composants et des paramètres d'équilibrage pour que chaque arme reste méritée.
 
 [hr][/hr]
 [h2]Personnalisation des traits[/h2]
@@ -9,11 +9,11 @@ Les commerçants impériaux et les quêtes ne vous donnent jamais la conscience 
 [*]Ajoutez et retirez des traits d'arme intelligente à l'atelier de fabrication
 [*]Convertissez une épée mono-moléculaire, une épée plasmique ou un marteau de Zeus de base en sa variante intelligente en lui ajoutant son premier trait, ce qui installe un noyau IA de personnalité
 [*]Retirez tous les traits pour ramener une arme intelligente à sa forme de base, ce qui rembourse le noyau
-[*]Validation complète du jeu de base : le nombre maximal de traits, les conflits d'étiquettes d'exclusion et les restrictions de trait unique sont tous appliqués
+[*]Toutes les règles du jeu de base sont appliquées : nombre maximal de traits, traits incompatibles et restrictions sur les traits seuls
 [/list]
 
 [h2]Coûts de reprogrammation[/h2]
-Les traits d'une arme intelligente sont des facettes de la personnalité de sa conscience, pas de simples pièces rapportées. Les modifier revient à reprogrammer de force la conscience à l'aide de composants avancés qui se consument dans le processus.
+Les traits d'une arme intelligente sont des facettes de la personnalité de sa conscience, pas de simples pièces rapportées. Les modifier revient à reprogrammer de force la conscience à l'aide de composants avancés, qui grillent au passage.
 [list]
 [*]Le premier trait ajouté ou le dernier trait retiré coûte ou rembourse exactement un noyau IA de personnalité
 [*]Tout autre changement coûte des composants avancés dans les deux sens, ajouts comme retraits : la reprogrammation est destructive, sans remboursement
@@ -23,14 +23,14 @@ Les traits d'une arme intelligente sont des facettes de la personnalité de sa c
 
 [h2]Renommer[/h2]
 [list]
-[*]Renommez la conscience avec le générateur de noms du jeu de base, ou saisissez le vôtre
-[*]Les noms des reliques idéologiques restent verrouillés et ne peuvent être modifiés qu'en réformant l'idéoligion, comme prévu
+[*]Renommez la conscience avec le générateur de noms du jeu de base, ou saisissez votre propre nom
+[*]Les noms des reliques d'Ideology restent verrouillés et ne peuvent être modifiés qu'en réformant l'idéoligion, comme le prévoit le jeu de base
 [/list]
 
 [h2]Trois façons de personnaliser[/h2]
 [list]
 [*][b]Bouton de commande de l'arme :[/b] sélectionnez une arme, cliquez sur « Personnaliser la conscience », puis choisissez un colon
-[*][b]Menu de l'établi :[/b] sélectionnez un colon et faites un clic droit sur un atelier de fabrication pour personnaliser les armes qu'il porte ou transporte
+[*][b]Menu de l'établi :[/b] sélectionnez un colon et faites un clic droit sur un atelier de fabrication pour personnaliser les armes que ce colon porte ou transporte
 [*][b]Menu de l'arme au sol :[/b] faites un clic droit sur une arme au sol pour envoyer un colon vers l'atelier de fabrication opérationnel le plus proche
 [/list]
 
@@ -38,14 +38,14 @@ Les traits d'une arme intelligente sont des facettes de la personnalité de sa c
 Un unique projet de recherche ultratech, « personnalisation des armes intelligentes », conditionne tout ce qui suit : il nécessite la recherche « fabrication avancée » et, par défaut, un schéma technique fourni par l'empire brisé.
 [list]
 [*]Les armes intelligentes sont ultratech ; leur personnalisation nécessite un atelier de fabrication (ou un équivalent reconnu par VEF)
-[*]Recettes de fabrication pour l'épée mono-moléculaire, l'épée plasmique et le marteau de Zeus de base, chacune activable individuellement. Fabriquez l'arme de base, puis installez un noyau de personnalité pour obtenir une arme intelligente entièrement conçue dans votre colonie
-[*]L'exigence de schémas techniques est un curseur appliqué en temps réel (0 à 3) ; le régler sur 0 supprime entièrement l'exigence, sans redémarrage
+[*]Recettes de fabrication pour l'épée mono-moléculaire, l'épée plasmique et le marteau de Zeus de base, chacune activable individuellement. Fabriquez l'arme de base, puis installez un noyau IA de personnalité pour obtenir une arme intelligente entièrement conçue dans votre colonie
+[*]Le nombre de schémas techniques requis se règle par un curseur (0 à 3) appliqué immédiatement ; le régler sur 0 supprime entièrement l'exigence, sans redémarrage
 [/list]
 
 [h2]Découverte optionnelle des traits[/h2]
 [list]
-[*]Limitez les traits disponibles à ceux observés sur des armes intelligentes détenues par la colonie, dans une caravane, ou portées par des hostiles. Aucun état persistant n'est sauvegardé
-[*]Les sources détenues par des hostiles apparaissent dans la liste, mais ne peuvent être ajoutées qu'une fois l'arme capturée
+[*]Limitez les traits disponibles à ceux observés sur des armes intelligentes détenues par la colonie, dans une caravane ou portées par des hostiles. Rien n'est ajouté à la sauvegarde
+[*]Les traits d'armes détenues par des hostiles apparaissent dans la liste, mais ne peuvent être ajoutés qu'une fois l'arme capturée
 [/list]
 
 [hr][/hr]
@@ -69,13 +69,13 @@ R : Oui. Ce mod s'appuie sur le système d'armes intelligentes de Royalty.
 R : Non. Ce mod ne concerne que Royalty. Pour les armes uniques d'Odyssey, voyez le mod frère Unique Weapons Unbound : les deux coexistent sans conflit.
 
 [b]Q : Pourquoi ne puis-je pas personnaliser [nom de l'arme] ?[/b]
-R : Seules les armes disposant d'un lien base/intelligente résoluble via le système d'armes intelligentes du jeu de base sont prises en charge. Les trois armes intelligentes du jeu de base (épée mono-moléculaire, épée plasmique, marteau de Zeus) fonctionnent d'emblée ; les armes intelligentes moddées fonctionnent automatiquement si elles utilisent CompBladelinkWeapon.
+R : Seules les armes dont la version de base et la version intelligente sont associées par le système d'armes intelligentes du jeu de base sont prises en charge. Les trois armes intelligentes du jeu de base (épée mono-moléculaire, épée plasmique, marteau de Zeus) fonctionnent d'emblée ; les armes intelligentes moddées fonctionnent automatiquement si elles utilisent CompBladelinkWeapon.
 
 [b]Q : Puis-je personnaliser des armes provenant d'autres mods ?[/b]
 R : Si le mod utilise le système CompBladelinkWeapon du jeu de base, ses armes intelligentes sont prises en charge automatiquement, avec leurs propres traits et générateurs de noms.
 
 [b]Q : Est-ce déséquilibré ?[/b]
-R : Cela dépend de vous. Les paramètres par défaut exigent de la recherche, un schéma technique, et des coûts en composants significatifs. Pour plus de difficulté, augmentez-les ; pour plus de facilité, réduisez-les ou ignorez la recherche entièrement. Votre colonie, vos règles.
+R : Cela dépend de vous. Les paramètres par défaut exigent de la recherche, un schéma technique et des coûts en composants significatifs. Pour plus de difficulté, augmentez les coûts en composants. Pour plus de facilité, réduisez-les ou ignorez la recherche entièrement. Votre colonie, vos règles.
 
 [b]Q : Puis-je interrompre une tâche de personnalisation sans risque ?[/b]
 R : Oui. Chaque changement de trait ou cosmétique est une tâche de fabrication distincte. Interrompre ne fait perdre aucune ressource ; le travail non terminé est simplement annulé.

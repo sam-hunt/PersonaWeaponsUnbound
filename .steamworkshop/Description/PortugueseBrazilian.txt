@@ -1,7 +1,7 @@
 Armas persona liberadas
 
 [h1]Sobre[/h1]
-Os comerciantes imperiais e as missões nunca lhe dão a persona que você quer. Agora você pode preencher essa lacuna: na bancada de fabricação, com controle por projetos técnicos, custos em componentes e configurações de equilíbrio que fazem tudo parecer merecido.
+Os comerciantes imperiais e as missões nunca lhe dão a persona que você quer. Agora você pode preencher essa lacuna na bancada de fabricação, com exigência de projetos técnicos, custos em componentes e configurações de equilíbrio que fazem tudo parecer merecido.
 
 [hr][/hr]
 [h2]Personalização de Traços[/h2]
@@ -9,14 +9,14 @@ Os comerciantes imperiais e as missões nunca lhe dão a persona que você quer.
 [*]Adicione e remova traços de armas persona na bancada de fabricação
 [*]Converta uma espada monomolecular, espada de plasma ou martelo de zeus base em sua variante persona ao adicionar seu primeiro traço, instalando um núcleo de personalidade IA
 [*]Remova todos os traços para reverter uma arma persona à sua forma base, reembolsando o núcleo
-[*]Validação completa do jogo original: o número máximo de traços, os conflitos de tags de exclusão e as restrições de traço único são todos aplicados
+[*]Validação completa do jogo original: o número máximo de traços, os conflitos de tags de exclusão e as restrições de traço isolado são todos aplicados
 [/list]
 
 [h2]Custos de Reprogramação[/h2]
 Os traços de armas persona são facetas da personalidade da persona, não peças adicionadas por fora. Alterá-los significa reprogramar à força a persona usando componentes avançados que se queimam no processo.
 [list]
 [*]O primeiro traço e o último traço custam ou reembolsam exatamente um núcleo de personalidade IA
-[*]Toda outra alteração custa componentes avançados nos dois sentidos: tanto adições quanto remoções. A reprogramação é destrutiva, não há reembolsos
+[*]Qualquer outra alteração custa componentes avançados nos dois sentidos, tanto em adições quanto em remoções. A reprogramação é destrutiva e não há reembolsos
 [*]A quantidade de componentes aumenta conforme a qualidade da arma acima de um limite configurável. A página de configurações mostra uma tabela de custos em tempo real
 [*]Pré-visualização do custo em tempo real antes de confirmar
 [/list]
@@ -24,7 +24,7 @@ Os traços de armas persona são facetas da personalidade da persona, não peça
 [h2]Renomear[/h2]
 [list]
 [*]Renomeie a persona usando o gerador de nomes de armas persona do jogo original, ou digite o nome que quiser
-[*]Nomes de relíquias de ideologia permanecem bloqueados e só podem ser alterados pela reforma da ideologia, como pretendido
+[*]Nomes de relíquias de ideologia permanecem bloqueados e só podem ser alterados pela reforma da ideologia, como no jogo original
 [/list]
 
 [h2]Três Formas de Personalizar[/h2]
@@ -44,8 +44,8 @@ Um único projeto de pesquisa ultratecnológico, personalização de armas perso
 
 [h2]Descoberta Opcional de Traços[/h2]
 [list]
-[*]Restrinja os traços disponíveis àqueles vistos em armas persona em posse da colônia, de uma caravana ou de hostis, sem estado persistente no jogo salvo
-[*]Fontes em posse de hostis aparecem na lista, mas não podem ser adicionadas até que a arma seja capturada
+[*]Restrinja os traços disponíveis àqueles vistos em armas persona em posse da colônia, de uma caravana ou de hostis, sem gravar nenhum dado extra no jogo salvo
+[*]Traços de armas em posse de hostis aparecem na lista, mas não podem ser adicionados até que a arma seja capturada
 [/list]
 
 [hr][/hr]
@@ -55,7 +55,7 @@ Um único projeto de pesquisa ultratecnológico, personalização de armas perso
 [*]Adicionar a jogos salvos existentes é seguro
 [*]Remover de jogos salvos é seguro (só erros em vermelho que podem ser ignorados)
 [*]Coexiste perfeitamente com o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (o mod irmão deste para as armas únicas do Odyssey): identificadores distintos e filtros de traços complementares, permitindo rodar os dois juntos
-[*]Compatível automaticamente com a maioria dos mods que adicionam novas armas persona ou traços de armas persona, por exemplo o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. Nenhuma referência fixa a defs
+[*]Compatível automaticamente com a maioria dos mods que adicionam novas armas persona ou traços de armas persona, por exemplo o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. Nenhuma arma ou traço fica fixado no código
 [*]Bancadas de mods que herdam as receitas da bancada de fabricação (RecipeInheritanceExtension da VEF, por exemplo a bancada de fabricação compacta da VFE) são detectadas automaticamente
 [*]Funciona com [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology, e se integra com o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
 [/list]
