@@ -143,12 +143,18 @@ research label)". The def is `ShipComputerCore`, and pt-BR renders it
 the defName through the tar every time — the coincidence is
 language-specific, not a general licence.
 
-**Kill tracker vs kill memory, and the haul planner.** English's "kill
-tracker" (toggle label) and "kill memory" (prose) split into **registro de
-mortes** and **memória de mortes** — pt-BR keeps the distinction like
-Spanish and French rather than collapsing it like German, because both read
-naturally against `PWU_TabMemory` = Memória. Haul planner modes are
-mod-coined with no vanilla anchor: **Sequencial / Varredura / Minucioso**.
+**Kill memory, and the haul planner.** English now says "kill memory" everywhere
+(it was "kill tracker" in the toggle and component-cost labels until 2026-12-16), and
+pt-BR renders it **memória de mortes** in all of them, matching `PWU_TabMemory` =
+Memória; "registro de mortes" is retired. Haul planner modes are mod-coined with no
+vanilla anchor: **Sequencial / Varredura / Minucioso**.
+
+**Settings tooltips close with `Padrão: {N}.`**, and `PWU_Enabled` / `PWU_Disabled`
+are **ativado / desativado**, the same words as the "Quando ativado ... Quando
+desativado" frame and UWU's. Core's `On`/`Off` (Ligado/Desligado) would clash with
+that frame. Skill labels injected into `{0}` are the lowercase `.label`
+(intelectual, fabricação), so write **em {0}**, never **de {0}** ("habilidade de
+intelectual" is wrong).
 
 ## Workshop title (2026-08-18, machine-assisted, pending native review)
 

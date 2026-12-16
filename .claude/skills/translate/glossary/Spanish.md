@@ -51,7 +51,7 @@ do not silently flip it either way.
 | mechanite | mecanita(s) | nanomáquina, mecanito | Core `FibrousMechanites`, Royalty monosword desc. Vanilla es is gender-inconsistent here ("las mecanitas" but also "mecanitas fibrosos"); PWU uses feminine, matching the dominant Royalty desc |
 | Crafting (the skill) | Fabricación | artesanía, manufactura | Core `Crafting.label` |
 | bill (work bill) | proyecto (add-bill menu: Añadir proyecto) | pedido, factura, encargo | Core `TabBills` = Proyectos, `AddBill` = Añadir proyecto. **Collides with "research project" (proyecto de investigación)** — keep the qualifier whenever both could be meant |
-| pawn | personaje | peón, muñeco | Core `Stat_Recipe_WorkSpeedStat_Desc` = "característica del personaje" |
+| pawn | personaje (only if English still says pawn; since 2026-12-16 English says colonist or person, so use colono / persona) | peón, muñeco | Core `Stat_Recipe_WorkSpeedStat_Desc` = "característica del personaje" |
 | Empire (faction) | imperio destrozado | imperio alone | Royalty `Empire.label` |
 | Empire traders | comerciantes imperiales | comerciantes del imperio | Royalty `Orbital_Empire.label` = comerciante imperial |
 | freewielder (trait label) | liberal | libre, sin vínculo | Royalty `NeverBond.label` — quote it as `"liberal"` when naming it |
@@ -92,11 +92,10 @@ enough to the English hint to be seductive, still not a literal match, and
 the noun is *IA* rather than *máquina*, which matters because es reuses IA
 for the weapon persona. Resolve the defName through the tar every time.
 
-**Kill tracker vs kill memory, and the haul planner.** English's "kill
-tracker" (toggle label) and "kill memory" (prose) split into **registro de
-muertes** and **memoria de muertes** respectively — es keeps the
-distinction rather than collapsing it the way German does, because both
-read naturally against `PWU_TabMemory` = Memoria. Haul planner modes are
+**Kill memory (2026-12-16).** English dropped "kill tracker" and now says "kill memory" in the
+Memory tab and the settings alike, so es uses one term, **memoria de muertes**, in `PWU_MemoryWipeKillTracker`
+("Borrar la memoria de muertes") and `PWU_WipeKillTrackerComponentCost` as well (the old
+"registro de muertes" is retired). Haul planner modes are
 mod-coined with no vanilla anchor: **Secuencial / Barrido / Exhaustivo**.
 
 ## Workshop title (2026-08-18, machine-assisted, pending native review)

@@ -49,12 +49,12 @@
   <PWU_TabTexture>外观</PWU_TabTexture>
 
   <!-- Dialog: Controls -->
-  <!-- EN: This weapon is an ideology relic. Its name can only be changed when forming or reforming an ideoligion. -->
-  <PWU_RelicNameTooltip>这件武器是文化形态的圣物。只有在创建或改革文化形态时才能修改它的名称。</PWU_RelicNameTooltip>
+  <!-- EN: This weapon is a relic. Its name can only be changed when forming or reforming the ideoligion. -->
+  <PWU_RelicNameTooltip>这件武器是圣物。只有在创建或改革文化时才能更改它的名称。</PWU_RelicNameTooltip>
   <!-- EN: Select at least one trait first -->
   <PWU_SelectTraitFirst>请先选择至少一项特性</PWU_SelectTraitFirst>
-  <!-- EN: Auto-regenerate name when traits change -->
-  <PWU_AutoRegenName>特性变更时自动重新生成名称</PWU_AutoRegenName>
+  <!-- EN: Rename automatically when traits change -->
+  <PWU_AutoRegenName>特性变更时自动重命名</PWU_AutoRegenName>
   <!-- EN: Hide negative traits -->
   <PWU_HideNegativeTraits>隐藏负面特性</PWU_HideNegativeTraits>
 
@@ -67,18 +67,18 @@
   <PWU_NetCost>净成本：</PWU_NetCost>
   <!-- EN: Free -->
   <PWU_CostFree>免费</PWU_CostFree>
-  <!-- EN: Missing resources -->
-  <PWU_MissingResources>缺少资源</PWU_MissingResources>
-  <!-- EN: Required materials are insufficient, forbidden, reserved by another pawn, or unreachable from this pawn's position. -->
-  <PWU_NotEnoughMaterials>所需材料不足、已被禁用、已被其他角色预留，或从该角色所在位置无法到达。</PWU_NotEnoughMaterials>
-  <!-- EN: Could not customize {0}: no viable haul plan. -->
-  <PWU_CouldNotStartPlanInfeasible>无法定制“{0}”：没有可行的搬运方案。</PWU_CouldNotStartPlanInfeasible>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2}. -->
-  <PWU_CouldNotStartReservationConflict>无法定制“{0}”：未能预留{1} x{2}。</PWU_CouldNotStartReservationConflict>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2} (held by {3}). -->
-  <PWU_CouldNotStartReservationConflictHeldBy>无法定制“{0}”：未能预留{1} x{2}（由{3}持有）。</PWU_CouldNotStartReservationConflictHeldBy>
-  <!-- EN: Could not customize {0}: internal error. See log. -->
-  <PWU_CouldNotStartInternalError>无法定制“{0}”：内部错误。详见日志。</PWU_CouldNotStartInternalError>
+  <!-- EN: Missing ingredients -->
+  <PWU_MissingResources>缺少原料</PWU_MissingResources>
+  <!-- EN: Some ingredients are missing, forbidden, reserved by someone else, or out of this colonist's reach. -->
+  <PWU_NotEnoughMaterials>部分原料缺失、已禁用、已被其他人预留，或该殖民者无法到达。</PWU_NotEnoughMaterials>
+  <!-- EN: Could not customize {0}: could not gather enough ingredients. -->
+  <PWU_CouldNotStartPlanInfeasible>无法定制“{0}”：无法凑齐足够的原料。</PWU_CouldNotStartPlanInfeasible>
+  <!-- EN: Could not customize {0}: {1} x{2} could not be reserved. -->
+  <PWU_CouldNotStartReservationConflict>无法定制“{0}”：无法预留{1} x{2}。</PWU_CouldNotStartReservationConflict>
+  <!-- EN: Could not customize {0}: {1} x{2} is reserved by {3}. -->
+  <PWU_CouldNotStartReservationConflictHeldBy>无法定制“{0}”：{1} x{2}已被{3}预留。</PWU_CouldNotStartReservationConflictHeldBy>
+  <!-- EN: Could not customize {0}: an error occurred. See error log for more information. -->
+  <PWU_CouldNotStartInternalError>无法定制“{0}”：发生了错误。查看错误日志以了解更多信息。</PWU_CouldNotStartInternalError>
 
   <!-- Trait tooltips -->
   <!-- EN: Effects: -->
@@ -87,7 +87,7 @@
   <PWU_DamageType>伤害类型</PWU_DamageType>
   <!-- EN: Extra damage -->
   <PWU_ExtraDamage>额外伤害</PWU_ExtraDamage>
-  <!-- EN: Burst speed -->
+  <!-- EN: Fire rate -->
   <PWU_BurstSpeed>射速</PWU_BurstSpeed>
   <!-- EN: Burst count -->
   <PWU_BurstCount>连射次数</PWU_BurstCount>
@@ -105,36 +105,36 @@
   <PWU_ConflictsWith>与“{0}”冲突</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>不能作为唯一特性</PWU_CannotBeOnlyTrait>
-  <!-- EN: Must disarm from hostile -->
-  <PWU_OnlyOnHostiles>须从敌人手中缴获</PWU_OnlyOnHostiles>
-  <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
-  <PWU_LastTraitSourceWarning>警告：这是你的武器中唯一带有该特性的一件。移除后，该特性将从你可应用于其他武器的特性池中消失。</PWU_LastTraitSourceWarning>
-  <!-- EN: Adding this trait makes the weapon free-wielding, severing its bond with {0}. -->
-  <PWU_NeverBondSeversBond>添加该特性后，武器将不再与任何人绑定，从而解除它与{0}的绑定。</PWU_NeverBondSeversBond>
-  <!-- EN: Reverting this weapon to its base form will sever its bond with {0}. Continue? -->
-  <PWU_BondSeveredWarning>将这件武器还原为基础形态会解除它与{0}的绑定。是否继续？</PWU_BondSeveredWarning>
+  <!-- EN: Only on weapons held by hostiles -->
+  <PWU_OnlyOnHostiles>仅限敌人持有的武器</PWU_OnlyOnHostiles>
+  <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
+  <PWU_LastTraitSourceWarning>警告：这是你唯一拥有该特性的武器。移除该特性后，在找到另一把带有它的武器之前，你将无法把它添加到其他武器上。</PWU_LastTraitSourceWarning>
+  <!-- EN: Adding this trait will sever the weapon's bond with {0}. -->
+  <PWU_NeverBondSeversBond>添加该特性会解除这件武器与{0}的绑定。</PWU_NeverBondSeversBond>
+  <!-- EN: Removing the persona from this weapon will sever its bond with {0}. Continue? -->
+  <PWU_BondSeveredWarning>移除这件武器的人格会解除它与{0}的绑定。是否继续？</PWU_BondSeveredWarning>
   <!-- EN: No traits match your search. -->
   <PWU_NoTraitsMatchSearch>没有符合搜索条件的特性。</PWU_NoTraitsMatchSearch>
-  <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
-  <PWU_NoTraitsDiscovered>暂无可用特性。\n\n通过破碎帝国商人、任务、圣物或敌人接触人格武器，\n即可解锁它们的特性以供定制。</PWU_NoTraitsDiscovered>
+  <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
+  <PWU_NoTraitsDiscovered>暂无可用特性。\n\n通过破碎帝国商人、任务、圣物或敌人找到人格武器，即可解锁它们的特性。</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>这件武器可用的特性全部为负面特性。请在下方取消勾选“隐藏负面特性”以查看它们。</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <PWU_NoTraitsAvailable>没有与这件武器兼容的特性。</PWU_NoTraitsAvailable>
 
   <!-- Dialog: Memory tab -->
-  <!-- EN: The weapon must host a persona before its memory can be wiped. -->
-  <PWU_MemoryRequiresPersona>武器必须先装有智能人格，才能清除它的记忆。</PWU_MemoryRequiresPersona>
+  <!-- EN: A weapon must have a persona before its memory can be wiped. -->
+  <PWU_MemoryRequiresPersona>武器必须有智能人格，才能清除它的记忆。</PWU_MemoryRequiresPersona>
   <!-- EN: No change -->
   <PWU_MemoryNoWipe>不作改动</PWU_MemoryNoWipe>
   <!-- EN: Wipe bonding -->
   <PWU_MemoryWipeBonding>清除绑定</PWU_MemoryWipeBonding>
-  <!-- EN: Erase the persona's bond, and its kill memory with it. The weapon returns to bonding with the next pawn to equip it. -->
-  <PWU_MemoryWipeBondingDesc>抹除智能人格的绑定，连同它的击杀记忆一并清除。此后武器会重新与下一个装备它的角色绑定。</PWU_MemoryWipeBondingDesc>
-  <!-- EN: Wipe kill tracker -->
-  <PWU_MemoryWipeKillTracker>清除击杀记录</PWU_MemoryWipeKillTracker>
-  <!-- EN: Erase the persona's memory of its kills. The bond is untouched. -->
-  <PWU_MemoryWipeKillTrackerDesc>抹除智能人格对自身击杀的记忆。绑定不受影响。</PWU_MemoryWipeKillTrackerDesc>
+  <!-- EN: Erase the persona's bond, and its memory of kills with it. The weapon will bond with the next person who equips it. -->
+  <PWU_MemoryWipeBondingDesc>抹除智能人格的绑定，连同它对击杀的记忆一并清除。此后武器会与下一个装备它的人绑定。</PWU_MemoryWipeBondingDesc>
+  <!-- EN: Wipe kill memory -->
+  <PWU_MemoryWipeKillTracker>清除击杀记忆</PWU_MemoryWipeKillTracker>
+  <!-- EN: Erase the persona's memory of its kills. The bond will not be affected. -->
+  <PWU_MemoryWipeKillTrackerDesc>抹除智能人格对自身击杀的记忆。绑定不会受到影响。</PWU_MemoryWipeKillTrackerDesc>
   <!-- EN: Last kill: {0} days ago -->
   <PWU_MemoryLastKill>最近一次击杀：{0}天前</PWU_MemoryLastKill>
   <!-- EN: Not bonded -->
@@ -143,7 +143,7 @@
   <PWU_MemoryNoKillMemory>没有击杀记忆</PWU_MemoryNoKillMemory>
   <!-- EN: The freewielder trait already severs the bond -->
   <PWU_MemoryBondSeveredByTrait>“自由”特性已经解除了绑定</PWU_MemoryBondSeveredByTrait>
-  <!-- EN: Severing the bond wipes kill memory too -->
+  <!-- EN: Severing the bond wipes the kill memory too -->
   <PWU_MemoryKillWipedByTrait>解除绑定会同时清除击杀记忆</PWU_MemoryKillWipedByTrait>
   <!-- EN: memory wipe -->
   <PWU_MemoryWipeLabel>记忆清除</PWU_MemoryWipeLabel>
@@ -161,42 +161,42 @@
   <PWU_WeaponFallback>武器</PWU_WeaponFallback>
 
   <!-- Jobs -->
-  <!-- EN: Customizing {0} -->
-  <PWU_CustomizingWeapon>正在定制{0}。</PWU_CustomizingWeapon>
-  <!-- EN: Adding {0} to {1} -->
-  <PWU_AddingTrait>正在为{1}添加{0}。</PWU_AddingTrait>
-  <!-- EN: Removing {0} from {1} -->
-  <PWU_RemovingTrait>正在从{1}移除{0}。</PWU_RemovingTrait>
-  <!-- EN: Renaming {0} -->
-  <PWU_RenamingWeapon>正在重命名{0}。</PWU_RenamingWeapon>
-  <!-- EN: Wiping memory of {0} -->
-  <PWU_WipingMemory>正在清除{0}的记忆。</PWU_WipingMemory>
-  <!-- EN: Updating appearance of {0} -->
-  <PWU_RestylingWeapon>正在更新{0}的外观。</PWU_RestylingWeapon>
-  <!-- EN: Placing {0} on {1} -->
-  <PWU_PlacingWeapon>正在将{0}放到{1}上。</PWU_PlacingWeapon>
-  <!-- EN: Gathering materials for {0} -->
-  <PWU_GatheringMaterials>正在为{0}收集材料。</PWU_GatheringMaterials>
-  <!-- EN: Admiring work -->
-  <PWU_AdmiringWork>正在欣赏作品。</PWU_AdmiringWork>
-  <!-- EN: {0} customization interrupted: ingredients lost before {1} could be applied. -->
-  <PWU_IngredientShortfall>“{0}”的定制中断：材料在应用“{1}”之前丢失。</PWU_IngredientShortfall>
-  <!-- EN: {0} customization interrupted: workbench is no longer available. -->
+  <!-- EN: customizing {0}. -->
+  <PWU_CustomizingWeapon>定制{0}。</PWU_CustomizingWeapon>
+  <!-- EN: adding {0} to {1}. -->
+  <PWU_AddingTrait>为{1}添加“{0}”。</PWU_AddingTrait>
+  <!-- EN: removing {0} from {1}. -->
+  <PWU_RemovingTrait>从{1}移除“{0}”。</PWU_RemovingTrait>
+  <!-- EN: renaming {0}. -->
+  <PWU_RenamingWeapon>重命名{0}。</PWU_RenamingWeapon>
+  <!-- EN: wiping memory of {0}. -->
+  <PWU_WipingMemory>清除{0}的记忆。</PWU_WipingMemory>
+  <!-- EN: updating appearance of {0}. -->
+  <PWU_RestylingWeapon>更新{0}的外观。</PWU_RestylingWeapon>
+  <!-- EN: placing {0} on {1}. -->
+  <PWU_PlacingWeapon>将{0}放到{1}上。</PWU_PlacingWeapon>
+  <!-- EN: gathering ingredients for {0}. -->
+  <PWU_GatheringMaterials>为{0}收集原料。</PWU_GatheringMaterials>
+  <!-- EN: admiring work. -->
+  <PWU_AdmiringWork>欣赏成果。</PWU_AdmiringWork>
+  <!-- EN: {0} customization interrupted: ingredients were lost before {1} could be applied. -->
+  <PWU_IngredientShortfall>“{0}”的定制中断：在应用“{1}”之前，原料已丢失。</PWU_IngredientShortfall>
+  <!-- EN: {0} customization interrupted: the workbench is no longer available. -->
   <PWU_BailWorkbenchUnavailable>“{0}”的定制中断：工作台已不可用。</PWU_BailWorkbenchUnavailable>
-  <!-- EN: {0} customization interrupted: workbench became unreachable. -->
+  <!-- EN: {0} customization interrupted: the workbench can no longer be reached. -->
   <PWU_BailWorkbenchUnreachable>“{0}”的定制中断：工作台已无法到达。</PWU_BailWorkbenchUnreachable>
-  <!-- EN: {0} customization interrupted: workbench has no power or fuel. -->
+  <!-- EN: {0} customization interrupted: the workbench has no power or fuel. -->
   <PWU_BailWorkbenchInactive>“{0}”的定制中断：工作台没有电力或燃料。</PWU_BailWorkbenchInactive>
-  <!-- EN: {0} customization interrupted: weapon was lost. -->
+  <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <PWU_BailWeaponLost>“{0}”的定制中断：武器已丢失。</PWU_BailWeaponLost>
-  <!-- EN: {0} customization interrupted: weapon is no longer accessible. -->
+  <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
   <PWU_BailWeaponInaccessible>“{0}”的定制中断：武器已无法取用。</PWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
-  <PWU_BailIngredientLost>“{0}”的定制中断：搬运过程中有材料丢失。</PWU_BailIngredientLost>
+  <PWU_BailIngredientLost>“{0}”的定制中断：搬运过程中有原料丢失。</PWU_BailIngredientLost>
   <!-- EN: {0} customization interrupted: a required ingredient became unreachable. -->
-  <PWU_BailIngredientUnreachable>“{0}”的定制中断：所需材料已无法到达。</PWU_BailIngredientUnreachable>
+  <PWU_BailIngredientUnreachable>“{0}”的定制中断：所需原料已无法到达。</PWU_BailIngredientUnreachable>
   <!-- EN: {0} customization interrupted: no room near the workbench to place an ingredient. -->
-  <PWU_BailIngredientPlacementFailed>“{0}”的定制中断：工作台附近没有空间放置材料。</PWU_BailIngredientPlacementFailed>
+  <PWU_BailIngredientPlacementFailed>“{0}”的定制中断：工作台附近没有空间放置原料。</PWU_BailIngredientPlacementFailed>
   <!-- EN: {0} customization interrupted: could not pick up the weapon. -->
   <PWU_BailCarryStartFailed>“{0}”的定制中断：无法拾取武器。</PWU_BailCarryStartFailed>
   <!-- EN: {0} customization interrupted: an error occurred while adding {1}. -->
@@ -211,10 +211,10 @@
   <PWU_BailOpRestyleFailed>“{0}”的定制中断：更新外观时发生错误。</PWU_BailOpRestyleFailed>
   <!-- EN: {0} customization failed unexpectedly. -->
   <PWU_BailUnexpected>“{0}”的定制意外失败。</PWU_BailUnexpected>
-  <!-- EN: {0} customization interrupted: the customization dialog could not be opened. See log. -->
-  <PWU_BailDialogOpenFailed>“{0}”的定制中断：无法打开定制界面。详见日志。</PWU_BailDialogOpenFailed>
-  <!-- EN: {0} customization dialog errored and was closed. See log. -->
-  <PWU_DialogErrored>“{0}”的定制界面发生错误并已关闭。详见日志。</PWU_DialogErrored>
+  <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
+  <PWU_BailDialogOpenFailed>“{0}”的定制中断：无法打开定制窗口。查看错误日志以了解更多信息。</PWU_BailDialogOpenFailed>
+  <!-- EN: The customization window for {0} closed because of an error. See error log for more information. -->
+  <PWU_DialogErrored>“{0}”的定制窗口因错误而关闭。查看错误日志以了解更多信息。</PWU_DialogErrored>
 
   <!-- Settings: Section headers -->
   <!-- EN: Persona Weapons Unbound -->
@@ -230,11 +230,11 @@
   <!-- EN: Crafting recipes -->
   <PWU_SettingsCraftingRecipes>制作配方</PWU_SettingsCraftingRecipes>
   <!-- EN: Ingredient hauling -->
-  <PWU_SettingsHaulPlanner>材料搬运</PWU_SettingsHaulPlanner>
+  <PWU_SettingsHaulPlanner>原料搬运</PWU_SettingsHaulPlanner>
   <!-- EN: Miscellaneous -->
   <PWU_SettingsMiscellaneous>杂项</PWU_SettingsMiscellaneous>
-  <!-- EN: VEF texture customization -->
-  <PWU_SettingsVpweIntegration>VEF贴图定制</PWU_SettingsVpweIntegration>
+  <!-- EN: Texture customization -->
+  <PWU_SettingsVpweIntegration>外观定制</PWU_SettingsVpweIntegration>
 
   <!-- Settings: Reusable label suffixes (each includes a leading space) -->
   <!-- EN:  (default) -->
@@ -249,101 +249,117 @@
   <PWU_RestartRequiredSuffix>（需要重启）</PWU_RestartRequiredSuffix>
   <!-- EN:  (unavailable) -->
   <PWU_UnavailableSuffix>（不可用）</PWU_UnavailableSuffix>
+  <!-- {0} = the name of the mod or DLC a setting needs, e.g. Vanilla Skills Expanded. Shown only while it is missing -->
+  <!-- EN:  (requires {0}) -->
+  <PWU_RequiresSuffix>（需要{0}）</PWU_RequiresSuffix>
+  <!-- A mod's name, used only when the mod is not installed. Do not translate -->
+  <!-- EN: Vanilla Skills Expanded -->
+  <PWU_ModNameVse>Vanilla Skills Expanded</PWU_ModNameVse>
+  <!-- EN: Vanilla Expanded Framework -->
+  <PWU_ModNameVef>Vanilla Expanded Framework</PWU_ModNameVef>
+  <!-- EN: Vanilla Persona Weapons Expanded -->
+  <PWU_ModNameVpwe>Vanilla Persona Weapons Expanded</PWU_ModNameVpwe>
+
+  <!-- Settings: A checkbox's default, as the last argument of its tooltip ("Default: {0}.") -->
+  <!-- EN: enabled -->
+  <PWU_Enabled>启用</PWU_Enabled>
+  <!-- EN: disabled -->
+  <PWU_Disabled>禁用</PWU_Disabled>
 
   <!-- Settings: Persona costs -->
-  <!-- EN: First trait costs an AI persona core -->
+  <!-- EN: First trait costs a persona core -->
   <PWU_FirstTraitCostsPersonaCore>第一项特性消耗一个人格核心</PWU_FirstTraitCostsPersonaCore>
-  <!-- EN: When enabled (default), adding the first trait to a base weapon installs an AI persona core, which is refunded when the last trait is removed and the weapon reverts to base. When disabled, the first trait added and the last trait removed are priced like any other change: advanced components (scaled by weapon quality per the table below), which are never refunded. -->
-  <PWU_FirstTraitCostsPersonaCoreDesc>启用时（默认），为基础武器添加第一项特性会装入一个人格核心；当最后一项特性被移除、武器还原为基础形态时，该核心会被返还。禁用时，添加第一项特性和移除最后一项特性的定价与其他改动相同：消耗高级零部件（按下表随武器品质递增），且永不返还。</PWU_FirstTraitCostsPersonaCoreDesc>
+  <!-- EN: When enabled, adding the first trait to a weapon will install a persona core in it, and removing the last trait will return the core. When disabled, both will cost advanced components like any other trait change. Default: {0}. -->
+  <PWU_FirstTraitCostsPersonaCoreDesc>启用后，为武器添加第一项特性会在其中装入一个人格核心，移除最后一项特性则会返还该核心。禁用后，两者都和其他特性改动一样消耗高级零部件。默认：{0}。</PWU_FirstTraitCostsPersonaCoreDesc>
   <!-- EN: Base component cost per trait change: {0} -->
   <PWU_TraitChangeBaseComponentCost>每次特性改动的基础零部件成本：{0}</PWU_TraitChangeBaseComponentCost>
-  <!-- EN: Advanced components charged for every trait change that doesn't cross the base/persona boundary (both additions and removals cost, neither refunds). Charged regardless of the weapon's quality. Installing a persona core on the first trait, or refunding it on the last, is unaffected by this setting. -->
-  <PWU_TraitChangeBaseComponentCostDesc>每次未跨越基础形态与人格形态边界的特性改动所消耗的高级零部件（添加与移除均需消耗，且均不返还）。无论武器品质如何都按此数量收取。首项特性装入人格核心、末项特性返还人格核心均不受此设置影响。</PWU_TraitChangeBaseComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to add or remove a trait, before any quality surcharge. These components are never returned. Default: {0}. -->
+  <PWU_TraitChangeBaseComponentCostDesc>添加或移除一项特性所消耗的高级零部件数量，不含品质附加费。这些零部件不会返还。默认：{0}。</PWU_TraitChangeBaseComponentCostDesc>
   <!-- EN: Quality surcharge threshold: {0} -->
   <PWU_TraitChangeQualitySurchargeThreshold>品质附加费起始档位：{0}</PWU_TraitChangeQualitySurchargeThreshold>
-  <!-- EN: The weapon quality tier at which the per-level component surcharge below starts applying. Trait changes on weapons at or below this quality cost only the base component amount. -->
-  <PWU_TraitChangeQualitySurchargeThresholdDesc>下方的每档零部件附加费从该武器品质档位起开始生效。品质等于或低于此档位的武器进行特性改动时，只消耗基础零部件数量。</PWU_TraitChangeQualitySurchargeThresholdDesc>
+  <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargeThresholdDesc>不收取附加费的最高武器品质。高于它的每一档品质，都会让每次特性改动多收一份下方设定的附加费。默认：{0}。</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
   <PWU_TraitChangeQualitySurchargePerLevel>每档品质附加费：{0}</PWU_TraitChangeQualitySurchargePerLevel>
-  <!-- EN: Extra advanced components charged per quality tier above the surcharge threshold. For example, at the default threshold (Normal) and per-level value (1), a Masterwork weapon costs 3 more components per trait change than the base amount. -->
-  <PWU_TraitChangeQualitySurchargePerLevelDesc>武器品质每高出附加费起始档位一档，额外消耗的高级零部件数量。例如，在默认起始档位（一般）和默认每档数值（1）下，大师级武器每次特性改动比基础数量多消耗3个零部件。</PWU_TraitChangeQualitySurchargePerLevelDesc>
+  <!-- EN: The number of extra advanced components a trait change costs for each quality level above the surcharge threshold. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargePerLevelDesc>武器品质每高出附加费起始档位一档，每次特性改动额外消耗的高级零部件数量。默认：{0}。</PWU_TraitChangeQualitySurchargePerLevelDesc>
   <!-- EN: Advanced components required per trait change, by weapon quality: -->
   <PWU_CostTableHeader>按武器品质划分的每次特性改动所需高级零部件：</PWU_CostTableHeader>
   <!-- EN: - -->
   <PWU_CostTableNotApplicable>-</PWU_CostTableNotApplicable>
-  <!-- EN: Weapons of this quality can't be customized: the minimum weapon quality prerequisite is set to {0}. -->
-  <PWU_CostTableNotApplicableDesc>该品质的武器无法定制：最低武器品质前置条件已设为“{0}”。</PWU_CostTableNotApplicableDesc>
+  <!-- EN: Weapons of this quality cannot be customized, because the minimum weapon quality is set to {0}. -->
+  <PWU_CostTableNotApplicableDesc>该品质的武器无法定制，因为最低武器品质已设为{0}。</PWU_CostTableNotApplicableDesc>
 
   <!-- Settings: Memory costs -->
   <!-- EN: Bond wipe component cost: {0} -->
   <PWU_WipeBondingComponentCost>清除绑定的零部件成本：{0}</PWU_WipeBondingComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's bond, returning it to bond-on-next-equip. -->
-  <PWU_WipeBondingComponentCostDesc>清除人格武器的绑定、使其恢复为下次装备时重新绑定所消耗的高级零部件。</PWU_WipeBondingComponentCostDesc>
-  <!-- EN: Kill tracker wipe component cost: {0} -->
-  <PWU_WipeKillTrackerComponentCost>清除击杀记录的零部件成本：{0}</PWU_WipeKillTrackerComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's kill memory. -->
-  <PWU_WipeKillTrackerComponentCostDesc>清除人格武器击杀记忆所消耗的高级零部件。</PWU_WipeKillTrackerComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's bond. Default: {0}. -->
+  <PWU_WipeBondingComponentCostDesc>清除人格武器的绑定所消耗的高级零部件数量。默认：{0}。</PWU_WipeBondingComponentCostDesc>
+  <!-- EN: Kill memory wipe component cost: {0} -->
+  <PWU_WipeKillTrackerComponentCost>清除击杀记忆的零部件成本：{0}</PWU_WipeKillTrackerComponentCost>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's memory of its kills. Default: {0}. -->
+  <PWU_WipeKillTrackerComponentCostDesc>清除人格武器击杀记忆所消耗的高级零部件数量。默认：{0}。</PWU_WipeKillTrackerComponentCostDesc>
 
   <!-- Settings: Prerequisites -->
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>最低武器品质：{0}</PWU_MinimumQuality>
-  <!-- EN: Restrict customization to weapons of at least this quality. Awful imposes no restriction. Weapons below the minimum will still show the customization option, but it will be disabled with an explanation. -->
-  <PWU_MinimumQualityDesc>将定制限制为至少达到该品质的武器。设为“极差”则不作任何限制。低于该品质的武器仍会显示定制选项，但该选项会被禁用并给出说明。</PWU_MinimumQualityDesc>
+  <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
+  <PWU_MinimumQualityDesc>武器至少要达到此品质才能定制。设为极差时，所有武器都符合要求。默认：{0}。</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>需要定制研究</PWU_RequireCustomizationResearch>
-  <!-- EN: Require the completion of the {0} research project before customizing weapons. When disabled, the project is hidden from the research tree. -->
-  <PWU_RequireCustomizationResearchDesc>要求先完成“{0}”研究项目才能定制武器。禁用时，该项目会从研究树中隐藏。</PWU_RequireCustomizationResearchDesc>
+  <!-- EN: When enabled, a weapon can only be customized after researching {0}. When disabled, the project will be hidden from the research window. Default: {1}. -->
+  <PWU_RequireCustomizationResearchDesc>启用后，武器要先完成“{0}”研究才能定制。禁用后，该研究项目将从研究界面中隐藏。默认：{1}。</PWU_RequireCustomizationResearchDesc>
   <!-- EN: Techprints required: {0} -->
   <PWU_TechprintCount>所需科研蓝图数量：{0}</PWU_TechprintCount>
-  <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
-  <PWU_TechprintCountDesc>在研究点数消耗之外，完成该研究还需要的“{0}”科研蓝图数量。设为0将完全移除科研蓝图要求，并使商人不再进货该蓝图。设置立即生效，无需重启。</PWU_TechprintCountDesc>
+  <!-- EN: The number of {0} techprints needed to finish the research, on top of its research cost. At 0, no techprint is needed and traders will not stock it. Default: {1}. -->
+  <PWU_TechprintCountDesc>除研究点数外，完成研究还需要的“{0}”科研蓝图数量。设为0时不需要科研蓝图，商人也不会进货。默认：{1}。</PWU_TechprintCountDesc>
   <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
   <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
   <PWU_TechprintCountUnavailableDesc>其他mod已将“{0}”科研蓝图从游戏中移除，因此该研究不再需要科研蓝图。</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>要求最低技能</PWU_SkillCheckEnable>
-  <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
-  <PWU_SkillCheckEnableDesc>自定义武器的人格前要求具备相应技能。可在下方选择检查谁的技能、检查哪项技能以及具体要求。</PWU_SkillCheckEnableDesc>
+  <!-- EN: When enabled, customizing a weapon will require skill. The options below set whose skill counts, which skill is checked and how much is needed. Default: {0}. -->
+  <PWU_SkillCheckEnableDesc>启用后，定制武器需要具备相应技能。下方的选项决定检查谁的技能、检查哪项技能以及需要多高。默认：{0}。</PWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
   <PWU_SkillCheckSubject>技能检查对象</PWU_SkillCheckSubject>
-  <!-- EN: Whose skill is checked. Which skill, and what is required, are set below. -->
-  <PWU_SkillCheckSubjectDesc>检查谁的技能。检查哪项技能以及具体要求在下方设置。</PWU_SkillCheckSubjectDesc>
+  <!-- EN: The colonist whose skill must meet the requirement. -->
+  <PWU_SkillCheckSubjectDesc>技能必须达到要求的殖民者。</PWU_SkillCheckSubjectDesc>
   <!-- EN: No one -->
   <PWU_SkillCheckSubjectNone>无</PWU_SkillCheckSubjectNone>
-  <!-- EN: Any pawn can customize persona weapons. -->
-  <PWU_SkillCheckSubjectNoneDesc>任何人都可以自定义人格武器。</PWU_SkillCheckSubjectNoneDesc>
-  <!-- EN: The pawn doing the customization -->
-  <PWU_SkillCheckSubjectPawn>执行自定义的角色</PWU_SkillCheckSubjectPawn>
-  <!-- EN: The pawn ordered to customize the weapon must meet the requirement. When selecting a pawn for a weapon on the ground, hovering an under-skilled colonist shows their shortfall. -->
-  <PWU_SkillCheckSubjectPawnDesc>被命令自定义武器的角色必须满足要求。为地面上的武器选择角色时，将鼠标悬停在技能不足的殖民者上可查看其差距。</PWU_SkillCheckSubjectPawnDesc>
+  <!-- EN: Anyone can customize persona weapons. -->
+  <PWU_SkillCheckSubjectNoneDesc>任何人都可以定制人格武器。</PWU_SkillCheckSubjectNoneDesc>
+  <!-- EN: The colonist doing the work -->
+  <PWU_SkillCheckSubjectPawn>执行工作的殖民者</PWU_SkillCheckSubjectPawn>
+  <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
+  <PWU_SkillCheckSubjectPawnDesc>被命令定制武器的殖民者自己必须具备该技能。</PWU_SkillCheckSubjectPawnDesc>
   <!-- EN: The most skilled colonist on the map -->
   <PWU_SkillCheckSubjectMap>地图上技能最高的殖民者</PWU_SkillCheckSubjectMap>
-  <!-- EN: Any colonist on the weapon's map may meet the requirement on the colony's behalf. The pawn doing the work does not need the skill themselves. -->
-  <PWU_SkillCheckSubjectMapDesc>武器所在地图上的任何殖民者都可以代表殖民地满足要求。执行工作的角色自己无需具备该技能。</PWU_SkillCheckSubjectMapDesc>
+  <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
+  <PWU_SkillCheckSubjectMapDesc>武器所在地图上至少要有一名殖民者具备该技能。执行工作的殖民者自己则不需要。</PWU_SkillCheckSubjectMapDesc>
   <!-- EN: The most skilled colonist anywhere -->
   <PWU_SkillCheckSubjectWorld>任意位置技能最高的殖民者</PWU_SkillCheckSubjectWorld>
-  <!-- EN: Any colonist anywhere in the world, including caravans and transports, may meet the requirement on the colony's behalf. -->
-  <PWU_SkillCheckSubjectWorldDesc>世界上任何位置的殖民者，包括远行队和运输舱中的殖民者，都可以代表殖民地满足要求。</PWU_SkillCheckSubjectWorldDesc>
-  <!-- EN: Has no effect while the skill check applies to no one. -->
-  <PWU_SkillCheckNoEffect>技能检查对象为“无”时不起作用。</PWU_SkillCheckNoEffect>
+  <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
+  <PWU_SkillCheckSubjectWorldDesc>你的殖民者中至少要有一人具备该技能，无论对方身在何处，包括远行队和运输舱中。</PWU_SkillCheckSubjectWorldDesc>
+  <!-- EN: This setting has no effect while the skill check applies to no one. -->
+  <PWU_SkillCheckNoEffect>技能检查对象为“无”时，此设置不起作用。</PWU_SkillCheckNoEffect>
   <!-- The radio labels under this heading are vanilla's own skill labels (Intellectual, Crafting) -->
   <!-- EN: Skill checked -->
   <PWU_SkillCheckSkill>检查的技能</PWU_SkillCheckSkill>
-  <!-- EN: Which skill the check reads. Reprogramming a persona is closer to hacking its AI than reworking the weapon, so Intellectual is the default. Choose Crafting to treat it as workbench craftsmanship instead. -->
-  <PWU_SkillCheckSkillDesc>检查读取哪项技能。重新编写人格更像是入侵其AI，而不是改造武器本身，因此默认为智识。选择手工则将其视为工作台上的工艺活。</PWU_SkillCheckSkillDesc>
-  <!-- EN: Check the pawn's Intellectual skill: the persona is reprogrammed by hacking its AI. -->
-  <PWU_SkillCheckSkillIntellectualDesc>检查角色的智识技能：通过入侵其AI来重新编写人格。</PWU_SkillCheckSkillIntellectualDesc>
-  <!-- EN: Check the pawn's Crafting skill: the persona is reworked as a piece of craftsmanship at the bench. -->
-  <PWU_SkillCheckSkillCraftingDesc>检查角色的手工技能：在工作台上把人格当作一件工艺品来改造。</PWU_SkillCheckSkillCraftingDesc>
+  <!-- EN: The skill that must meet the requirement. -->
+  <PWU_SkillCheckSkillDesc>必须达到要求的技能。</PWU_SkillCheckSkillDesc>
+  <!-- EN: Customizing a persona is treated as hacking its AI, so intellectual skill is checked. -->
+  <PWU_SkillCheckSkillIntellectualDesc>定制人格被视为骇入其AI，因此检查智识技能。</PWU_SkillCheckSkillIntellectualDesc>
+  <!-- EN: Customizing a persona is treated as work on the weapon itself, so crafting skill is checked. -->
+  <PWU_SkillCheckSkillCraftingDesc>定制人格被视为对武器本身的加工，因此检查手工技能。</PWU_SkillCheckSkillCraftingDesc>
   <!-- EN: Skill requirement -->
   <PWU_SkillCheckKind>技能要求</PWU_SkillCheckKind>
-  <!-- EN: What the checked pawn must have. Every level below is required in the checked skill. -->
-  <PWU_SkillCheckKindDesc>被检查的角色必须具备什么。下方的每个等级都是对所检查技能的要求。</PWU_SkillCheckKindDesc>
+  <!-- EN: How much skill is required. -->
+  <PWU_SkillCheckKindDesc>需要多高的技能。</PWU_SkillCheckKindDesc>
   <!-- EN: Based on the weapon's crafting recipe -->
   <PWU_SkillCheckKindRecipe>基于武器的制作配方</PWU_SkillCheckKindRecipe>
   <!-- {0} = comma-separated list of tech-tier entries, each formatted with PWU_SkillCheckTierEntry -->
-  <!-- EN: Require the skill level the weapon's crafting recipe demands, so whoever could craft a weapon could reprogram its persona. Weapons without a recipe, or whose only recipe is disabled above, require a minimum set by tech level: {0}. -->
-  <PWU_SkillCheckKindRecipeDesc>要求达到武器制作配方所需的技能等级，因此能制作武器的人就能重新编写其人格。没有配方或唯一配方已在上方禁用的武器按科技等级设定最低要求：{0}。</PWU_SkillCheckKindRecipeDesc>
+  <!-- EN: Require the skill level that the weapon's crafting recipe requires. A weapon without a recipe will require a minimum level set by its tech level: {0}. -->
+  <PWU_SkillCheckKindRecipeDesc>要求达到武器制作配方所需的技能等级。没有配方的武器，则按其科技等级设定最低要求：{0}。</PWU_SkillCheckKindRecipeDesc>
   <!-- {0} = tech level (lowercase), {1} = required level -->
   <!-- EN: {0} {1} -->
   <PWU_SkillCheckTierEntry>{0} {1}级</PWU_SkillCheckTierEntry>
@@ -356,83 +372,84 @@
   <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = required level -->
   <!-- EN: Minimum {0} skill: {1} -->
   <PWU_SkillCheckKindFlat>最低{0}技能：{1}</PWU_SkillCheckKindFlat>
-  <!-- {0} = skill label (lowercase, e.g. intellectual) -->
-  <!-- EN: Require at least this {0} skill level for every weapon. -->
-  <PWU_SkillCheckKindFlatDesc>每把武器都要求至少达到此{0}技能等级。</PWU_SkillCheckKindFlatDesc>
-  <!-- EN: Adjusting this selects the minimum skill option. -->
-  <PWU_SkillCheckFlatSliderSelects>调整此项将选中“最低技能”选项。</PWU_SkillCheckFlatSliderSelects>
-  <!-- {0} = Vanilla Skills Expanded expertise label (Hacking for Intellectual, Weaponsmithing for Crafting) -->
-  <!-- EN: {0} expertise (Vanilla Skills Expanded) -->
-  <PWU_SkillCheckKindExpertise>{0}专精（Vanilla Skills Expanded）</PWU_SkillCheckKindExpertise>
-  <!-- EN: Require the {0} expertise from Vanilla Skills Expanded. -->
-  <PWU_SkillCheckKindExpertiseDesc>要求具备 Vanilla Skills Expanded 中的{0}专精。</PWU_SkillCheckKindExpertiseDesc>
+  <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = the default level -->
+  <!-- EN: Require at least this {0} skill level for every weapon. Default: {1}. -->
+  <PWU_SkillCheckKindFlatDesc>每把武器都要求至少达到此{0}技能等级。默认：{1}。</PWU_SkillCheckKindFlatDesc>
+  <!-- EN: Adjusting this slider will select the minimum skill option. -->
+  <PWU_SkillCheckFlatSliderSelects>拖动此滑块将选中“最低技能”选项。</PWU_SkillCheckFlatSliderSelects>
+  <!-- {0} = Vanilla Skills Expanded expertise label (hacking for Intellectual, weaponsmithing for Crafting); the result is capitalized in code -->
+  <!-- EN: {0} expertise -->
+  <PWU_SkillCheckKindExpertise>{0}专精</PWU_SkillCheckKindExpertise>
+  <!-- EN: Require the {0} expertise from {1}. -->
+  <PWU_SkillCheckKindExpertiseDesc>要求具备 {1} 中的{0}专精。</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
   <PWU_EnableMonoswordRecipe>启用单分子剑制作配方</PWU_EnableMonoswordRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableMonoswordRecipeDesc>在“{1}”上显示“{0}”清单（需要“{2}”研究）。禁用此项只会将它从添加清单菜单中隐藏；已排入队列的清单仍会继续生产。</PWU_EnableMonoswordRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableMonoswordRecipeDesc>启用后，完成“{2}”研究即可在{1}添加“{0}”清单。禁用后无法添加该清单，但已有的清单仍可继续执行。默认：{3}。</PWU_EnableMonoswordRecipeDesc>
   <!-- EN: Enable plasmasword crafting recipe -->
   <PWU_EnablePlasmaswordRecipe>启用等离子剑制作配方</PWU_EnablePlasmaswordRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnablePlasmaswordRecipeDesc>在“{1}”上显示“{0}”清单（需要“{2}”研究）。禁用此项只会将它从添加清单菜单中隐藏；已排入队列的清单仍会继续生产。</PWU_EnablePlasmaswordRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnablePlasmaswordRecipeDesc>启用后，完成“{2}”研究即可在{1}添加“{0}”清单。禁用后无法添加该清单，但已有的清单仍可继续执行。默认：{3}。</PWU_EnablePlasmaswordRecipeDesc>
   <!-- EN: Enable zeushammer crafting recipe -->
   <PWU_EnableZeushammerRecipe>启用宙斯锤制作配方</PWU_EnableZeushammerRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableZeushammerRecipeDesc>在“{1}”上显示“{0}”清单（需要“{2}”研究）。禁用此项只会将它从添加清单菜单中隐藏；已排入队列的清单仍会继续生产。</PWU_EnableZeushammerRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableZeushammerRecipeDesc>启用后，完成“{2}”研究即可在{1}添加“{0}”清单。禁用后无法添加该清单，但已有的清单仍可继续执行。默认：{3}。</PWU_EnableZeushammerRecipeDesc>
   <!-- EN: Enable persona core crafting recipe -->
   <PWU_EnablePersonaCoreRecipe>启用人格核心制作配方</PWU_EnablePersonaCoreRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Off by default, since vanilla persona cores can only be found or traded for. Bills already queued keep producing either way. -->
-  <PWU_EnablePersonaCoreRecipeDesc>在“{1}”上显示“{0}”清单（需要“{2}”研究）。默认关闭，因为在原版中人格核心只能靠寻找或交易获得。无论是否开启，已排入队列的清单都会继续生产。</PWU_EnablePersonaCoreRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, persona cores can only be found or traded for, as in the base game. Default: {3}. -->
+  <PWU_EnablePersonaCoreRecipeDesc>启用后，完成“{2}”研究即可在{1}添加“{0}”清单。禁用后，人格核心和原版一样只能靠寻找或交易获得。默认：{3}。</PWU_EnablePersonaCoreRecipeDesc>
   <!-- EN: Persona core component cost: {0} -->
   <PWU_PersonaCoreRecipeComponentCost>人格核心的零部件成本：{0}</PWU_PersonaCoreRecipeComponentCost>
-  <!-- EN: Advanced components required to craft one persona core. Takes effect immediately, no restart needed; queued bills are repriced too. -->
-  <PWU_PersonaCoreRecipeComponentCostDesc>制作一个人格核心所需的高级零部件。设置立即生效，无需重启；已排入队列的清单也会重新计价。</PWU_PersonaCoreRecipeComponentCostDesc>
+  <!-- EN: The number of advanced components needed to craft one persona core. Default: {0}. -->
+  <PWU_PersonaCoreRecipeComponentCostDesc>制作一个人格核心所需的高级零部件数量。默认：{0}。</PWU_PersonaCoreRecipeComponentCostDesc>
   <!-- EN: Persona core crafting skill required: {0} -->
   <PWU_PersonaCoreRecipeMinSkill>制作人格核心所需手工等级：{0}</PWU_PersonaCoreRecipeMinSkill>
-  <!-- EN: Minimum Crafting skill a colonist needs to work the persona core bill. Setting this to 0 removes the skill requirement entirely. Takes effect immediately, no restart needed. -->
-  <PWU_PersonaCoreRecipeMinSkillDesc>殖民者要执行人格核心清单所需的最低手工技能等级。设为0将完全移除技能要求。设置立即生效，无需重启。</PWU_PersonaCoreRecipeMinSkillDesc>
+  <!-- EN: The crafting skill a colonist needs to work on the persona core bill. At 0, there is no skill requirement. Default: {0}. -->
+  <PWU_PersonaCoreRecipeMinSkillDesc>殖民者执行人格核心清单所需的手工技能等级。设为0时没有技能要求。默认：{0}。</PWU_PersonaCoreRecipeMinSkillDesc>
 
   <!-- Settings: Miscellaneous -->
-  <!-- EN: Allow weapon def conversion -->
-  <PWU_AllowDefConversion>允许武器形态转换</PWU_AllowDefConversion>
-  <!-- EN: Allow weapons to convert between base and persona defs during customization. When disabled, only already-persona weapons can be customized, and removing all traits keeps the weapon as a zero-trait persona weapon instead of reverting to its base weapon. -->
-  <PWU_AllowDefConversionDesc>允许武器在定制过程中于基础形态与人格形态之间转换。禁用时，只有已经是人格武器的武器才能被定制，且移除全部特性后武器会保持为没有特性的人格武器，而不会还原成对应的基础武器。</PWU_AllowDefConversionDesc>
+  <!-- EN: Allow giving weapons a persona -->
+  <PWU_AllowDefConversion>允许为武器赋予智能人格</PWU_AllowDefConversion>
+  <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
+  <PWU_AllowDefConversionDesc>启用后，为没有人格的武器添加特性会将其变为对应的人格版本，移除全部特性则会变回原样。禁用后，只有人格武器可以定制，特性被移除殆尽的武器仍保持为人格武器。默认：{0}。</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>强制执行特性数量上限</PWU_EnforceMaxTraitLimit>
-  <!-- EN: Vanilla persona weapons generate with no more than two traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as exclusion restrictions still apply). -->
-  <PWU_EnforceMaxTraitLimitDesc>原版生成的人格武器最多带有两项特性。启用此项可在定制时沿用相同的上限。禁用则允许任意数量的特性（互斥限制等其他规则仍然生效）。</PWU_EnforceMaxTraitLimitDesc>
-  <!-- EN: Enforce sole-trait restrictions -->
+  <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
+  <PWU_EnforceMaxTraitLimitDesc>世界中发现的人格武器最多带有{0}项特性。启用后，定制时也适用同样的上限。禁用后，武器可以带有任意数量互不冲突的特性。默认：{1}。</PWU_EnforceMaxTraitLimitDesc>
+  <!-- EN: Enforce lone trait restrictions -->
   <PWU_EnforceSoleTrait>强制执行唯一特性限制</PWU_EnforceSoleTrait>
-  <!-- EN: Some traits cannot be the only trait on a weapon during vanilla generation. Enable this to enforce the same restriction during customization. -->
-  <PWU_EnforceSoleTraitDesc>在原版生成过程中，某些特性不能作为武器上的唯一特性。启用此项可在定制时沿用相同的限制。</PWU_EnforceSoleTraitDesc>
+  <!-- EN: Some traits never appear as the only trait on a persona weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
+  <PWU_EnforceSoleTraitDesc>有些特性从不会作为世界中发现的人格武器上的唯一特性出现。启用后，定制时也适用同样的限制。默认：{0}。</PWU_EnforceSoleTraitDesc>
   <!-- EN: Restrict available traits to discovered weapons -->
   <PWU_RestrictTraitsToDiscovered>仅提供已发现武器上的特性</PWU_RestrictTraitsToDiscovered>
-  <!-- EN: A lightweight progression system: when enabled, the customization dialog only offers traits found on persona weapons the colony has seen: unfogged and unsealed on a loaded map, or carried in a player-faction caravan. Weapons carried by hostiles count too, but their traits stay disabled until the weapon is captured. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
-  <PWU_RestrictTraitsToDiscoveredDesc>一套轻量的进程系统：启用时，定制界面只提供殖民地已经见过的人格武器上的特性，即已加载地图上处于已探明、未封闭区域的武器，或玩家派系商队携带的武器。敌人携带的武器同样计入，但在缴获之前它们的特性仍保持禁用。此功能不会向存档写入任何持久数据；关闭后会立即恢复完整的特性列表。</PWU_RestrictTraitsToDiscoveredDesc>
+  <!-- EN: When enabled, only traits found on persona weapons on your maps or in your caravans can be added. Weapons hidden by fog or sealed away do not count, and a weapon carried by an enemy must be captured first. When disabled, every trait can be added. Default: {0}. -->
+  <PWU_RestrictTraitsToDiscoveredDesc>启用后，只有在你的地图或远行队中的人格武器上发现的特性才能添加。被迷雾遮蔽或被封存的武器不计算在内，敌人手中的武器须先缴获。禁用后，所有特性都可以添加。默认：{0}。</PWU_RestrictTraitsToDiscoveredDesc>
   <!-- EN: Enable ground weapon right-click menu -->
   <PWU_EnableGroundCustomization>启用地面武器右键菜单</PWU_EnableGroundCustomization>
-  <!-- EN: Show "Customize" options when right-clicking weapons on the ground. Disable this to reduce float menu clutter, especially with storage mods that stack items in the same cell. Weapons can still be customized by selecting them and using the gizmo button. -->
-  <PWU_EnableGroundCustomizationDesc>右键点击地面上的武器时显示“定制”选项。禁用此项可减少浮动菜单的杂乱，在使用会把物品堆叠到同一格的存储类mod时尤为有用。武器仍然可以通过选中它并使用界面按钮来定制。</PWU_EnableGroundCustomizationDesc>
+  <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize persona button. Default: {0}. -->
+  <PWU_EnableGroundCustomizationDesc>启用后，右键单击地面上的武器时会提供定制选项。禁用后，右键菜单会更简短，仍然可以选中武器并点击「定制人格」按钮来定制。默认：{0}。</PWU_EnableGroundCustomizationDesc>
 
-  <!-- Settings: VEF texture-composition integration (only shown when the extended VEF reflection surface resolved) -->
-  <!-- EN: Integrate VEF texture customization -->
-  <PWU_IntegrateVpweCustomization>整合VEF贴图定制</PWU_IntegrateVpweCustomization>
-  <!-- EN: Add a Texture tab to PWU's customization dialog for editing the composed appearance (grip, blade, and similar parts) of any persona weapon built on Vanilla Expanded Framework's texture composition: the weapons from Vanilla Persona Weapons Expanded, the Archoblade from Vanilla Races Expanded - Archons, and anything else using the same system. Also hides VEF's own separate "Customize" ground float-menu option wherever PWU's own customize option is available, giving you one unified place to edit a persona weapon instead of two competing menu entries. Enabled by default; disable this to keep the separate VEF workflow untouched. -->
-  <PWU_IntegrateVpweCustomizationDesc>在PWU的定制界面中添加一个“外观”页签，用于编辑基于Vanilla Expanded Framework贴图组合系统的人格武器的组合外观（剑柄、剑刃等部件），包括Vanilla Persona Weapons Expanded中的武器、Vanilla Races Expanded - Archons中的执政官之刃，以及任何使用同一系统的武器。此外，在PWU自身的定制选项可用之处，还会隐藏VEF单独提供的地面浮动菜单“定制”选项，让你在一个统一的位置编辑人格武器，而不是面对两个互相竞争的菜单项。默认启用；禁用此项可保持VEF原有的独立流程不受影响。</PWU_IntegrateVpweCustomizationDesc>
+  <!-- Settings: Texture customization (Vanilla Expanded Framework's texture composition; the row is locked while the framework is missing) -->
+  <!-- {0} = Vanilla Persona Weapons Expanded, {1} = Vanilla Expanded Framework (the mods' names), {2} = the default (enabled or disabled) -->
+  <!-- EN: Enable the Texture tab -->
+  <PWU_IntegrateVpweCustomization>启用「外观」页签</PWU_IntegrateVpweCustomization>
+  <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
+  <PWU_IntegrateVpweCustomizationDesc>启用后，对于带有可更换部件的人格武器，例如{0}中的武器，定制窗口会多出一个「外观」页签，并取代右键菜单中{1}提供的独立定制选项。禁用后，该选项保持不变。默认：{2}。</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->
   <PWU_HaulPlannerSequential>顺序搬运</PWU_HaulPlannerSequential>
-  <!-- EN: Vanilla behavior. Pawns carry up to one ingredient stack at a time, always grabbing the nearest first. Simple and predictable, but means lots of short trips for resource-heavy customizations. -->
-  <PWU_HaulPlannerSequentialDesc>原版行为。角色每次最多搬运一堆材料，且总是先取最近的一堆。简单且可预测，但在材料需求量大的定制中会产生大量短途往返。</PWU_HaulPlannerSequentialDesc>
+  <!-- EN: Colonists will carry one stack of ingredients at a time, taking the nearest first, the same way they do for bills. This is simple and predictable, but expensive customizations will take many short trips. -->
+  <PWU_HaulPlannerSequentialDesc>殖民者每次搬运一堆原料，且总是先取最近的，与处理清单时的做法相同。这种方式简单且可预测，但原料消耗大的定制会产生大量短途往返。</PWU_HaulPlannerSequentialDesc>
   <!-- EN: Sweep -->
   <PWU_HaulPlannerSweep>清扫搬运</PWU_HaulPlannerSweep>
-  <!-- EN: Pawns plan ahead and use spare inventory space to carry more at once, while also routing more efficiently between pickups. Far fewer trips than Sequential, with negligible planning overhead. -->
-  <PWU_HaulPlannerSweepDesc>角色会提前规划，利用剩余的物品栏空间一次搬运更多材料，同时在各个取货点之间选择更高效的路线。往返次数远少于顺序搬运，而规划开销可以忽略不计。</PWU_HaulPlannerSweepDesc>
+  <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
+  <PWU_HaulPlannerSweepDesc>殖民者会提前规划，利用剩余的携带空间一次搬运更多，并在各个取货点之间选择更短的路线。往返次数远少于顺序搬运，对性能几乎没有影响。</PWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <PWU_HaulPlannerThorough>彻底搬运</PWU_HaulPlannerThorough>
-  <!-- EN: Like Sweep, but also weighs which stacks to draw from when the map has multiple candidates, rather than always taking the closest. Slower to plan, but usually finds the shortest runs when ingredients are scattered or carrying capacity is tight. Falls back to Sweep for hauls too complex to fully analyze. -->
-  <PWU_HaulPlannerThoroughDesc>与清扫搬运类似，但在地图上存在多个候选堆时，还会权衡该从哪些堆中取用，而不是一律取最近的。规划较慢，但在材料分散或搬运容量紧张时通常能找出最短的路线。对于过于复杂、无法完整分析的搬运，会回退到清扫搬运。</PWU_HaulPlannerThoroughDesc>
+  <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
+  <PWU_HaulPlannerThoroughDesc>与清扫搬运类似，但当有多堆可选时，殖民者还会权衡该从哪几堆取用，而不是总取最近的。规划较慢，但在原料分散或携带能力紧张时，通常能找到最短的路线。对于过于复杂而无法完整分析的搬运，会回退为清扫搬运。</PWU_HaulPlannerThoroughDesc>
 
 </LanguageData>

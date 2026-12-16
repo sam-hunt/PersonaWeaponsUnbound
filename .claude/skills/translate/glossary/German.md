@@ -110,9 +110,9 @@ research label)". The def is `ShipComputerCore`, and de renders it
 seductive, but still not a literal match ("Maschinenpersona", not
 "Maschine"). Resolve the defName through the tar every time.
 
-**Kill tracker vs kill memory.** English uses "kill tracker" as the toggle
-label and "kill memory" in prose; de collapses both to
-**Tötungsgedächtnis** so the Memory tab reads consistently against
+**Kill memory.** English says "kill memory" everywhere since 2026-12-16
+(the toggle label used to read "kill tracker"); de always said
+**Tötungsgedächtnis**, so the Memory tab reads consistently against
 `PWU_TabMemory` = Gedächtnis. The haul planner modes are mod-coined with no
 vanilla anchor: **Sequenziell / Sammelgang / Gründlich**.
 
@@ -123,3 +123,15 @@ vanilla anchor: **Sequenziell / Sammelgang / Gründlich**.
 `WeaponsMeleeBladelink.label` verbatim. "entfesselt" renders "Unbound";
 "ungebunden" was rejected because it collides with the Bindung/bond
 vocabulary (bladelink weapons literally bond to a wielder).
+
+## Phrasing decisions (2026-12-16 update pass)
+
+- Job strings (`PWU_CustomizingWeapon` and siblings) are lowercase
+  third-person verbs with the period, like vanilla's `entfernt TargetA.`;
+  the engine capitalizes. The weapon label stays in single quotes
+  (`passt '{0}' an.`), as in the `Anpassung von '{0}' unterbrochen` frame,
+  which differs from UWU's unquoted form.
+- The haul planner Sweep mode is `Sammelgang` here (UWU says `Sammelnd`);
+  the Sweep and Thorough tooltips cite the label, so they follow this file.
+- The settings frame is `Standard: {N}.` with `aktiviert` / `deaktiviert`,
+  shared with UWU. "Workbench" is `Werkbank` here (UWU says `Arbeitsstation`).

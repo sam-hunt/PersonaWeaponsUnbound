@@ -49,11 +49,11 @@
   <PWU_TabTexture>Текстура</PWU_TabTexture>
 
   <!-- Dialog: Controls -->
-  <!-- EN: This weapon is an ideology relic. Its name can only be changed when forming or reforming an ideoligion. -->
-  <PWU_RelicNameTooltip>Это оружие является реликвией идеолигии. Её название можно изменить только при создании или реформировании идеолигии.</PWU_RelicNameTooltip>
+  <!-- EN: This weapon is a relic. Its name can only be changed when forming or reforming the ideoligion. -->
+  <PWU_RelicNameTooltip>Это оружие является реликвией. Его название можно изменить только при создании или реформировании идеолигии.</PWU_RelicNameTooltip>
   <!-- EN: Select at least one trait first -->
   <PWU_SelectTraitFirst>Сначала выберите хотя бы одну черту</PWU_SelectTraitFirst>
-  <!-- EN: Auto-regenerate name when traits change -->
+  <!-- EN: Rename automatically when traits change -->
   <PWU_AutoRegenName>Автоматически обновлять название при изменении черт</PWU_AutoRegenName>
   <!-- EN: Hide negative traits -->
   <PWU_HideNegativeTraits>Скрывать негативные черты</PWU_HideNegativeTraits>
@@ -67,18 +67,18 @@
   <PWU_NetCost>Чистая стоимость: </PWU_NetCost>
   <!-- EN: Free -->
   <PWU_CostFree>Бесплатно</PWU_CostFree>
-  <!-- EN: Missing resources -->
-  <PWU_MissingResources>Недостающие ресурсы</PWU_MissingResources>
-  <!-- EN: Required materials are insufficient, forbidden, reserved by another pawn, or unreachable from this pawn's position. -->
-  <PWU_NotEnoughMaterials>Необходимых материалов недостаточно, они запрещены, зарезервированы другим поселенцем или недоступны с текущей позиции поселенца.</PWU_NotEnoughMaterials>
-  <!-- EN: Could not customize {0}: no viable haul plan. -->
-  <PWU_CouldNotStartPlanInfeasible>Не удалось настроить {0}: нет возможного плана переноски.</PWU_CouldNotStartPlanInfeasible>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2}. -->
-  <PWU_CouldNotStartReservationConflict>Не удалось настроить {0}: не удалось зарезервировать {1} x{2}.</PWU_CouldNotStartReservationConflict>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2} (held by {3}). -->
-  <PWU_CouldNotStartReservationConflictHeldBy>Не удалось настроить {0}: не удалось зарезервировать {1} x{2} (занято {3}).</PWU_CouldNotStartReservationConflictHeldBy>
-  <!-- EN: Could not customize {0}: internal error. See log. -->
-  <PWU_CouldNotStartInternalError>Не удалось настроить {0}: внутренняя ошибка. См. лог.</PWU_CouldNotStartInternalError>
+  <!-- EN: Missing ingredients -->
+  <PWU_MissingResources>Недостающие ингредиенты</PWU_MissingResources>
+  <!-- EN: Some ingredients are missing, forbidden, reserved by someone else, or out of this colonist's reach. -->
+  <PWU_NotEnoughMaterials>Часть ингредиентов отсутствует, запрещена, зарезервирована кем-то другим или вне досягаемости этого поселенца.</PWU_NotEnoughMaterials>
+  <!-- EN: Could not customize {0}: could not gather enough ingredients. -->
+  <PWU_CouldNotStartPlanInfeasible>Не удалось настроить {0}: невозможно собрать достаточно ингредиентов.</PWU_CouldNotStartPlanInfeasible>
+  <!-- EN: Could not customize {0}: {1} x{2} could not be reserved. -->
+  <PWU_CouldNotStartReservationConflict>Не удалось настроить {0}: не удаётся зарезервировать {1} x{2}.</PWU_CouldNotStartReservationConflict>
+  <!-- EN: Could not customize {0}: {1} x{2} is reserved by {3}. -->
+  <PWU_CouldNotStartReservationConflictHeldBy>Не удалось настроить {0}: {1} x{2} зарезервировано за {3}.</PWU_CouldNotStartReservationConflictHeldBy>
+  <!-- EN: Could not customize {0}: an error occurred. See error log for more information. -->
+  <PWU_CouldNotStartInternalError>Не удалось настроить {0}: произошла ошибка. Для получения подробной информации посмотрите журнал.</PWU_CouldNotStartInternalError>
 
   <!-- Trait tooltips -->
   <!-- EN: Effects: -->
@@ -87,8 +87,8 @@
   <PWU_DamageType>Тип урона</PWU_DamageType>
   <!-- EN: Extra damage -->
   <PWU_ExtraDamage>Дополнительный урон</PWU_ExtraDamage>
-  <!-- EN: Burst speed -->
-  <PWU_BurstSpeed>Скорость очереди</PWU_BurstSpeed>
+  <!-- EN: Fire rate -->
+  <PWU_BurstSpeed>Темп стрельбы</PWU_BurstSpeed>
   <!-- EN: Burst count -->
   <PWU_BurstCount>Количество выстрелов в очереди</PWU_BurstCount>
   <!-- EN: Stopping power -->
@@ -105,36 +105,36 @@
   <PWU_ConflictsWith>Конфликтует с {0}</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>Не может быть единственной чертой</PWU_CannotBeOnlyTrait>
-  <!-- EN: Must disarm from hostile -->
-  <PWU_OnlyOnHostiles>Должна быть отобрана у враждебного</PWU_OnlyOnHostiles>
-  <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
-  <PWU_LastTraitSourceWarning>Предупреждение: это единственное оружие в вашем пуле с данной чертой. Её удаление уберёт эту черту из списка доступных для применения к другому оружию.</PWU_LastTraitSourceWarning>
-  <!-- EN: Adding this trait makes the weapon free-wielding, severing its bond with {0}. -->
-  <PWU_NeverBondSeversBond>Добавление этой черты освобождает оружие от привязанности, разрывая его связь с {0}.</PWU_NeverBondSeversBond>
-  <!-- EN: Reverting this weapon to its base form will sever its bond with {0}. Continue? -->
-  <PWU_BondSeveredWarning>Возврат этого оружия к базовой форме разорвёт его связь с {0}. Продолжить?</PWU_BondSeveredWarning>
+  <!-- EN: Only on weapons held by hostiles -->
+  <PWU_OnlyOnHostiles>Только для оружия в руках врагов</PWU_OnlyOnHostiles>
+  <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
+  <PWU_LastTraitSourceWarning>Предупреждение: это ваше единственное оружие с такой чертой. Если вы удалите черту, то не сможете добавлять её другому оружию, пока не найдёте ещё одно оружие с ней.</PWU_LastTraitSourceWarning>
+  <!-- EN: Adding this trait will sever the weapon's bond with {0}. -->
+  <PWU_NeverBondSeversBond>Добавление этой черты разорвёт связь оружия с {0}.</PWU_NeverBondSeversBond>
+  <!-- EN: Removing the persona from this weapon will sever its bond with {0}. Continue? -->
+  <PWU_BondSeveredWarning>Удаление личности из этого оружия разорвёт его связь с {0}. Продолжить?</PWU_BondSeveredWarning>
   <!-- EN: No traits match your search. -->
   <PWU_NoTraitsMatchSearch>Ни одна черта не соответствует вашему запросу.</PWU_NoTraitsMatchSearch>
-  <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
-  <PWU_NoTraitsDiscovered>Пока нет доступных черт.\n\nВстречайте оружие с личностью у торговцев Империи, в заданиях, среди реликвий или у врагов,\nчтобы открыть его черты для настройки.</PWU_NoTraitsDiscovered>
+  <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
+  <PWU_NoTraitsDiscovered>Пока нет доступных черт.\n\nНаходите оружие с личностью у торговцев Империи, в заданиях, среди реликвий или у врагов, чтобы открыть его черты.</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>Все доступные для этого оружия черты являются негативными. Отключите «Скрывать негативные черты» ниже, чтобы их увидеть.</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <PWU_NoTraitsAvailable>Ни одна черта не совместима с этим оружием.</PWU_NoTraitsAvailable>
 
   <!-- Dialog: Memory tab -->
-  <!-- EN: The weapon must host a persona before its memory can be wiped. -->
-  <PWU_MemoryRequiresPersona>В оружии должна быть личность, прежде чем его память можно будет стереть.</PWU_MemoryRequiresPersona>
+  <!-- EN: A weapon must have a persona before its memory can be wiped. -->
+  <PWU_MemoryRequiresPersona>Чтобы стереть память оружия, в нём должна быть личность.</PWU_MemoryRequiresPersona>
   <!-- EN: No change -->
   <PWU_MemoryNoWipe>Без изменений</PWU_MemoryNoWipe>
   <!-- EN: Wipe bonding -->
   <PWU_MemoryWipeBonding>Стереть связь</PWU_MemoryWipeBonding>
-  <!-- EN: Erase the persona's bond, and its kill memory with it. The weapon returns to bonding with the next pawn to equip it. -->
-  <PWU_MemoryWipeBondingDesc>Стереть связь личности, а вместе с ней и память об убийствах. Оружие снова сформирует связь со следующим, кто его экипирует.</PWU_MemoryWipeBondingDesc>
-  <!-- EN: Wipe kill tracker -->
-  <PWU_MemoryWipeKillTracker>Стереть счётчик убийств</PWU_MemoryWipeKillTracker>
-  <!-- EN: Erase the persona's memory of its kills. The bond is untouched. -->
-  <PWU_MemoryWipeKillTrackerDesc>Стереть память личности о совершённых убийствах. Связь останется нетронутой.</PWU_MemoryWipeKillTrackerDesc>
+  <!-- EN: Erase the persona's bond, and its memory of kills with it. The weapon will bond with the next person who equips it. -->
+  <PWU_MemoryWipeBondingDesc>Стереть связь личности, а вместе с ней и память об убийствах. Оружие сформирует связь со следующим, кто его экипирует.</PWU_MemoryWipeBondingDesc>
+  <!-- EN: Wipe kill memory -->
+  <PWU_MemoryWipeKillTracker>Стереть память об убийствах</PWU_MemoryWipeKillTracker>
+  <!-- EN: Erase the persona's memory of its kills. The bond will not be affected. -->
+  <PWU_MemoryWipeKillTrackerDesc>Стереть память личности о совершённых убийствах. Связь при этом не изменится.</PWU_MemoryWipeKillTrackerDesc>
   <!-- EN: Last kill: {0} days ago -->
   <PWU_MemoryLastKill>Последнее убийство: {0} дн. назад</PWU_MemoryLastKill>
   <!-- EN: Not bonded -->
@@ -143,7 +143,7 @@
   <PWU_MemoryNoKillMemory>Убийств не записано</PWU_MemoryNoKillMemory>
   <!-- EN: The freewielder trait already severs the bond -->
   <PWU_MemoryBondSeveredByTrait>Черта «свободолюбие» уже разрывает связь</PWU_MemoryBondSeveredByTrait>
-  <!-- EN: Severing the bond wipes kill memory too -->
+  <!-- EN: Severing the bond wipes the kill memory too -->
   <PWU_MemoryKillWipedByTrait>Разрыв связи стирает и память об убийствах</PWU_MemoryKillWipedByTrait>
   <!-- EN: memory wipe -->
   <PWU_MemoryWipeLabel>стирание памяти</PWU_MemoryWipeLabel>
@@ -161,35 +161,35 @@
   <PWU_WeaponFallback>оружие</PWU_WeaponFallback>
 
   <!-- Jobs -->
-  <!-- EN: Customizing {0} -->
-  <PWU_CustomizingWeapon>Настройка {0}</PWU_CustomizingWeapon>
-  <!-- EN: Adding {0} to {1} -->
-  <PWU_AddingTrait>Добавление {0} к {1}</PWU_AddingTrait>
-  <!-- EN: Removing {0} from {1} -->
-  <PWU_RemovingTrait>Удаление {0} из {1}</PWU_RemovingTrait>
-  <!-- EN: Renaming {0} -->
-  <PWU_RenamingWeapon>Переименование {0}</PWU_RenamingWeapon>
-  <!-- EN: Wiping memory of {0} -->
-  <PWU_WipingMemory>Стирание памяти {0}</PWU_WipingMemory>
-  <!-- EN: Updating appearance of {0} -->
-  <PWU_RestylingWeapon>Обновление внешнего вида {0}</PWU_RestylingWeapon>
-  <!-- EN: Placing {0} on {1} -->
-  <PWU_PlacingWeapon>Размещение {0} на {1}</PWU_PlacingWeapon>
-  <!-- EN: Gathering materials for {0} -->
-  <PWU_GatheringMaterials>Сбор материалов для {0}</PWU_GatheringMaterials>
-  <!-- EN: Admiring work -->
-  <PWU_AdmiringWork>Любование работой</PWU_AdmiringWork>
-  <!-- EN: {0} customization interrupted: ingredients lost before {1} could be applied. -->
-  <PWU_IngredientShortfall>Настройка {0} прервана: ингредиенты потеряны до того, как можно было применить {1}.</PWU_IngredientShortfall>
-  <!-- EN: {0} customization interrupted: workbench is no longer available. -->
+  <!-- EN: customizing {0}. -->
+  <PWU_CustomizingWeapon>настраивает {0}</PWU_CustomizingWeapon>
+  <!-- EN: adding {0} to {1}. -->
+  <PWU_AddingTrait>добавляет {0} к {1}</PWU_AddingTrait>
+  <!-- EN: removing {0} from {1}. -->
+  <PWU_RemovingTrait>удаляет {0} из {1}</PWU_RemovingTrait>
+  <!-- EN: renaming {0}. -->
+  <PWU_RenamingWeapon>переименовывает {0}</PWU_RenamingWeapon>
+  <!-- EN: wiping memory of {0}. -->
+  <PWU_WipingMemory>стирает память у {0}</PWU_WipingMemory>
+  <!-- EN: updating appearance of {0}. -->
+  <PWU_RestylingWeapon>меняет внешний вид {0}</PWU_RestylingWeapon>
+  <!-- EN: placing {0} on {1}. -->
+  <PWU_PlacingWeapon>размещает {0} на {1}</PWU_PlacingWeapon>
+  <!-- EN: gathering ingredients for {0}. -->
+  <PWU_GatheringMaterials>собирает ингредиенты для {0}</PWU_GatheringMaterials>
+  <!-- EN: admiring work. -->
+  <PWU_AdmiringWork>любуется работой</PWU_AdmiringWork>
+  <!-- EN: {0} customization interrupted: ingredients were lost before {1} could be applied. -->
+  <PWU_IngredientShortfall>Настройка {0} прервана: ингредиенты были потеряны до того, как удалось применить {1}.</PWU_IngredientShortfall>
+  <!-- EN: {0} customization interrupted: the workbench is no longer available. -->
   <PWU_BailWorkbenchUnavailable>Настройка {0} прервана: верстак больше недоступен.</PWU_BailWorkbenchUnavailable>
-  <!-- EN: {0} customization interrupted: workbench became unreachable. -->
+  <!-- EN: {0} customization interrupted: the workbench can no longer be reached. -->
   <PWU_BailWorkbenchUnreachable>Настройка {0} прервана: верстак стал недосягаем.</PWU_BailWorkbenchUnreachable>
-  <!-- EN: {0} customization interrupted: workbench has no power or fuel. -->
+  <!-- EN: {0} customization interrupted: the workbench has no power or fuel. -->
   <PWU_BailWorkbenchInactive>Настройка {0} прервана: верстак обесточен или у него нет топлива.</PWU_BailWorkbenchInactive>
-  <!-- EN: {0} customization interrupted: weapon was lost. -->
+  <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <PWU_BailWeaponLost>Настройка {0} прервана: оружие утеряно.</PWU_BailWeaponLost>
-  <!-- EN: {0} customization interrupted: weapon is no longer accessible. -->
+  <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
   <PWU_BailWeaponInaccessible>Настройка {0} прервана: оружие больше недоступно.</PWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
   <PWU_BailIngredientLost>Настройка {0} прервана: ингредиент потерян при переноске.</PWU_BailIngredientLost>
@@ -211,10 +211,10 @@
   <PWU_BailOpRestyleFailed>Настройка {0} прервана: произошла ошибка при обновлении внешнего вида.</PWU_BailOpRestyleFailed>
   <!-- EN: {0} customization failed unexpectedly. -->
   <PWU_BailUnexpected>Настройка {0} неожиданно прервалась.</PWU_BailUnexpected>
-  <!-- EN: {0} customization interrupted: the customization dialog could not be opened. See log. -->
-  <PWU_BailDialogOpenFailed>Настройка {0} прервана: не удалось открыть диалог настройки. См. лог.</PWU_BailDialogOpenFailed>
-  <!-- EN: {0} customization dialog errored and was closed. See log. -->
-  <PWU_DialogErrored>В диалоге настройки {0} произошла ошибка, окно закрыто. См. лог.</PWU_DialogErrored>
+  <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
+  <PWU_BailDialogOpenFailed>Настройка {0} прервана: не удалось открыть окно настройки. Для получения подробной информации посмотрите журнал.</PWU_BailDialogOpenFailed>
+  <!-- EN: The customization window for {0} closed because of an error. See error log for more information. -->
+  <PWU_DialogErrored>Окно настройки {0} закрыто из-за ошибки. Для получения подробной информации посмотрите журнал.</PWU_DialogErrored>
 
   <!-- Settings: Section headers -->
   <!-- EN: Persona Weapons Unbound -->
@@ -233,8 +233,8 @@
   <PWU_SettingsHaulPlanner>Переноска ингредиентов</PWU_SettingsHaulPlanner>
   <!-- EN: Miscellaneous -->
   <PWU_SettingsMiscellaneous>Разное</PWU_SettingsMiscellaneous>
-  <!-- EN: VEF texture customization -->
-  <PWU_SettingsVpweIntegration>Настройка текстур VEF</PWU_SettingsVpweIntegration>
+  <!-- EN: Texture customization -->
+  <PWU_SettingsVpweIntegration>Настройка текстур</PWU_SettingsVpweIntegration>
 
   <!-- Settings: Reusable label suffixes (each includes a leading space) -->
   <!-- EN:  (default) -->
@@ -249,104 +249,120 @@
   <PWU_RestartRequiredSuffix> (требуется перезапуск)</PWU_RestartRequiredSuffix>
   <!-- EN:  (unavailable) -->
   <PWU_UnavailableSuffix> (недоступно)</PWU_UnavailableSuffix>
+  <!-- {0} = the name of the mod or DLC a setting needs, e.g. Vanilla Skills Expanded. Shown only while it is missing -->
+  <!-- EN:  (requires {0}) -->
+  <PWU_RequiresSuffix> (требуется {0})</PWU_RequiresSuffix>
+  <!-- A mod's name, used only when the mod is not installed. Do not translate -->
+  <!-- EN: Vanilla Skills Expanded -->
+  <PWU_ModNameVse>Vanilla Skills Expanded</PWU_ModNameVse>
+  <!-- EN: Vanilla Expanded Framework -->
+  <PWU_ModNameVef>Vanilla Expanded Framework</PWU_ModNameVef>
+  <!-- EN: Vanilla Persona Weapons Expanded -->
+  <PWU_ModNameVpwe>Vanilla Persona Weapons Expanded</PWU_ModNameVpwe>
+
+  <!-- Settings: A checkbox's default, as the last argument of its tooltip ("Default: {0}.") -->
+  <!-- EN: enabled -->
+  <PWU_Enabled>включено</PWU_Enabled>
+  <!-- EN: disabled -->
+  <PWU_Disabled>отключено</PWU_Disabled>
 
   <!-- Settings: Persona costs -->
-  <!-- EN: First trait costs an AI persona core -->
+  <!-- EN: First trait costs a persona core -->
   <PWU_FirstTraitCostsPersonaCore>Первая черта требует ядро ИИ</PWU_FirstTraitCostsPersonaCore>
-  <!-- EN: When enabled (default), adding the first trait to a base weapon installs an AI persona core, which is refunded when the last trait is removed and the weapon reverts to base. When disabled, the first trait added and the last trait removed are priced like any other change: advanced components (scaled by weapon quality per the table below), which are never refunded. -->
-  <PWU_FirstTraitCostsPersonaCoreDesc>При включении (по умолчанию) добавление первой черты к базовому оружию устанавливает ядро ИИ, которое возвращается, когда удаляется последняя черта и оружие возвращается к базовой форме. При отключении добавление первой черты и удаление последней оплачиваются как любое другое изменение: продвинутыми компонентами (с учётом качества оружия по таблице ниже), которые никогда не возвращаются.</PWU_FirstTraitCostsPersonaCoreDesc>
+  <!-- EN: When enabled, adding the first trait to a weapon will install a persona core in it, and removing the last trait will return the core. When disabled, both will cost advanced components like any other trait change. Default: {0}. -->
+  <PWU_FirstTraitCostsPersonaCoreDesc>При включении добавление первой черты установит в оружие ядро ИИ, а удаление последней вернёт это ядро. При отключении и то и другое будет стоить продвинутые компоненты, как любое другое изменение черты. По умолчанию: {0}.</PWU_FirstTraitCostsPersonaCoreDesc>
   <!-- EN: Base component cost per trait change: {0} -->
   <PWU_TraitChangeBaseComponentCost>Базовая стоимость в компонентах за изменение черты: {0}</PWU_TraitChangeBaseComponentCost>
-  <!-- EN: Advanced components charged for every trait change that doesn't cross the base/persona boundary (both additions and removals cost, neither refunds). Charged regardless of the weapon's quality. Installing a persona core on the first trait, or refunding it on the last, is unaffected by this setting. -->
-  <PWU_TraitChangeBaseComponentCostDesc>Продвинутые компоненты, взимаемые за каждое изменение черты, не пересекающее границу между базовым оружием и оружием с личностью (платны и добавления, и удаления; возврата нет). Взимаются независимо от качества оружия. Установка ядра ИИ при добавлении первой черты и его возврат при удалении последней не зависят от этой настройки.</PWU_TraitChangeBaseComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to add or remove a trait, before any quality surcharge. These components are never returned. Default: {0}. -->
+  <PWU_TraitChangeBaseComponentCostDesc>Столько продвинутых компонентов стоит добавить или удалить черту, не считая надбавки за качество. Эти компоненты не возвращаются. По умолчанию: {0}.</PWU_TraitChangeBaseComponentCostDesc>
   <!-- EN: Quality surcharge threshold: {0} -->
   <PWU_TraitChangeQualitySurchargeThreshold>Порог надбавки за качество: {0}</PWU_TraitChangeQualitySurchargeThreshold>
-  <!-- EN: The weapon quality tier at which the per-level component surcharge below starts applying. Trait changes on weapons at or below this quality cost only the base component amount. -->
-  <PWU_TraitChangeQualitySurchargeThresholdDesc>Уровень качества оружия, выше которого начинает действовать указанная ниже надбавка за каждый уровень. Изменения черт на оружии этого качества или ниже стоят только базовое количество компонентов.</PWU_TraitChangeQualitySurchargeThresholdDesc>
+  <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargeThresholdDesc>Наивысшее качество оружия, за которое надбавка не взимается. За каждый уровень качества выше него к каждому изменению черты добавляется надбавка, указанная ниже. По умолчанию: {0}.</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
   <PWU_TraitChangeQualitySurchargePerLevel>Надбавка за каждый уровень качества: {0}</PWU_TraitChangeQualitySurchargePerLevel>
-  <!-- EN: Extra advanced components charged per quality tier above the surcharge threshold. For example, at the default threshold (Normal) and per-level value (1), a Masterwork weapon costs 3 more components per trait change than the base amount. -->
-  <PWU_TraitChangeQualitySurchargePerLevelDesc>Дополнительные продвинутые компоненты, взимаемые за каждый уровень качества выше порога надбавки. Например, при пороге по умолчанию («нормально») и надбавке 1 за уровень оружие качества «шедевр» обходится на 3 компонента дороже базовой стоимости за каждое изменение черты.</PWU_TraitChangeQualitySurchargePerLevelDesc>
+  <!-- EN: The number of extra advanced components a trait change costs for each quality level above the surcharge threshold. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargePerLevelDesc>Сколько дополнительных продвинутых компонентов стоит изменение черты за каждый уровень качества выше порога надбавки. По умолчанию: {0}.</PWU_TraitChangeQualitySurchargePerLevelDesc>
   <!-- EN: Advanced components required per trait change, by weapon quality: -->
   <PWU_CostTableHeader>Продвинутых компонентов за изменение черты, по качеству оружия:</PWU_CostTableHeader>
   <!-- EN: - -->
   <PWU_CostTableNotApplicable>-</PWU_CostTableNotApplicable>
   <!-- {0} = minimum weapon quality setting (quality label) -->
-  <!-- EN: Weapons of this quality can't be customized: the minimum weapon quality prerequisite is set to {0}. -->
-  <PWU_CostTableNotApplicableDesc>Оружие этого качества нельзя настраивать: минимальное качество оружия установлено на «{0}».</PWU_CostTableNotApplicableDesc>
+  <!-- EN: Weapons of this quality cannot be customized, because the minimum weapon quality is set to {0}. -->
+  <PWU_CostTableNotApplicableDesc>Оружие этого качества нельзя настраивать, потому что минимальное качество оружия установлено на «{0}».</PWU_CostTableNotApplicableDesc>
 
   <!-- Settings: Memory costs -->
   <!-- EN: Bond wipe component cost: {0} -->
   <PWU_WipeBondingComponentCost>Стоимость стирания связи в компонентах: {0}</PWU_WipeBondingComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's bond, returning it to bond-on-next-equip. -->
-  <PWU_WipeBondingComponentCostDesc>Продвинутые компоненты, взимаемые за стирание связи оружия с личностью; после этого оружие снова сформирует связь со следующим, кто его экипирует.</PWU_WipeBondingComponentCostDesc>
-  <!-- EN: Kill tracker wipe component cost: {0} -->
-  <PWU_WipeKillTrackerComponentCost>Стоимость стирания счётчика убийств в компонентах: {0}</PWU_WipeKillTrackerComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's kill memory. -->
-  <PWU_WipeKillTrackerComponentCostDesc>Продвинутые компоненты, взимаемые за стирание памяти об убийствах у оружия с личностью.</PWU_WipeKillTrackerComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's bond. Default: {0}. -->
+  <PWU_WipeBondingComponentCostDesc>Количество продвинутых компонентов, которое требуется, чтобы стереть связь оружия с владельцем. По умолчанию: {0}.</PWU_WipeBondingComponentCostDesc>
+  <!-- EN: Kill memory wipe component cost: {0} -->
+  <PWU_WipeKillTrackerComponentCost>Стоимость стирания памяти об убийствах в компонентах: {0}</PWU_WipeKillTrackerComponentCost>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's memory of its kills. Default: {0}. -->
+  <PWU_WipeKillTrackerComponentCostDesc>Стирание памяти оружия об убийствах требует столько продвинутых компонентов. По умолчанию: {0}.</PWU_WipeKillTrackerComponentCostDesc>
 
   <!-- Settings: Prerequisites -->
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>Минимальное качество оружия: {0}</PWU_MinimumQuality>
-  <!-- EN: Restrict customization to weapons of at least this quality. Awful imposes no restriction. Weapons below the minimum will still show the customization option, but it will be disabled with an explanation. -->
-  <PWU_MinimumQualityDesc>Ограничивает настройку оружием как минимум этого качества. Значение «ужасно» не налагает ограничений. Оружие ниже минимального качества всё равно будет показывать опцию настройки, но она будет отключена с пояснением.</PWU_MinimumQualityDesc>
+  <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
+  <PWU_MinimumQualityDesc>Самое низкое качество, при котором оружие всё ещё можно настроить. При значении «ужасно» подходит любое оружие. По умолчанию: {0}.</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>Требовать исследования настройки</PWU_RequireCustomizationResearch>
-  <!-- {0} = bladelink customization (research label) -->
-  <!-- EN: Require the completion of the {0} research project before customizing weapons. When disabled, the project is hidden from the research tree. -->
-  <PWU_RequireCustomizationResearchDesc>Требовать завершения исследования «{0}» перед настройкой оружия. При отключении проект скрывается из дерева исследований.</PWU_RequireCustomizationResearchDesc>
+  <!-- {0} = bladelink customization (research label), {1} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, a weapon can only be customized after researching {0}. When disabled, the project will be hidden from the research window. Default: {1}. -->
+  <PWU_RequireCustomizationResearchDesc>При включении оружие можно настроить только после исследования «{0}». При отключении этот проект будет скрыт с экрана исследований. По умолчанию: {1}.</PWU_RequireCustomizationResearchDesc>
   <!-- EN: Techprints required: {0} -->
   <PWU_TechprintCount>Требуемые чертежи: {0}</PWU_TechprintCount>
-  <!-- {0} = bladelink customization (research label) -->
-  <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
-  <PWU_TechprintCountDesc>Количество чертежей «{0}», необходимых для завершения исследования, в дополнение к его стоимости в очках исследования. Значение 0 полностью убирает требование чертежей, и торговцы перестают продавать чертёж. Вступает в силу немедленно, перезапуск не требуется.</PWU_TechprintCountDesc>
+  <!-- {0} = bladelink customization (research label), {1} = the default count -->
+  <!-- EN: The number of {0} techprints needed to finish the research, on top of its research cost. At 0, no techprint is needed and traders will not stock it. Default: {1}. -->
+  <PWU_TechprintCountDesc>Количество чертежей «{0}», необходимых для завершения исследования, в дополнение к стоимости самого исследования. При значении 0 чертёж не нужен, и торговцы не будут его продавать. По умолчанию: {1}.</PWU_TechprintCountDesc>
   <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
   <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
   <PWU_TechprintCountUnavailableDesc>Другой мод убрал из игры чертёж «{0}», поэтому для этого исследования чертёж не потребуется.</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>Требовать минимальный навык</PWU_SkillCheckEnable>
-  <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
-  <PWU_SkillCheckEnableDesc>Требовать определённый навык, прежде чем можно будет настроить личность оружия. Ниже выберите, чей навык проверяется, какой именно навык и что требуется.</PWU_SkillCheckEnableDesc>
+  <!-- EN: When enabled, customizing a weapon will require skill. The options below set whose skill counts, which skill is checked and how much is needed. Default: {0}. -->
+  <PWU_SkillCheckEnableDesc>При включении для настройки оружия потребуется определённый навык. Параметры ниже задают, чей навык учитывается, какой именно навык проверяется и сколько его нужно. По умолчанию: {0}.</PWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
   <PWU_SkillCheckSubject>Проверка навыка применяется к</PWU_SkillCheckSubject>
-  <!-- EN: Whose skill is checked. Which skill, and what is required, are set below. -->
-  <PWU_SkillCheckSubjectDesc>Чей навык проверяется. Какой именно навык и что требуется, задаётся ниже.</PWU_SkillCheckSubjectDesc>
+  <!-- EN: The colonist whose skill must meet the requirement. -->
+  <PWU_SkillCheckSubjectDesc>Поселенец, чей навык должен соответствовать требованию.</PWU_SkillCheckSubjectDesc>
   <!-- EN: No one -->
   <PWU_SkillCheckSubjectNone>Ни к кому</PWU_SkillCheckSubjectNone>
-  <!-- EN: Any pawn can customize persona weapons. -->
-  <PWU_SkillCheckSubjectNoneDesc>Настраивать оружие с личностью может любой персонаж.</PWU_SkillCheckSubjectNoneDesc>
-  <!-- EN: The pawn doing the customization -->
-  <PWU_SkillCheckSubjectPawn>Персонаж, выполняющий настройку</PWU_SkillCheckSubjectPawn>
-  <!-- EN: The pawn ordered to customize the weapon must meet the requirement. When selecting a pawn for a weapon on the ground, hovering an under-skilled colonist shows their shortfall. -->
-  <PWU_SkillCheckSubjectPawnDesc>Требованию должен соответствовать персонаж, получивший приказ настроить оружие. При выборе персонажа для оружия на земле наведение курсора на поселенца с недостаточным навыком показывает, чего ему не хватает.</PWU_SkillCheckSubjectPawnDesc>
+  <!-- EN: Anyone can customize persona weapons. -->
+  <PWU_SkillCheckSubjectNoneDesc>Настраивать оружие с личностью может кто угодно.</PWU_SkillCheckSubjectNoneDesc>
+  <!-- EN: The colonist doing the work -->
+  <PWU_SkillCheckSubjectPawn>Поселенец, выполняющий работу</PWU_SkillCheckSubjectPawn>
+  <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
+  <PWU_SkillCheckSubjectPawnDesc>Поселенец, получивший приказ настроить оружие, должен сам обладать этим навыком.</PWU_SkillCheckSubjectPawnDesc>
   <!-- EN: The most skilled colonist on the map -->
   <PWU_SkillCheckSubjectMap>Самый умелый поселенец на карте</PWU_SkillCheckSubjectMap>
-  <!-- EN: Any colonist on the weapon's map may meet the requirement on the colony's behalf. The pawn doing the work does not need the skill themselves. -->
-  <PWU_SkillCheckSubjectMapDesc>Требованию от имени колонии может соответствовать любой поселенец на карте, где лежит оружие. Самому исполнителю этот навык не нужен.</PWU_SkillCheckSubjectMapDesc>
+  <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
+  <PWU_SkillCheckSubjectMapDesc>Этим навыком должен обладать хотя бы один поселенец на карте, где лежит оружие. Тому, кто выполняет работу, он не нужен.</PWU_SkillCheckSubjectMapDesc>
   <!-- EN: The most skilled colonist anywhere -->
   <PWU_SkillCheckSubjectWorld>Самый умелый поселенец где угодно</PWU_SkillCheckSubjectWorld>
-  <!-- EN: Any colonist anywhere in the world, including caravans and transports, may meet the requirement on the colony's behalf. -->
-  <PWU_SkillCheckSubjectWorldDesc>Требованию от имени колонии может соответствовать любой поселенец в мире, включая караваны и транспортные капсулы.</PWU_SkillCheckSubjectWorldDesc>
-  <!-- EN: Has no effect while the skill check applies to no one. -->
-  <PWU_SkillCheckNoEffect>Не действует, пока проверка навыка ни к кому не применяется.</PWU_SkillCheckNoEffect>
+  <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
+  <PWU_SkillCheckSubjectWorldDesc>Этим навыком должен обладать хотя бы один из ваших поселенцев, где бы он ни находился, в том числе в караванах и транспортных капсулах.</PWU_SkillCheckSubjectWorldDesc>
+  <!-- EN: This setting has no effect while the skill check applies to no one. -->
+  <PWU_SkillCheckNoEffect>Эта настройка не действует, пока проверка навыка ни к кому не применяется.</PWU_SkillCheckNoEffect>
   <!-- The radio labels under this heading are vanilla's own skill labels (Intellectual, Crafting) -->
   <!-- EN: Skill checked -->
   <PWU_SkillCheckSkill>Проверяемый навык</PWU_SkillCheckSkill>
-  <!-- EN: Which skill the check reads. Reprogramming a persona is closer to hacking its AI than reworking the weapon, so Intellectual is the default. Choose Crafting to treat it as workbench craftsmanship instead. -->
-  <PWU_SkillCheckSkillDesc>Какой навык проверяется. Перепрограммирование личности ближе к взлому её ИИ, чем к переделке оружия, поэтому по умолчанию выбран навык «Умственный труд». Выберите «Ремесло», чтобы считать это работой мастера за верстаком.</PWU_SkillCheckSkillDesc>
-  <!-- EN: Check the pawn's Intellectual skill: the persona is reprogrammed by hacking its AI. -->
-  <PWU_SkillCheckSkillIntellectualDesc>Проверять навык «Умственный труд»: личность перепрограммируется взломом её ИИ.</PWU_SkillCheckSkillIntellectualDesc>
-  <!-- EN: Check the pawn's Crafting skill: the persona is reworked as a piece of craftsmanship at the bench. -->
-  <PWU_SkillCheckSkillCraftingDesc>Проверять навык «Ремесло»: личность переделывается как изделие мастера за верстаком.</PWU_SkillCheckSkillCraftingDesc>
+  <!-- EN: The skill that must meet the requirement. -->
+  <PWU_SkillCheckSkillDesc>Навык, который должен соответствовать требованию.</PWU_SkillCheckSkillDesc>
+  <!-- EN: Customizing a persona is treated as hacking its AI, so intellectual skill is checked. -->
+  <PWU_SkillCheckSkillIntellectualDesc>Настройка личности считается взломом её ИИ, поэтому проверяется навык «Умственный труд».</PWU_SkillCheckSkillIntellectualDesc>
+  <!-- EN: Customizing a persona is treated as work on the weapon itself, so crafting skill is checked. -->
+  <PWU_SkillCheckSkillCraftingDesc>Настройка личности считается работой над самим оружием, поэтому проверяется навык «Ремесло».</PWU_SkillCheckSkillCraftingDesc>
   <!-- EN: Skill requirement -->
   <PWU_SkillCheckKind>Требование к навыку</PWU_SkillCheckKind>
-  <!-- EN: What the checked pawn must have. Every level below is required in the checked skill. -->
-  <PWU_SkillCheckKindDesc>Что должен иметь проверяемый персонаж. Все указанные ниже уровни требуются в проверяемом навыке.</PWU_SkillCheckKindDesc>
+  <!-- EN: How much skill is required. -->
+  <PWU_SkillCheckKindDesc>Сколько навыка требуется.</PWU_SkillCheckKindDesc>
   <!-- EN: Based on the weapon's crafting recipe -->
   <PWU_SkillCheckKindRecipe>По рецепту крафта оружия</PWU_SkillCheckKindRecipe>
   <!-- {0} = comma-separated list of tech-tier entries, each formatted with PWU_SkillCheckTierEntry -->
-  <!-- EN: Require the skill level the weapon's crafting recipe demands, so whoever could craft a weapon could reprogram its persona. Weapons without a recipe, or whose only recipe is disabled above, require a minimum set by tech level: {0}. -->
-  <PWU_SkillCheckKindRecipeDesc>Требовать уровень навыка, которого требует рецепт крафта оружия, так что перепрограммировать его личность может каждый, кто мог бы создать такое оружие. Для оружия без рецепта или с единственным рецептом, отключённым выше, требуется минимум, заданный технологическим уровнем: {0}.</PWU_SkillCheckKindRecipeDesc>
+  <!-- EN: Require the skill level that the weapon's crafting recipe requires. A weapon without a recipe will require a minimum level set by its tech level: {0}. -->
+  <PWU_SkillCheckKindRecipeDesc>Требуется тот же уровень навыка, что и у рецепта крафта оружия. Для оружия без рецепта действует минимальный уровень, заданный его технологическим уровнем: {0}.</PWU_SkillCheckKindRecipeDesc>
   <!-- {0} = tech level (lowercase), {1} = required level -->
   <!-- EN: {0} {1} -->
   <PWU_SkillCheckTierEntry>{0} {1}</PWU_SkillCheckTierEntry>
@@ -359,87 +375,90 @@
   <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = required level -->
   <!-- EN: Minimum {0} skill: {1} -->
   <PWU_SkillCheckKindFlat>Минимальный навык «{0}»: {1}</PWU_SkillCheckKindFlat>
-  <!-- {0} = skill label (lowercase, e.g. intellectual) -->
-  <!-- EN: Require at least this {0} skill level for every weapon. -->
-  <PWU_SkillCheckKindFlatDesc>Требовать для любого оружия не ниже этого уровня навыка «{0}».</PWU_SkillCheckKindFlatDesc>
-  <!-- EN: Adjusting this selects the minimum skill option. -->
-  <PWU_SkillCheckFlatSliderSelects>При изменении выбирается вариант с минимальным навыком.</PWU_SkillCheckFlatSliderSelects>
-  <!-- {0} = Vanilla Skills Expanded expertise label (Hacking for Intellectual, Weaponsmithing for Crafting) -->
-  <!-- EN: {0} expertise (Vanilla Skills Expanded) -->
-  <PWU_SkillCheckKindExpertise>Мастерство «{0}» (Vanilla Skills Expanded)</PWU_SkillCheckKindExpertise>
-  <!-- EN: Require the {0} expertise from Vanilla Skills Expanded. -->
-  <PWU_SkillCheckKindExpertiseDesc>Требовать мастерство «{0}» из Vanilla Skills Expanded.</PWU_SkillCheckKindExpertiseDesc>
+  <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = the default level -->
+  <!-- EN: Require at least this {0} skill level for every weapon. Default: {1}. -->
+  <PWU_SkillCheckKindFlatDesc>Требовать для любого оружия не ниже этого уровня навыка «{0}». По умолчанию: {1}.</PWU_SkillCheckKindFlatDesc>
+  <!-- EN: Adjusting this slider will select the minimum skill option. -->
+  <PWU_SkillCheckFlatSliderSelects>При изменении этого ползунка выбирается вариант с минимальным навыком.</PWU_SkillCheckFlatSliderSelects>
+  <!-- {0} = Vanilla Skills Expanded expertise label (hacking for Intellectual, weaponsmithing for Crafting); the result is capitalized in code -->
+  <!-- EN: {0} expertise -->
+  <PWU_SkillCheckKindExpertise>Мастерство «{0}»</PWU_SkillCheckKindExpertise>
+  <!-- {0} = the expertise label as above, {1} = Vanilla Skills Expanded (the mod's name) -->
+  <!-- EN: Require the {0} expertise from {1}. -->
+  <PWU_SkillCheckKindExpertiseDesc>Требовать мастерство «{0}» из мода {1}.</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
   <PWU_EnableMonoswordRecipe>Включить рецепт крафта мономеча</PWU_EnableMonoswordRecipe>
-  <!-- {0} = make monosword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableMonoswordRecipeDesc>Показывать задание «{0}» у верстака «{1}» (требуется исследование «{2}»). Отключение лишь скрывает его из меню «Добавить задание»; уже добавленные задания продолжают выполняться.</PWU_EnableMonoswordRecipeDesc>
+  <!-- {0} = make monosword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableMonoswordRecipeDesc>При включении задание «{0}» можно будет добавить на «{1}» после завершения исследования «{2}». При отключении добавить его нельзя, но уже добавленные задания продолжат выполняться. По умолчанию: {3}.</PWU_EnableMonoswordRecipeDesc>
   <!-- EN: Enable plasmasword crafting recipe -->
   <PWU_EnablePlasmaswordRecipe>Включить рецепт крафта плазменного меча</PWU_EnablePlasmaswordRecipe>
-  <!-- {0} = make plasmasword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnablePlasmaswordRecipeDesc>Показывать задание «{0}» у верстака «{1}» (требуется исследование «{2}»). Отключение лишь скрывает его из меню «Добавить задание»; уже добавленные задания продолжают выполняться.</PWU_EnablePlasmaswordRecipeDesc>
+  <!-- {0} = make plasmasword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnablePlasmaswordRecipeDesc>При включении задание «{0}» можно будет добавить на «{1}» после завершения исследования «{2}». При отключении добавить его нельзя, но уже добавленные задания продолжат выполняться. По умолчанию: {3}.</PWU_EnablePlasmaswordRecipeDesc>
   <!-- EN: Enable zeushammer crafting recipe -->
   <PWU_EnableZeushammerRecipe>Включить рецепт крафта электромолота</PWU_EnableZeushammerRecipe>
-  <!-- {0} = make zeushammer (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableZeushammerRecipeDesc>Показывать задание «{0}» у верстака «{1}» (требуется исследование «{2}»). Отключение лишь скрывает его из меню «Добавить задание»; уже добавленные задания продолжают выполняться.</PWU_EnableZeushammerRecipeDesc>
+  <!-- {0} = make zeushammer (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableZeushammerRecipeDesc>При включении задание «{0}» можно будет добавить на «{1}» после завершения исследования «{2}». При отключении добавить его нельзя, но уже добавленные задания продолжат выполняться. По умолчанию: {3}.</PWU_EnableZeushammerRecipeDesc>
   <!-- EN: Enable persona core crafting recipe -->
   <PWU_EnablePersonaCoreRecipe>Включить рецепт крафта ядра ИИ</PWU_EnablePersonaCoreRecipe>
-  <!-- {0} = make persona core (recipe label), {1} = fabrication bench (vanilla bench label), {2} = machine persuasion (vanilla research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Off by default, since vanilla persona cores can only be found or traded for. Bills already queued keep producing either way. -->
-  <PWU_EnablePersonaCoreRecipeDesc>Показывать задание «{0}» у верстака «{1}» (требуется исследование «{2}»). По умолчанию выключено, так как в ванильной игре ядро ИИ можно только найти или выменять. Уже добавленные задания продолжают выполняться в любом случае.</PWU_EnablePersonaCoreRecipeDesc>
+  <!-- {0} = make persona core (recipe label), {1} = fabrication bench (vanilla bench label), {2} = machine persuasion (vanilla research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, persona cores can only be found or traded for, as in the base game. Default: {3}. -->
+  <PWU_EnablePersonaCoreRecipeDesc>При включении задание «{0}» можно будет добавить на «{1}» после завершения исследования «{2}». При отключении ядра ИИ можно будет только найти или выменять, как в ванильной игре. По умолчанию: {3}.</PWU_EnablePersonaCoreRecipeDesc>
   <!-- EN: Persona core component cost: {0} -->
   <PWU_PersonaCoreRecipeComponentCost>Стоимость ядра ИИ в компонентах: {0}</PWU_PersonaCoreRecipeComponentCost>
-  <!-- EN: Advanced components required to craft one persona core. Takes effect immediately, no restart needed; queued bills are repriced too. -->
-  <PWU_PersonaCoreRecipeComponentCostDesc>Продвинутые компоненты, необходимые для крафта одного ядра ИИ. Вступает в силу немедленно, перезапуск не требуется; стоимость уже добавленных заданий тоже пересчитывается.</PWU_PersonaCoreRecipeComponentCostDesc>
+  <!-- EN: The number of advanced components needed to craft one persona core. Default: {0}. -->
+  <PWU_PersonaCoreRecipeComponentCostDesc>Количество продвинутых компонентов, необходимых для создания одного ядра ИИ. По умолчанию: {0}.</PWU_PersonaCoreRecipeComponentCostDesc>
   <!-- EN: Persona core crafting skill required: {0} -->
   <PWU_PersonaCoreRecipeMinSkill>Требуемый навык ремесла для крафта ядра ИИ: {0}</PWU_PersonaCoreRecipeMinSkill>
-  <!-- EN: Minimum Crafting skill a colonist needs to work the persona core bill. Setting this to 0 removes the skill requirement entirely. Takes effect immediately, no restart needed. -->
-  <PWU_PersonaCoreRecipeMinSkillDesc>Минимальный навык «Ремесло», необходимый поселенцу для работы над заданием крафта ядра ИИ. Значение 0 полностью убирает требование навыка. Вступает в силу немедленно, перезапуск не требуется.</PWU_PersonaCoreRecipeMinSkillDesc>
+  <!-- EN: The crafting skill a colonist needs to work on the persona core bill. At 0, there is no skill requirement. Default: {0}. -->
+  <PWU_PersonaCoreRecipeMinSkillDesc>Навык «Ремесло», который нужен поселенцу для работы над заданием по созданию ядра ИИ. При значении 0 навык не требуется. По умолчанию: {0}.</PWU_PersonaCoreRecipeMinSkillDesc>
 
   <!-- Settings: Miscellaneous -->
-  <!-- EN: Allow weapon def conversion -->
-  <PWU_AllowDefConversion>Разрешить преобразование определения оружия</PWU_AllowDefConversion>
-  <!-- EN: Allow weapons to convert between base and persona defs during customization. When disabled, only already-persona weapons can be customized, and removing all traits keeps the weapon as a zero-trait persona weapon instead of reverting to its base weapon. -->
-  <PWU_AllowDefConversionDesc>Разрешить оружию преобразовываться между базовым определением и определением с личностью во время настройки. При отключении настраивать можно только оружие, уже обладающее личностью, а после удаления всех черт оружие останется оружием с личностью без единой черты вместо возврата к базовому оружию.</PWU_AllowDefConversionDesc>
+  <!-- EN: Allow giving weapons a persona -->
+  <PWU_AllowDefConversion>Разрешить наделять оружие личностью</PWU_AllowDefConversion>
+  <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
+  <PWU_AllowDefConversionDesc>При включении добавление черты оружию без личности превратит его в версию с личностью, а удаление всех черт вернёт его обратно. При отключении настраивать можно только оружие с личностью, а оружие, у которого не осталось черт, останется с личностью. По умолчанию: {0}.</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>Ограничивать количество черт</PWU_EnforceMaxTraitLimit>
-  <!-- EN: Vanilla persona weapons generate with no more than two traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as exclusion restrictions still apply). -->
-  <PWU_EnforceMaxTraitLimitDesc>В ванильной версии оружие с личностью генерируется не более чем с двумя чертами. Включите эту опцию, чтобы соблюдать то же ограничение при настройке. Отключите, чтобы разрешить любое количество черт (другие правила, такие как ограничения несовместимости, всё ещё действуют).</PWU_EnforceMaxTraitLimitDesc>
-  <!-- EN: Enforce sole-trait restrictions -->
+  <!-- {0} = the most traits a persona weapon is generated with (2 in the base game), {1} = the default (enabled or disabled) -->
+  <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
+  <PWU_EnforceMaxTraitLimitDesc>Число черт у оружия с личностью, найденного в мире, никогда не превышает {0}. При включении то же ограничение действует при настройке. При отключении у оружия может быть любое число черт, не конфликтующих друг с другом. По умолчанию: {1}.</PWU_EnforceMaxTraitLimitDesc>
+  <!-- EN: Enforce lone trait restrictions -->
   <PWU_EnforceSoleTrait>Ограничивать единственную черту</PWU_EnforceSoleTrait>
-  <!-- EN: Some traits cannot be the only trait on a weapon during vanilla generation. Enable this to enforce the same restriction during customization. -->
-  <PWU_EnforceSoleTraitDesc>Некоторые черты не могут быть единственными на оружии при ванильной генерации. Включите эту опцию, чтобы соблюдать то же ограничение при настройке.</PWU_EnforceSoleTraitDesc>
+  <!-- EN: Some traits never appear as the only trait on a persona weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
+  <PWU_EnforceSoleTraitDesc>Некоторые черты никогда не бывают единственными у оружия с личностью, найденного в мире. При включении то же ограничение действует при настройке. По умолчанию: {0}.</PWU_EnforceSoleTraitDesc>
   <!-- EN: Restrict available traits to discovered weapons -->
   <PWU_RestrictTraitsToDiscovered>Ограничить доступные черты обнаруженным оружием</PWU_RestrictTraitsToDiscovered>
-  <!-- EN: A lightweight progression system: when enabled, the customization dialog only offers traits found on persona weapons the colony has seen: unfogged and unsealed on a loaded map, or carried in a player-faction caravan. Weapons carried by hostiles count too, but their traits stay disabled until the weapon is captured. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
-  <PWU_RestrictTraitsToDiscoveredDesc>Облегчённая система прогрессии: при включении диалог настройки предлагает только те черты, которые встречались на оружии с личностью, замеченном колонией: не скрытом туманом и не запечатанном на загруженной карте либо находящемся в караване игровой фракции. Оружие в руках врагов тоже учитывается, но его черты остаются недоступными, пока оружие не будет захвачено. В сохранения не добавляется никакого постоянного состояния; отключение этой опции немедленно восстанавливает полный список черт.</PWU_RestrictTraitsToDiscoveredDesc>
+  <!-- EN: When enabled, only traits found on persona weapons on your maps or in your caravans can be added. Weapons hidden by fog or sealed away do not count, and a weapon carried by an enemy must be captured first. When disabled, every trait can be added. Default: {0}. -->
+  <PWU_RestrictTraitsToDiscoveredDesc>При включении добавить можно только черты, которые есть на оружии с личностью на ваших картах или в ваших караванах. Оружие, скрытое туманом или запечатанное, не учитывается, а оружие в руках врага нужно сначала захватить. При отключении можно добавить любую черту. По умолчанию: {0}.</PWU_RestrictTraitsToDiscoveredDesc>
   <!-- EN: Enable ground weapon right-click menu -->
   <PWU_EnableGroundCustomization>Включить контекстное меню для оружия на земле</PWU_EnableGroundCustomization>
-  <!-- EN: Show "Customize" options when right-clicking weapons on the ground. Disable this to reduce float menu clutter, especially with storage mods that stack items in the same cell. Weapons can still be customized by selecting them and using the gizmo button. -->
-  <PWU_EnableGroundCustomizationDesc>Показывать опцию «Настроить» при нажатии правой кнопкой мыши на оружие, лежащее на земле. Отключите, чтобы уменьшить засорённость контекстного меню, особенно при использовании модов на хранение, которые складывают предметы в одной ячейке. Оружие всё ещё можно настраивать, выбрав его и используя кнопку-действие.</PWU_EnableGroundCustomizationDesc>
+  <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize persona button. Default: {0}. -->
+  <PWU_EnableGroundCustomizationDesc>При включении щелчок правой кнопкой мыши по оружию на земле предлагает его настроить. При отключении контекстное меню остаётся короче, а оружие по-прежнему можно настроить, выбрав его и нажав кнопку «Настроить личность». По умолчанию: {0}.</PWU_EnableGroundCustomizationDesc>
 
-  <!-- Settings: VEF texture-composition integration (only shown when the extended VEF reflection surface resolved) -->
-  <!-- EN: Integrate VEF texture customization -->
-  <PWU_IntegrateVpweCustomization>Интегрировать настройку текстур VEF</PWU_IntegrateVpweCustomization>
-  <!-- EN: Add a Texture tab to PWU's customization dialog for editing the composed appearance (grip, blade, and similar parts) of any persona weapon built on Vanilla Expanded Framework's texture composition: the weapons from Vanilla Persona Weapons Expanded, the Archoblade from Vanilla Races Expanded - Archons, and anything else using the same system. Also hides VEF's own separate "Customize" ground float-menu option wherever PWU's own customize option is available, giving you one unified place to edit a persona weapon instead of two competing menu entries. Enabled by default; disable this to keep the separate VEF workflow untouched. -->
-  <PWU_IntegrateVpweCustomizationDesc>Добавляет вкладку «Текстура» в диалог настройки PWU для редактирования составного внешнего вида (рукоять, клинок и другие части) любого оружия с личностью, построенного на композиции текстур Vanilla Expanded Framework: оружия из Vanilla Persona Weapons Expanded, клинка Archoblade из Vanilla Races Expanded - Archons и всего прочего, использующего ту же систему. Также скрывает собственную опцию VEF «Настроить» в контекстном меню оружия на земле там, где доступна опция настройки PWU, давая вам единое место для редактирования оружия с личностью вместо двух конкурирующих пунктов меню. Включено по умолчанию; отключите, чтобы оставить отдельный процесс VEF нетронутым.</PWU_IntegrateVpweCustomizationDesc>
+  <!-- Settings: Texture customization (Vanilla Expanded Framework's texture composition; the row is locked while the framework is missing) -->
+  <!-- {0} = Vanilla Persona Weapons Expanded, {1} = Vanilla Expanded Framework (the mods' names), {2} = the default (enabled or disabled) -->
+  <!-- EN: Enable the Texture tab -->
+  <PWU_IntegrateVpweCustomization>Включить вкладку «Текстура»</PWU_IntegrateVpweCustomization>
+  <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
+  <PWU_IntegrateVpweCustomizationDesc>При включении в окне настройки появится вкладка «Текстура» для оружия с личностью, у которого есть сменные части, как в моде {0}. Она заменит отдельный пункт «Настроить» из мода {1} в контекстном меню. При отключении этот пункт останется как есть. По умолчанию: {2}.</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->
   <PWU_HaulPlannerSequential>Последовательный</PWU_HaulPlannerSequential>
-  <!-- EN: Vanilla behavior. Pawns carry up to one ingredient stack at a time, always grabbing the nearest first. Simple and predictable, but means lots of short trips for resource-heavy customizations. -->
-  <PWU_HaulPlannerSequentialDesc>Поведение ванильной игры. Поселенец переносит по одной стопке ингредиентов за раз, всегда беря ближайшую. Просто и предсказуемо, но приводит к множеству коротких походов для ресурсоёмких настроек.</PWU_HaulPlannerSequentialDesc>
+  <!-- EN: Colonists will carry one stack of ingredients at a time, taking the nearest first, the same way they do for bills. This is simple and predictable, but expensive customizations will take many short trips. -->
+  <PWU_HaulPlannerSequentialDesc>Поселенцы переносят по одной стопке ингредиентов за раз, всегда беря ближайшую, так же, как при выполнении заданий. Просто и предсказуемо, но для дорогих настроек придётся совершить много коротких походов.</PWU_HaulPlannerSequentialDesc>
   <!-- EN: Sweep -->
   <PWU_HaulPlannerSweep>Проходной</PWU_HaulPlannerSweep>
-  <!-- EN: Pawns plan ahead and use spare inventory space to carry more at once, while also routing more efficiently between pickups. Far fewer trips than Sequential, with negligible planning overhead. -->
-  <PWU_HaulPlannerSweepDesc>Поселенец планирует действия и использует свободное место в инвентаре, чтобы нести больше за раз, а также прокладывает более эффективные маршруты между точками забора. Значительно меньше походов, чем при последовательном режиме, с незначительными накладными расходами на планирование.</PWU_HaulPlannerSweepDesc>
+  <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
+  <PWU_HaulPlannerSweepDesc>Поселенцы планируют заранее, используя свободное место в инвентаре, чтобы нести больше за раз, и выбирают более короткий маршрут между точками забора. Походов значительно меньше, чем при последовательном режиме, а на производительность это почти не влияет.</PWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <PWU_HaulPlannerThorough>Тщательный</PWU_HaulPlannerThorough>
-  <!-- EN: Like Sweep, but also weighs which stacks to draw from when the map has multiple candidates, rather than always taking the closest. Slower to plan, but usually finds the shortest runs when ingredients are scattered or carrying capacity is tight. Falls back to Sweep for hauls too complex to fully analyze. -->
-  <PWU_HaulPlannerThoroughDesc>Работает как «Проходной», но также учитывает, из каких стопок брать материалы, если на карте есть несколько вариантов, а не всегда берёт ближайшую. Медленнее в планировании, но обычно находит самые короткие маршруты, когда ингредиенты разбросаны или грузоподъёмность ограничена. Переключается на «Проходной» для переносок, которые слишком сложны для полного анализа.</PWU_HaulPlannerThoroughDesc>
+  <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
+  <PWU_HaulPlannerThoroughDesc>Работает как «Проходной», но поселенцы также учитывают, из каких стопок брать материалы, когда есть несколько вариантов, вместо того чтобы всегда брать ближайшую. Планирование медленнее, но обычно находятся самые короткие маршруты, когда ингредиенты разбросаны или грузоподъёмность ограничена. Для слишком сложных переносок переключается на «Проходной».</PWU_HaulPlannerThoroughDesc>
 
 </LanguageData>

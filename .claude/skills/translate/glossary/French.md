@@ -129,12 +129,25 @@ description does give the sense ("Vous apprend à brider une IA
 existante…"), but the label does not. Resolve the defName through the tar
 every time.
 
-**Kill tracker vs kill memory, and the haul planner.** English's "kill
-tracker" (toggle label) and "kill memory" (prose) split into **registre des
-victimes** and **mémoire des victimes** — fr keeps the distinction like
-Spanish rather than collapsing it like German, because both read naturally
-against `PWU_TabMemory` = Mémoire. Haul planner modes are mod-coined with
-no vanilla anchor: **Séquentiel / Balayage / Exhaustif**.
+**Kill memory, and the haul planner.** The 2026-12-16 English pass folded
+"kill tracker" into "kill memory", and fr follows with one term,
+**mémoire des victimes**, in the Memory tab strings and the settings alike
+(the old split into *registre des victimes* for the toggle label is retired).
+It reads naturally against `PWU_TabMemory` = Mémoire. Haul planner modes are
+mod-coined with no vanilla anchor: **Séquentiel / Balayage / Exhaustif**.
+
+**Sibling parity (2026-12-16).** Where PWU's English equals a UWU key, the fr
+wording is UWU's (haul planner descriptions, skill check subject options,
+`Si cette option est activée, ... Par défaut : {0}.` frame, job strings as
+unquoted third-person present with a period: `personnalise {0}.`). Deliberate
+departures: PWU keeps ASCII quotes around the weapon name in the
+`Personnalisation de "{0}" interrompue` and `Impossible de personnaliser
+"{0}"` messages (its older convention, see above), and
+`PWU_BailWorkbenchInactive` keeps vanilla's own `énergie ni de carburant`
+(Core `NoPower` = pas d'énergie, `NoFuel` = Pas de carburant) where UWU says
+électricité/combustible. Skill names in prose are `la compétence
+intellectuelle` and `la compétence en artisanat`, after vanilla's `compétence
+en {0}` pattern, not the capitalised radio labels.
 
 ## Workshop title (2026-08-18, machine-assisted, pending native review)
 

@@ -49,11 +49,11 @@
   <PWU_TabTexture>외형</PWU_TabTexture>
 
   <!-- Dialog: Controls -->
-  <!-- EN: This weapon is an ideology relic. Its name can only be changed when forming or reforming an ideoligion. -->
-  <PWU_RelicNameTooltip>이 무기는 사상의 유물입니다. 이름은 사상을 생성하거나 개혁할 때만 변경할 수 있습니다.</PWU_RelicNameTooltip>
+  <!-- EN: This weapon is a relic. Its name can only be changed when forming or reforming the ideoligion. -->
+  <PWU_RelicNameTooltip>이 무기는 사상의 유물입니다. 이름은 사상을 만들거나 개혁할 때만 바꿀 수 있습니다.</PWU_RelicNameTooltip>
   <!-- EN: Select at least one trait first -->
   <PWU_SelectTraitFirst>먼저 특성을 하나 이상 선택하세요</PWU_SelectTraitFirst>
-  <!-- EN: Auto-regenerate name when traits change -->
+  <!-- EN: Rename automatically when traits change -->
   <PWU_AutoRegenName>특성이 바뀌면 이름 자동 재생성</PWU_AutoRegenName>
   <!-- EN: Hide negative traits -->
   <PWU_HideNegativeTraits>부정적 특성 숨기기</PWU_HideNegativeTraits>
@@ -67,18 +67,18 @@
   <PWU_NetCost>순 비용: </PWU_NetCost>
   <!-- EN: Free -->
   <PWU_CostFree>무료</PWU_CostFree>
-  <!-- EN: Missing resources -->
-  <PWU_MissingResources>자원 부족</PWU_MissingResources>
-  <!-- EN: Required materials are insufficient, forbidden, reserved by another pawn, or unreachable from this pawn's position. -->
-  <PWU_NotEnoughMaterials>필요한 재료가 부족하거나, 금지되었거나, 다른 사람이 예약했거나, 이 사람의 위치에서 도달할 수 없습니다.</PWU_NotEnoughMaterials>
-  <!-- EN: Could not customize {0}: no viable haul plan. -->
-  <PWU_CouldNotStartPlanInfeasible>{0}(을)를 개조할 수 없습니다: 가능한 운반 계획이 없습니다.</PWU_CouldNotStartPlanInfeasible>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2}. -->
+  <!-- EN: Missing ingredients -->
+  <PWU_MissingResources>재료 부족</PWU_MissingResources>
+  <!-- EN: Some ingredients are missing, forbidden, reserved by someone else, or out of this colonist's reach. -->
+  <PWU_NotEnoughMaterials>일부 재료가 없거나, 상호작용이 금지되어 있거나, 다른 정착민에게 예약되어 있거나, 이 정착민이 갈 수 없는 곳에 있습니다.</PWU_NotEnoughMaterials>
+  <!-- EN: Could not customize {0}: could not gather enough ingredients. -->
+  <PWU_CouldNotStartPlanInfeasible>{0}(을)를 개조할 수 없습니다: 재료를 충분히 모을 수 없습니다.</PWU_CouldNotStartPlanInfeasible>
+  <!-- EN: Could not customize {0}: {1} x{2} could not be reserved. -->
   <PWU_CouldNotStartReservationConflict>{0}(을)를 개조할 수 없습니다: {1} x{2} 예약에 실패했습니다.</PWU_CouldNotStartReservationConflict>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2} (held by {3}). -->
-  <PWU_CouldNotStartReservationConflictHeldBy>{0}(을)를 개조할 수 없습니다: {1} x{2} 예약에 실패했습니다({3}(이)가 소지 중).</PWU_CouldNotStartReservationConflictHeldBy>
-  <!-- EN: Could not customize {0}: internal error. See log. -->
-  <PWU_CouldNotStartInternalError>{0}(을)를 개조할 수 없습니다: 내부 오류. 로그를 확인하세요.</PWU_CouldNotStartInternalError>
+  <!-- EN: Could not customize {0}: {1} x{2} is reserved by {3}. -->
+  <PWU_CouldNotStartReservationConflictHeldBy>{0}(을)를 개조할 수 없습니다: {3}(이)가 {1} x{2} 예약 중입니다.</PWU_CouldNotStartReservationConflictHeldBy>
+  <!-- EN: Could not customize {0}: an error occurred. See error log for more information. -->
+  <PWU_CouldNotStartInternalError>{0}(을)를 개조할 수 없습니다: 오류가 발생했습니다. 오류 로그에서 자세한 정보를 확인하세요.</PWU_CouldNotStartInternalError>
 
   <!-- Trait tooltips -->
   <!-- EN: Effects: -->
@@ -87,7 +87,7 @@
   <PWU_DamageType>피해 유형</PWU_DamageType>
   <!-- EN: Extra damage -->
   <PWU_ExtraDamage>추가 피해량</PWU_ExtraDamage>
-  <!-- EN: Burst speed -->
+  <!-- EN: Fire rate -->
   <PWU_BurstSpeed>발사속도</PWU_BurstSpeed>
   <!-- EN: Burst count -->
   <PWU_BurstCount>연발 횟수</PWU_BurstCount>
@@ -105,35 +105,35 @@
   <PWU_ConflictsWith>'{0}'(와)과 충돌</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>단독 특성이 될 수 없음</PWU_CannotBeOnlyTrait>
-  <!-- EN: Must disarm from hostile -->
-  <PWU_OnlyOnHostiles>적에게서 무장 해제해야 함</PWU_OnlyOnHostiles>
-  <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
-  <PWU_LastTraitSourceWarning>경고: 이 특성을 지닌 무기는 보유 중인 것 가운데 이것뿐입니다. 제거하면 다른 무기에 적용할 수 있는 특성 목록에서도 이 특성이 사라집니다.</PWU_LastTraitSourceWarning>
-  <!-- EN: Adding this trait makes the weapon free-wielding, severing its bond with {0}. -->
-  <PWU_NeverBondSeversBond>이 특성을 추가하면 무기가 자유 의지를 갖게 되어 {0}(와)과의 결속이 끊어집니다.</PWU_NeverBondSeversBond>
-  <!-- EN: Reverting this weapon to its base form will sever its bond with {0}. Continue? -->
-  <PWU_BondSeveredWarning>이 무기를 기본 형태로 되돌리면 {0}(와)과의 결속이 끊어집니다. 계속하시겠습니까?</PWU_BondSeveredWarning>
+  <!-- EN: Only on weapons held by hostiles -->
+  <PWU_OnlyOnHostiles>적이 든 무기에만 있음</PWU_OnlyOnHostiles>
+  <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
+  <PWU_LastTraitSourceWarning>경고: 이 특성이 있는 무기는 이것뿐입니다. 특성을 제거하면 이 특성이 있는 다른 무기를 찾기 전까지 다른 무기에 추가할 수 없습니다.</PWU_LastTraitSourceWarning>
+  <!-- EN: Adding this trait will sever the weapon's bond with {0}. -->
+  <PWU_NeverBondSeversBond>이 특성을 추가하면 무기와 {0}의 결속이 끊어집니다.</PWU_NeverBondSeversBond>
+  <!-- EN: Removing the persona from this weapon will sever its bond with {0}. Continue? -->
+  <PWU_BondSeveredWarning>이 무기에서 자아를 제거하면 무기와 {0}의 결속이 끊어집니다. 계속하시겠습니까?</PWU_BondSeveredWarning>
   <!-- EN: No traits match your search. -->
   <PWU_NoTraitsMatchSearch>검색과 일치하는 특성이 없습니다.</PWU_NoTraitsMatchSearch>
-  <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
-  <PWU_NoTraitsDiscovered>아직 사용할 수 있는 특성이 없습니다.\n\n와해된 제국의 상인, 임무, 유물, 적을 통해 결속 무기를 만나면\n그 특성이 개조용으로 해금됩니다.</PWU_NoTraitsDiscovered>
+  <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
+  <PWU_NoTraitsDiscovered>아직 사용할 수 있는 특성이 없습니다.\n\n와해된 제국의 상인, 임무, 유물, 적을 통해 결속 무기를 찾으면 그 특성이 해금됩니다.</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>이 무기에 사용할 수 있는 특성이 모두 부정적입니다. 확인하려면 아래의 '부정적 특성 숨기기'를 해제하세요.</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <PWU_NoTraitsAvailable>이 무기와 호환되는 특성이 없습니다.</PWU_NoTraitsAvailable>
 
   <!-- Dialog: Memory tab -->
-  <!-- EN: The weapon must host a persona before its memory can be wiped. -->
+  <!-- EN: A weapon must have a persona before its memory can be wiped. -->
   <PWU_MemoryRequiresPersona>기억을 삭제하려면 무기에 자아가 있어야 합니다.</PWU_MemoryRequiresPersona>
   <!-- EN: No change -->
   <PWU_MemoryNoWipe>변경 없음</PWU_MemoryNoWipe>
   <!-- EN: Wipe bonding -->
   <PWU_MemoryWipeBonding>결속 삭제</PWU_MemoryWipeBonding>
-  <!-- EN: Erase the persona's bond, and its kill memory with it. The weapon returns to bonding with the next pawn to equip it. -->
+  <!-- EN: Erase the persona's bond, and its memory of kills with it. The weapon will bond with the next person who equips it. -->
   <PWU_MemoryWipeBondingDesc>자아의 결속과 그에 딸린 처치 기억을 지웁니다. 무기는 다음에 장착하는 사람과 다시 결속합니다.</PWU_MemoryWipeBondingDesc>
-  <!-- EN: Wipe kill tracker -->
-  <PWU_MemoryWipeKillTracker>처치 기록 삭제</PWU_MemoryWipeKillTracker>
-  <!-- EN: Erase the persona's memory of its kills. The bond is untouched. -->
+  <!-- EN: Wipe kill memory -->
+  <PWU_MemoryWipeKillTracker>처치 기억 삭제</PWU_MemoryWipeKillTracker>
+  <!-- EN: Erase the persona's memory of its kills. The bond will not be affected. -->
   <PWU_MemoryWipeKillTrackerDesc>자아가 지닌 처치 기억을 지웁니다. 결속은 그대로 유지됩니다.</PWU_MemoryWipeKillTrackerDesc>
   <!-- EN: Last kill: {0} days ago -->
   <PWU_MemoryLastKill>마지막 처치: {0}일 전</PWU_MemoryLastKill>
@@ -143,7 +143,7 @@
   <PWU_MemoryNoKillMemory>기억하는 처치 없음</PWU_MemoryNoKillMemory>
   <!-- EN: The freewielder trait already severs the bond -->
   <PWU_MemoryBondSeveredByTrait>'자유 의지' 특성이 이미 결속을 끊습니다</PWU_MemoryBondSeveredByTrait>
-  <!-- EN: Severing the bond wipes kill memory too -->
+  <!-- EN: Severing the bond wipes the kill memory too -->
   <PWU_MemoryKillWipedByTrait>결속을 끊으면 처치 기억도 함께 지워집니다</PWU_MemoryKillWipedByTrait>
   <!-- EN: memory wipe -->
   <PWU_MemoryWipeLabel>기억 삭제</PWU_MemoryWipeLabel>
@@ -161,35 +161,35 @@
   <PWU_WeaponFallback>무기</PWU_WeaponFallback>
 
   <!-- Jobs -->
-  <!-- EN: Customizing {0} -->
+  <!-- EN: customizing {0}. -->
   <PWU_CustomizingWeapon>{0} 개조 중</PWU_CustomizingWeapon>
-  <!-- EN: Adding {0} to {1} -->
+  <!-- EN: adding {0} to {1}. -->
   <PWU_AddingTrait>{1}에 {0} 추가 중</PWU_AddingTrait>
-  <!-- EN: Removing {0} from {1} -->
+  <!-- EN: removing {0} from {1}. -->
   <PWU_RemovingTrait>{1}에서 {0} 제거 중</PWU_RemovingTrait>
-  <!-- EN: Renaming {0} -->
+  <!-- EN: renaming {0}. -->
   <PWU_RenamingWeapon>{0} 이름 변경 중</PWU_RenamingWeapon>
-  <!-- EN: Wiping memory of {0} -->
+  <!-- EN: wiping memory of {0}. -->
   <PWU_WipingMemory>{0}의 기억 삭제 중</PWU_WipingMemory>
-  <!-- EN: Updating appearance of {0} -->
+  <!-- EN: updating appearance of {0}. -->
   <PWU_RestylingWeapon>{0}의 외형 변경 중</PWU_RestylingWeapon>
-  <!-- EN: Placing {0} on {1} -->
+  <!-- EN: placing {0} on {1}. -->
   <PWU_PlacingWeapon>{1}에 {0} 놓는 중</PWU_PlacingWeapon>
-  <!-- EN: Gathering materials for {0} -->
+  <!-- EN: gathering ingredients for {0}. -->
   <PWU_GatheringMaterials>{0}에 쓸 재료 모으는 중</PWU_GatheringMaterials>
-  <!-- EN: Admiring work -->
+  <!-- EN: admiring work. -->
   <PWU_AdmiringWork>작업물 감상 중</PWU_AdmiringWork>
-  <!-- EN: {0} customization interrupted: ingredients lost before {1} could be applied. -->
+  <!-- EN: {0} customization interrupted: ingredients were lost before {1} could be applied. -->
   <PWU_IngredientShortfall>{0} 개조가 중단되었습니다: {1}(을)를 적용하기 전에 재료를 잃었습니다.</PWU_IngredientShortfall>
-  <!-- EN: {0} customization interrupted: workbench is no longer available. -->
+  <!-- EN: {0} customization interrupted: the workbench is no longer available. -->
   <PWU_BailWorkbenchUnavailable>{0} 개조가 중단되었습니다: 작업대를 더 이상 사용할 수 없습니다.</PWU_BailWorkbenchUnavailable>
-  <!-- EN: {0} customization interrupted: workbench became unreachable. -->
+  <!-- EN: {0} customization interrupted: the workbench can no longer be reached. -->
   <PWU_BailWorkbenchUnreachable>{0} 개조가 중단되었습니다: 작업대에 도달할 수 없게 되었습니다.</PWU_BailWorkbenchUnreachable>
-  <!-- EN: {0} customization interrupted: workbench has no power or fuel. -->
+  <!-- EN: {0} customization interrupted: the workbench has no power or fuel. -->
   <PWU_BailWorkbenchInactive>{0} 개조가 중단되었습니다: 작업대에 전력이나 연료가 없습니다.</PWU_BailWorkbenchInactive>
-  <!-- EN: {0} customization interrupted: weapon was lost. -->
+  <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <PWU_BailWeaponLost>{0} 개조가 중단되었습니다: 무기를 잃었습니다.</PWU_BailWeaponLost>
-  <!-- EN: {0} customization interrupted: weapon is no longer accessible. -->
+  <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
   <PWU_BailWeaponInaccessible>{0} 개조가 중단되었습니다: 무기에 더 이상 접근할 수 없습니다.</PWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
   <PWU_BailIngredientLost>{0} 개조가 중단되었습니다: 운반 중에 재료를 잃었습니다.</PWU_BailIngredientLost>
@@ -211,10 +211,10 @@
   <PWU_BailOpRestyleFailed>{0} 개조가 중단되었습니다: 외형을 변경하는 중 오류가 발생했습니다.</PWU_BailOpRestyleFailed>
   <!-- EN: {0} customization failed unexpectedly. -->
   <PWU_BailUnexpected>{0} 개조가 예기치 않게 실패했습니다.</PWU_BailUnexpected>
-  <!-- EN: {0} customization interrupted: the customization dialog could not be opened. See log. -->
-  <PWU_BailDialogOpenFailed>{0} 개조가 중단되었습니다: 개조 창을 열 수 없었습니다. 로그를 확인하세요.</PWU_BailDialogOpenFailed>
-  <!-- EN: {0} customization dialog errored and was closed. See log. -->
-  <PWU_DialogErrored>{0} 개조 창에 오류가 발생하여 닫혔습니다. 로그를 확인하세요.</PWU_DialogErrored>
+  <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
+  <PWU_BailDialogOpenFailed>{0} 개조가 중단되었습니다: 개조 창을 열 수 없었습니다. 오류 로그에서 자세한 정보를 확인하세요.</PWU_BailDialogOpenFailed>
+  <!-- EN: The customization window for {0} closed because of an error. See error log for more information. -->
+  <PWU_DialogErrored>{0} 개조 창에 오류가 발생하여 닫혔습니다. 오류 로그에서 자세한 정보를 확인하세요.</PWU_DialogErrored>
 
   <!-- Settings: Section headers -->
   <!-- EN: Persona Weapons Unbound -->
@@ -233,8 +233,8 @@
   <PWU_SettingsHaulPlanner>재료 운반</PWU_SettingsHaulPlanner>
   <!-- EN: Miscellaneous -->
   <PWU_SettingsMiscellaneous>기타</PWU_SettingsMiscellaneous>
-  <!-- EN: VEF texture customization -->
-  <PWU_SettingsVpweIntegration>VEF 외형 개조</PWU_SettingsVpweIntegration>
+  <!-- EN: Texture customization -->
+  <PWU_SettingsVpweIntegration>외형 개조</PWU_SettingsVpweIntegration>
 
   <!-- Settings: Reusable label suffixes (each includes a leading space) -->
   <!-- EN:  (default) -->
@@ -249,101 +249,117 @@
   <PWU_RestartRequiredSuffix> (재시작 필요)</PWU_RestartRequiredSuffix>
   <!-- EN:  (unavailable) -->
   <PWU_UnavailableSuffix> (사용 불가)</PWU_UnavailableSuffix>
+  <!-- {0} = the name of the mod or DLC a setting needs, e.g. Vanilla Skills Expanded. Shown only while it is missing -->
+  <!-- EN:  (requires {0}) -->
+  <PWU_RequiresSuffix> ({0} 필요)</PWU_RequiresSuffix>
+  <!-- A mod's name, used only when the mod is not installed. Do not translate -->
+  <!-- EN: Vanilla Skills Expanded -->
+  <PWU_ModNameVse>Vanilla Skills Expanded</PWU_ModNameVse>
+  <!-- EN: Vanilla Expanded Framework -->
+  <PWU_ModNameVef>Vanilla Expanded Framework</PWU_ModNameVef>
+  <!-- EN: Vanilla Persona Weapons Expanded -->
+  <PWU_ModNameVpwe>Vanilla Persona Weapons Expanded</PWU_ModNameVpwe>
+
+  <!-- Settings: A checkbox's default, as the last argument of its tooltip ("Default: {0}.") -->
+  <!-- EN: enabled -->
+  <PWU_Enabled>활성화됨</PWU_Enabled>
+  <!-- EN: disabled -->
+  <PWU_Disabled>비활성화됨</PWU_Disabled>
 
   <!-- Settings: Persona costs -->
-  <!-- EN: First trait costs an AI persona core -->
+  <!-- EN: First trait costs a persona core -->
   <PWU_FirstTraitCostsPersonaCore>첫 특성에 인공자아 핵 소모</PWU_FirstTraitCostsPersonaCore>
-  <!-- EN: When enabled (default), adding the first trait to a base weapon installs an AI persona core, which is refunded when the last trait is removed and the weapon reverts to base. When disabled, the first trait added and the last trait removed are priced like any other change: advanced components (scaled by weapon quality per the table below), which are never refunded. -->
-  <PWU_FirstTraitCostsPersonaCoreDesc>활성화하면(기본값) 기본 무기에 첫 특성을 추가할 때 인공자아 핵을 설치하며, 마지막 특성을 제거하여 무기가 기본 형태로 되돌아갈 때 이를 환급합니다. 비활성화하면 첫 특성 추가와 마지막 특성 제거도 다른 변경과 같은 방식으로 값이 매겨집니다. 즉 고급 부품(아래 표에 따라 무기 품질에 비례)을 소모하며, 이는 환급되지 않습니다.</PWU_FirstTraitCostsPersonaCoreDesc>
+  <!-- EN: When enabled, adding the first trait to a weapon will install a persona core in it, and removing the last trait will return the core. When disabled, both will cost advanced components like any other trait change. Default: {0}. -->
+  <PWU_FirstTraitCostsPersonaCoreDesc>활성화하면 무기에 첫 특성을 추가할 때 인공자아 핵이 설치되고, 마지막 특성을 제거하면 그 핵이 반환됩니다. 비활성화하면 둘 다 다른 특성 변경과 마찬가지로 고급 부품이 소모됩니다. 기본값: {0}.</PWU_FirstTraitCostsPersonaCoreDesc>
   <!-- EN: Base component cost per trait change: {0} -->
   <PWU_TraitChangeBaseComponentCost>특성 변경당 기본 부품 비용: {0}</PWU_TraitChangeBaseComponentCost>
-  <!-- EN: Advanced components charged for every trait change that doesn't cross the base/persona boundary (both additions and removals cost, neither refunds). Charged regardless of the weapon's quality. Installing a persona core on the first trait, or refunding it on the last, is unaffected by this setting. -->
-  <PWU_TraitChangeBaseComponentCostDesc>기본 형태와 결속 형태의 경계를 넘지 않는 모든 특성 변경에 소모되는 고급 부품입니다(추가와 제거 모두 비용이 들고, 어느 쪽도 환급되지 않습니다). 무기의 품질과 무관하게 소모됩니다. 첫 특성에 인공자아 핵을 설치하거나 마지막 특성에서 환급하는 것은 이 설정의 영향을 받지 않습니다.</PWU_TraitChangeBaseComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to add or remove a trait, before any quality surcharge. These components are never returned. Default: {0}. -->
+  <PWU_TraitChangeBaseComponentCostDesc>특성을 추가하거나 제거하는 데 드는 고급 부품의 수량이며, 품질에 따른 추가 비용은 포함하지 않습니다. 이 부품은 반환되지 않습니다. 기본값: {0}.</PWU_TraitChangeBaseComponentCostDesc>
   <!-- EN: Quality surcharge threshold: {0} -->
   <PWU_TraitChangeQualitySurchargeThreshold>품질 추가 비용 기준: {0}</PWU_TraitChangeQualitySurchargeThreshold>
-  <!-- EN: The weapon quality tier at which the per-level component surcharge below starts applying. Trait changes on weapons at or below this quality cost only the base component amount. -->
-  <PWU_TraitChangeQualitySurchargeThresholdDesc>아래의 등급당 부품 추가 비용이 적용되기 시작하는 무기 품질 등급입니다. 이 품질 이하인 무기의 특성 변경에는 기본 부품 수량만 소모됩니다.</PWU_TraitChangeQualitySurchargeThresholdDesc>
+  <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargeThresholdDesc>추가 비용을 내지 않는 가장 높은 무기 품질입니다. 이보다 품질 등급이 한 단계 높아질 때마다 모든 특성 변경에 아래의 추가 비용이 더해집니다. 기본값: {0}.</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
   <PWU_TraitChangeQualitySurchargePerLevel>등급당 품질 추가 비용: {0}</PWU_TraitChangeQualitySurchargePerLevel>
-  <!-- EN: Extra advanced components charged per quality tier above the surcharge threshold. For example, at the default threshold (Normal) and per-level value (1), a Masterwork weapon costs 3 more components per trait change than the base amount. -->
-  <PWU_TraitChangeQualitySurchargePerLevelDesc>추가 비용 기준을 넘는 품질 등급마다 추가로 소모되는 고급 부품입니다. 예를 들어 기본 기준(평범)과 기본 등급당 값(1)에서는 걸작 무기가 특성 변경당 기본 수량보다 부품 3개를 더 소모합니다.</PWU_TraitChangeQualitySurchargePerLevelDesc>
+  <!-- EN: The number of extra advanced components a trait change costs for each quality level above the surcharge threshold. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargePerLevelDesc>추가 비용 기준보다 품질 등급이 한 단계 높을 때마다 특성 변경에 추가로 드는 고급 부품의 수량입니다. 기본값: {0}.</PWU_TraitChangeQualitySurchargePerLevelDesc>
   <!-- EN: Advanced components required per trait change, by weapon quality: -->
   <PWU_CostTableHeader>무기 품질별 특성 변경당 필요한 고급 부품:</PWU_CostTableHeader>
   <!-- EN: - -->
   <PWU_CostTableNotApplicable>-</PWU_CostTableNotApplicable>
-  <!-- EN: Weapons of this quality can't be customized: the minimum weapon quality prerequisite is set to {0}. -->
-  <PWU_CostTableNotApplicableDesc>이 품질의 무기는 개조할 수 없습니다: 최소 무기 품질 전제 조건이 '{0}'(으)로 설정되어 있습니다.</PWU_CostTableNotApplicableDesc>
+  <!-- EN: Weapons of this quality cannot be customized, because the minimum weapon quality is set to {0}. -->
+  <PWU_CostTableNotApplicableDesc>최소 무기 품질이 '{0}'(으)로 설정되어 있어 이 품질의 무기는 개조할 수 없습니다.</PWU_CostTableNotApplicableDesc>
 
   <!-- Settings: Memory costs -->
   <!-- EN: Bond wipe component cost: {0} -->
   <PWU_WipeBondingComponentCost>결속 삭제 부품 비용: {0}</PWU_WipeBondingComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's bond, returning it to bond-on-next-equip. -->
-  <PWU_WipeBondingComponentCostDesc>결속 무기의 결속을 지워 다음 장착 시 다시 결속되도록 만드는 데 소모되는 고급 부품입니다.</PWU_WipeBondingComponentCostDesc>
-  <!-- EN: Kill tracker wipe component cost: {0} -->
-  <PWU_WipeKillTrackerComponentCost>처치 기록 삭제 부품 비용: {0}</PWU_WipeKillTrackerComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's kill memory. -->
-  <PWU_WipeKillTrackerComponentCostDesc>결속 무기의 처치 기억을 지우는 데 소모되는 고급 부품입니다.</PWU_WipeKillTrackerComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's bond. Default: {0}. -->
+  <PWU_WipeBondingComponentCostDesc>결속 무기의 결속을 지우는 데 드는 고급 부품의 수량입니다. 기본값: {0}.</PWU_WipeBondingComponentCostDesc>
+  <!-- EN: Kill memory wipe component cost: {0} -->
+  <PWU_WipeKillTrackerComponentCost>처치 기억 삭제 부품 비용: {0}</PWU_WipeKillTrackerComponentCost>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's memory of its kills. Default: {0}. -->
+  <PWU_WipeKillTrackerComponentCostDesc>결속 무기의 처치 기억을 지우는 데 드는 고급 부품의 수량입니다. 기본값: {0}.</PWU_WipeKillTrackerComponentCostDesc>
 
   <!-- Settings: Prerequisites -->
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>최소 무기 품질: {0}</PWU_MinimumQuality>
-  <!-- EN: Restrict customization to weapons of at least this quality. Awful imposes no restriction. Weapons below the minimum will still show the customization option, but it will be disabled with an explanation. -->
-  <PWU_MinimumQualityDesc>이 품질 이상의 무기만 개조할 수 있도록 제한합니다. '끔찍'은 아무 제한도 두지 않습니다. 최소 품질에 미치지 못하는 무기에도 개조 항목이 표시되지만, 설명과 함께 비활성화됩니다.</PWU_MinimumQualityDesc>
+  <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
+  <PWU_MinimumQualityDesc>개조할 수 있는 무기의 최저 품질입니다. 끔찍으로 설정하면 모든 무기를 개조할 수 있습니다. 기본값: {0}.</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>개조 연구 요구</PWU_RequireCustomizationResearch>
-  <!-- EN: Require the completion of the {0} research project before customizing weapons. When disabled, the project is hidden from the research tree. -->
-  <PWU_RequireCustomizationResearchDesc>무기를 개조하기 전에 '{0}' 연구 프로젝트를 완료하도록 요구합니다. 비활성화하면 이 프로젝트는 연구 트리에서 숨겨집니다.</PWU_RequireCustomizationResearchDesc>
+  <!-- EN: When enabled, a weapon can only be customized after researching {0}. When disabled, the project will be hidden from the research window. Default: {1}. -->
+  <PWU_RequireCustomizationResearchDesc>활성화하면 '{0}' 연구를 마친 뒤에만 무기를 개조할 수 있습니다. 비활성화하면 이 연구 프로젝트는 연구 화면에서 숨겨집니다. 기본값: {1}.</PWU_RequireCustomizationResearchDesc>
   <!-- EN: Techprints required: {0} -->
   <PWU_TechprintCount>필요한 기술청사진: {0}</PWU_TechprintCount>
-  <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
-  <PWU_TechprintCountDesc>연구 점수 비용에 더해 '{0}' 연구를 완료하는 데 필요한 기술청사진의 수입니다. 0으로 설정하면 기술청사진 요구가 완전히 사라지고, 상인도 이 청사진을 취급하지 않습니다. 즉시 적용되며 재시작이 필요하지 않습니다.</PWU_TechprintCountDesc>
+  <!-- EN: The number of {0} techprints needed to finish the research, on top of its research cost. At 0, no techprint is needed and traders will not stock it. Default: {1}. -->
+  <PWU_TechprintCountDesc>연구 비용에 더해 '{0}' 연구를 마치는 데 필요한 기술청사진의 수량입니다. 0이면 기술청사진이 필요 없으며 상인도 취급하지 않습니다. 기본값: {1}.</PWU_TechprintCountDesc>
   <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
   <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
   <PWU_TechprintCountUnavailableDesc>다른 모드가 게임에서 '{0}' 연구의 기술청사진을 제거했으므로, 이 연구에는 기술청사진이 필요하지 않습니다.</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>최소 기술 요구</PWU_SkillCheckEnable>
-  <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
-  <PWU_SkillCheckEnableDesc>무기의 자아를 개조하기 전에 일정 기술을 요구합니다. 누구의 기술을 확인할지, 어떤 기술인지, 요구 수준은 무엇인지는 아래에서 정합니다.</PWU_SkillCheckEnableDesc>
+  <!-- EN: When enabled, customizing a weapon will require skill. The options below set whose skill counts, which skill is checked and how much is needed. Default: {0}. -->
+  <PWU_SkillCheckEnableDesc>활성화하면 무기를 개조하는 데 기술이 필요합니다. 누구의 기술을 따지는지, 어떤 기술을 확인하는지, 필요한 수준이 얼마인지는 아래 옵션에서 정합니다. 기본값: {0}.</PWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
   <PWU_SkillCheckSubject>기술 확인 대상</PWU_SkillCheckSubject>
-  <!-- EN: Whose skill is checked. Which skill, and what is required, are set below. -->
-  <PWU_SkillCheckSubjectDesc>누구의 기술을 확인할지 정합니다. 어떤 기술인지와 요구 수준은 아래에서 정합니다.</PWU_SkillCheckSubjectDesc>
+  <!-- EN: The colonist whose skill must meet the requirement. -->
+  <PWU_SkillCheckSubjectDesc>기술이 요구 조건을 충족해야 하는 정착민입니다.</PWU_SkillCheckSubjectDesc>
   <!-- EN: No one -->
   <PWU_SkillCheckSubjectNone>없음</PWU_SkillCheckSubjectNone>
-  <!-- EN: Any pawn can customize persona weapons. -->
-  <PWU_SkillCheckSubjectNoneDesc>어떤 인물이든 결속 무기를 개조할 수 있습니다.</PWU_SkillCheckSubjectNoneDesc>
-  <!-- EN: The pawn doing the customization -->
-  <PWU_SkillCheckSubjectPawn>개조 작업을 하는 인물</PWU_SkillCheckSubjectPawn>
-  <!-- EN: The pawn ordered to customize the weapon must meet the requirement. When selecting a pawn for a weapon on the ground, hovering an under-skilled colonist shows their shortfall. -->
-  <PWU_SkillCheckSubjectPawnDesc>무기 개조 명령을 받은 인물이 요구 조건을 충족해야 합니다. 바닥에 있는 무기를 개조할 인물을 고를 때, 기술이 부족한 정착민 위에 마우스를 올리면 부족한 수치가 표시됩니다.</PWU_SkillCheckSubjectPawnDesc>
+  <!-- EN: Anyone can customize persona weapons. -->
+  <PWU_SkillCheckSubjectNoneDesc>누구나 결속 무기를 개조할 수 있습니다.</PWU_SkillCheckSubjectNoneDesc>
+  <!-- EN: The colonist doing the work -->
+  <PWU_SkillCheckSubjectPawn>작업을 하는 정착민</PWU_SkillCheckSubjectPawn>
+  <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
+  <PWU_SkillCheckSubjectPawnDesc>무기 개조를 맡은 정착민이 직접 요구 기술을 갖추어야 합니다.</PWU_SkillCheckSubjectPawnDesc>
   <!-- EN: The most skilled colonist on the map -->
   <PWU_SkillCheckSubjectMap>지도에서 가장 숙련된 정착민</PWU_SkillCheckSubjectMap>
-  <!-- EN: Any colonist on the weapon's map may meet the requirement on the colony's behalf. The pawn doing the work does not need the skill themselves. -->
-  <PWU_SkillCheckSubjectMapDesc>무기가 있는 지도의 정착민 중 누구든 정착지를 대표해 요구 조건을 충족할 수 있습니다. 작업하는 인물 본인에게 해당 기술이 없어도 됩니다.</PWU_SkillCheckSubjectMapDesc>
+  <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
+  <PWU_SkillCheckSubjectMapDesc>무기가 있는 지도의 정착민 중 한 명 이상이 요구 기술을 갖추어야 합니다. 작업하는 정착민 본인은 갖추지 않아도 됩니다.</PWU_SkillCheckSubjectMapDesc>
   <!-- EN: The most skilled colonist anywhere -->
   <PWU_SkillCheckSubjectWorld>어디서든 가장 숙련된 정착민</PWU_SkillCheckSubjectWorld>
-  <!-- EN: Any colonist anywhere in the world, including caravans and transports, may meet the requirement on the colony's behalf. -->
-  <PWU_SkillCheckSubjectWorldDesc>상단과 수송 포드 안을 포함해 세계 어디에 있든 정착민 중 누구든 정착지를 대표해 요구 조건을 충족할 수 있습니다.</PWU_SkillCheckSubjectWorldDesc>
-  <!-- EN: Has no effect while the skill check applies to no one. -->
-  <PWU_SkillCheckNoEffect>기술 확인 대상이 없음일 때는 효과가 없습니다.</PWU_SkillCheckNoEffect>
+  <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
+  <PWU_SkillCheckSubjectWorldDesc>상단이나 수송 포드에 있는 경우를 포함해, 위치와 관계없이 정착민 한 명 이상이 요구 기술을 갖추어야 합니다.</PWU_SkillCheckSubjectWorldDesc>
+  <!-- EN: This setting has no effect while the skill check applies to no one. -->
+  <PWU_SkillCheckNoEffect>기술 확인 대상이 없는 동안에는 이 설정이 적용되지 않습니다.</PWU_SkillCheckNoEffect>
   <!-- The radio labels under this heading are vanilla's own skill labels (Intellectual, Crafting) -->
   <!-- EN: Skill checked -->
   <PWU_SkillCheckSkill>확인할 기술</PWU_SkillCheckSkill>
-  <!-- EN: Which skill the check reads. Reprogramming a persona is closer to hacking its AI than reworking the weapon, so Intellectual is the default. Choose Crafting to treat it as workbench craftsmanship instead. -->
-  <PWU_SkillCheckSkillDesc>확인할 기술을 정합니다. 자아를 재프로그래밍하는 일은 무기를 손보는 것보다 자아의 인공지능을 해킹하는 것에 가까우므로 기본값은 연구입니다. 작업대에서의 장인 솜씨로 취급하려면 제작을 선택하세요.</PWU_SkillCheckSkillDesc>
-  <!-- EN: Check the pawn's Intellectual skill: the persona is reprogrammed by hacking its AI. -->
-  <PWU_SkillCheckSkillIntellectualDesc>인물의 연구 기술을 확인합니다: 자아의 인공지능을 해킹하여 재프로그래밍합니다.</PWU_SkillCheckSkillIntellectualDesc>
-  <!-- EN: Check the pawn's Crafting skill: the persona is reworked as a piece of craftsmanship at the bench. -->
-  <PWU_SkillCheckSkillCraftingDesc>인물의 제작 기술을 확인합니다: 작업대에서 장인의 솜씨로 자아를 다시 빚어냅니다.</PWU_SkillCheckSkillCraftingDesc>
+  <!-- EN: The skill that must meet the requirement. -->
+  <PWU_SkillCheckSkillDesc>요구 조건을 충족해야 하는 기술입니다.</PWU_SkillCheckSkillDesc>
+  <!-- EN: Customizing a persona is treated as hacking its AI, so intellectual skill is checked. -->
+  <PWU_SkillCheckSkillIntellectualDesc>자아를 개조하는 일은 자아의 인공지능을 해킹하는 것으로 취급하므로 연구 기술을 확인합니다.</PWU_SkillCheckSkillIntellectualDesc>
+  <!-- EN: Customizing a persona is treated as work on the weapon itself, so crafting skill is checked. -->
+  <PWU_SkillCheckSkillCraftingDesc>자아를 개조하는 일은 무기 자체를 손보는 작업으로 취급하므로 제작 기술을 확인합니다.</PWU_SkillCheckSkillCraftingDesc>
   <!-- EN: Skill requirement -->
   <PWU_SkillCheckKind>기술 요구 조건</PWU_SkillCheckKind>
-  <!-- EN: What the checked pawn must have. Every level below is required in the checked skill. -->
-  <PWU_SkillCheckKindDesc>확인 대상이 갖춰야 하는 조건입니다. 아래의 모든 등급은 확인할 기술에서 요구됩니다.</PWU_SkillCheckKindDesc>
+  <!-- EN: How much skill is required. -->
+  <PWU_SkillCheckKindDesc>요구되는 기술의 수준을 정합니다.</PWU_SkillCheckKindDesc>
   <!-- EN: Based on the weapon's crafting recipe -->
   <PWU_SkillCheckKindRecipe>무기의 제작 레시피 기준</PWU_SkillCheckKindRecipe>
   <!-- {0} = comma-separated list of tech-tier entries, each formatted with PWU_SkillCheckTierEntry -->
-  <!-- EN: Require the skill level the weapon's crafting recipe demands, so whoever could craft a weapon could reprogram its persona. Weapons without a recipe, or whose only recipe is disabled above, require a minimum set by tech level: {0}. -->
-  <PWU_SkillCheckKindRecipeDesc>무기의 제작 레시피가 요구하는 기술 등급을 그대로 요구하므로, 무기를 제작할 수 있는 사람이라면 자아도 재프로그래밍할 수 있습니다. 레시피가 없거나 유일한 레시피가 위에서 비활성화된 무기는 기술 수준에 따라 정해진 최소 등급이 요구됩니다: {0}.</PWU_SkillCheckKindRecipeDesc>
+  <!-- EN: Require the skill level that the weapon's crafting recipe requires. A weapon without a recipe will require a minimum level set by its tech level: {0}. -->
+  <PWU_SkillCheckKindRecipeDesc>무기의 제작 레시피가 요구하는 기술 등급을 그대로 적용합니다. 레시피가 없는 무기에는 무기의 기술 수준에 따라 정해진 최소 등급이 요구됩니다: {0}.</PWU_SkillCheckKindRecipeDesc>
   <!-- {0} = tech level (lowercase), {1} = required level -->
   <!-- EN: {0} {1} -->
   <PWU_SkillCheckTierEntry>{0} {1}</PWU_SkillCheckTierEntry>
@@ -356,83 +372,83 @@
   <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = required level -->
   <!-- EN: Minimum {0} skill: {1} -->
   <PWU_SkillCheckKindFlat>최소 {0} 기술: {1}</PWU_SkillCheckKindFlat>
-  <!-- {0} = skill label (lowercase, e.g. intellectual) -->
-  <!-- EN: Require at least this {0} skill level for every weapon. -->
-  <PWU_SkillCheckKindFlatDesc>모든 무기에 이 {0} 기술 등급 이상을 요구합니다.</PWU_SkillCheckKindFlatDesc>
-  <!-- EN: Adjusting this selects the minimum skill option. -->
+  <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = the default level -->
+  <!-- EN: Require at least this {0} skill level for every weapon. Default: {1}. -->
+  <PWU_SkillCheckKindFlatDesc>모든 무기에 이 {0} 기술 등급 이상을 요구합니다. 기본값: {1}.</PWU_SkillCheckKindFlatDesc>
+  <!-- EN: Adjusting this slider will select the minimum skill option. -->
   <PWU_SkillCheckFlatSliderSelects>이 값을 조절하면 최소 기술 항목이 선택됩니다.</PWU_SkillCheckFlatSliderSelects>
-  <!-- {0} = Vanilla Skills Expanded expertise label (Hacking for Intellectual, Weaponsmithing for Crafting) -->
-  <!-- EN: {0} expertise (Vanilla Skills Expanded) -->
-  <PWU_SkillCheckKindExpertise>{0} 전문성 (Vanilla Skills Expanded)</PWU_SkillCheckKindExpertise>
-  <!-- EN: Require the {0} expertise from Vanilla Skills Expanded. -->
-  <PWU_SkillCheckKindExpertiseDesc>Vanilla Skills Expanded의 {0} 전문성을 요구합니다.</PWU_SkillCheckKindExpertiseDesc>
+  <!-- {0} = Vanilla Skills Expanded expertise label (hacking for Intellectual, weaponsmithing for Crafting); the result is capitalized in code -->
+  <!-- EN: {0} expertise -->
+  <PWU_SkillCheckKindExpertise>{0} 전문성</PWU_SkillCheckKindExpertise>
+  <!-- EN: Require the {0} expertise from {1}. -->
+  <PWU_SkillCheckKindExpertiseDesc>{1}의 {0} 전문성을 요구합니다.</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
   <PWU_EnableMonoswordRecipe>단분자검 제작 레시피 활성화</PWU_EnableMonoswordRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableMonoswordRecipeDesc>'{1}'에 '{0}' 계획서를 표시합니다('{2}' 연구 필요). 비활성화해도 계획서 추가 메뉴에서만 숨겨지며, 이미 등록된 계획서는 계속 생산합니다.</PWU_EnableMonoswordRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableMonoswordRecipeDesc>활성화하면 '{2}' 연구를 마친 뒤 '{1}'에서 '{0}' 계획서를 추가할 수 있습니다. 비활성화하면 추가할 수 없지만, 이미 등록된 계획서는 계속 진행됩니다. 기본값: {3}.</PWU_EnableMonoswordRecipeDesc>
   <!-- EN: Enable plasmasword crafting recipe -->
   <PWU_EnablePlasmaswordRecipe>플라즈마검 제작 레시피 활성화</PWU_EnablePlasmaswordRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnablePlasmaswordRecipeDesc>'{1}'에 '{0}' 계획서를 표시합니다('{2}' 연구 필요). 비활성화해도 계획서 추가 메뉴에서만 숨겨지며, 이미 등록된 계획서는 계속 생산합니다.</PWU_EnablePlasmaswordRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnablePlasmaswordRecipeDesc>활성화하면 '{2}' 연구를 마친 뒤 '{1}'에서 '{0}' 계획서를 추가할 수 있습니다. 비활성화하면 추가할 수 없지만, 이미 등록된 계획서는 계속 진행됩니다. 기본값: {3}.</PWU_EnablePlasmaswordRecipeDesc>
   <!-- EN: Enable zeushammer crafting recipe -->
   <PWU_EnableZeushammerRecipe>제우스망치 제작 레시피 활성화</PWU_EnableZeushammerRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableZeushammerRecipeDesc>'{1}'에 '{0}' 계획서를 표시합니다('{2}' 연구 필요). 비활성화해도 계획서 추가 메뉴에서만 숨겨지며, 이미 등록된 계획서는 계속 생산합니다.</PWU_EnableZeushammerRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableZeushammerRecipeDesc>활성화하면 '{2}' 연구를 마친 뒤 '{1}'에서 '{0}' 계획서를 추가할 수 있습니다. 비활성화하면 추가할 수 없지만, 이미 등록된 계획서는 계속 진행됩니다. 기본값: {3}.</PWU_EnableZeushammerRecipeDesc>
   <!-- EN: Enable persona core crafting recipe -->
   <PWU_EnablePersonaCoreRecipe>인공자아 핵 제작 레시피 활성화</PWU_EnablePersonaCoreRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Off by default, since vanilla persona cores can only be found or traded for. Bills already queued keep producing either way. -->
-  <PWU_EnablePersonaCoreRecipeDesc>'{1}'에 '{0}' 계획서를 표시합니다('{2}' 연구 필요). 바닐라에서 인공자아 핵은 발견하거나 거래로만 얻을 수 있으므로 기본적으로 꺼져 있습니다. 이미 등록된 계획서는 어느 쪽이든 계속 생산합니다.</PWU_EnablePersonaCoreRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, persona cores can only be found or traded for, as in the base game. Default: {3}. -->
+  <PWU_EnablePersonaCoreRecipeDesc>활성화하면 '{2}' 연구를 마친 뒤 '{1}'에서 '{0}' 계획서를 추가할 수 있습니다. 비활성화하면 기본 게임과 같이 인공자아 핵을 발견하거나 거래로만 얻을 수 있습니다. 기본값: {3}.</PWU_EnablePersonaCoreRecipeDesc>
   <!-- EN: Persona core component cost: {0} -->
   <PWU_PersonaCoreRecipeComponentCost>인공자아 핵 부품 비용: {0}</PWU_PersonaCoreRecipeComponentCost>
-  <!-- EN: Advanced components required to craft one persona core. Takes effect immediately, no restart needed; queued bills are repriced too. -->
-  <PWU_PersonaCoreRecipeComponentCostDesc>인공자아 핵 하나를 제작하는 데 필요한 고급 부품입니다. 즉시 적용되며 재시작이 필요하지 않습니다. 이미 등록된 계획서의 비용도 함께 조정됩니다.</PWU_PersonaCoreRecipeComponentCostDesc>
+  <!-- EN: The number of advanced components needed to craft one persona core. Default: {0}. -->
+  <PWU_PersonaCoreRecipeComponentCostDesc>인공자아 핵 하나를 제작하는 데 필요한 고급 부품의 수량입니다. 기본값: {0}.</PWU_PersonaCoreRecipeComponentCostDesc>
   <!-- EN: Persona core crafting skill required: {0} -->
   <PWU_PersonaCoreRecipeMinSkill>인공자아 핵 제작 요구 기술: {0}</PWU_PersonaCoreRecipeMinSkill>
-  <!-- EN: Minimum Crafting skill a colonist needs to work the persona core bill. Setting this to 0 removes the skill requirement entirely. Takes effect immediately, no restart needed. -->
-  <PWU_PersonaCoreRecipeMinSkillDesc>정착민이 인공자아 핵 계획서를 작업하는 데 필요한 최소 제작 기술입니다. 0으로 설정하면 기술 요구가 완전히 사라집니다. 즉시 적용되며 재시작이 필요하지 않습니다.</PWU_PersonaCoreRecipeMinSkillDesc>
+  <!-- EN: The crafting skill a colonist needs to work on the persona core bill. At 0, there is no skill requirement. Default: {0}. -->
+  <PWU_PersonaCoreRecipeMinSkillDesc>정착민이 인공자아 핵 계획서를 작업하는 데 필요한 제작 기술 등급입니다. 0이면 기술 요구 조건이 없습니다. 기본값: {0}.</PWU_PersonaCoreRecipeMinSkillDesc>
 
   <!-- Settings: Miscellaneous -->
-  <!-- EN: Allow weapon def conversion -->
-  <PWU_AllowDefConversion>무기 형태 변환 허용</PWU_AllowDefConversion>
-  <!-- EN: Allow weapons to convert between base and persona defs during customization. When disabled, only already-persona weapons can be customized, and removing all traits keeps the weapon as a zero-trait persona weapon instead of reverting to its base weapon. -->
-  <PWU_AllowDefConversionDesc>개조 중에 무기가 기본 형태와 결속 형태 사이를 변환할 수 있도록 허용합니다. 비활성화하면 이미 결속 무기인 것만 개조할 수 있고, 특성을 모두 제거해도 기본 무기로 되돌아가지 않고 특성이 없는 결속 무기로 남습니다.</PWU_AllowDefConversionDesc>
+  <!-- EN: Allow giving weapons a persona -->
+  <PWU_AllowDefConversion>무기에 자아 부여 허용</PWU_AllowDefConversion>
+  <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
+  <PWU_AllowDefConversionDesc>활성화하면 자아가 없는 무기에 특성을 추가할 때 결속 무기 버전으로 바뀌고, 특성을 모두 제거하면 원래대로 돌아옵니다. 비활성화하면 이미 결속 무기인 무기만 개조할 수 있고, 특성을 모두 제거해도 특성 없는 결속 무기로 남습니다. 기본값: {0}.</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>특성 개수 제한 적용</PWU_EnforceMaxTraitLimit>
-  <!-- EN: Vanilla persona weapons generate with no more than two traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as exclusion restrictions still apply). -->
-  <PWU_EnforceMaxTraitLimitDesc>바닐라 결속 무기는 특성이 최대 두 개까지만 생성됩니다. 개조 중에도 같은 제한을 적용하려면 활성화하세요. 비활성화하면 특성 개수에 제한이 없어집니다(배타 제한 등 다른 규칙은 그대로 적용됩니다).</PWU_EnforceMaxTraitLimitDesc>
-  <!-- EN: Enforce sole-trait restrictions -->
+  <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
+  <PWU_EnforceMaxTraitLimitDesc>세상에서 발견되는 결속 무기의 특성은 최대 {0}개입니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 비활성화하면 서로 충돌하지 않는 한 특성을 몇 개든 가질 수 있습니다. 기본값: {1}.</PWU_EnforceMaxTraitLimitDesc>
+  <!-- EN: Enforce lone trait restrictions -->
   <PWU_EnforceSoleTrait>단독 특성 제한 적용</PWU_EnforceSoleTrait>
-  <!-- EN: Some traits cannot be the only trait on a weapon during vanilla generation. Enable this to enforce the same restriction during customization. -->
-  <PWU_EnforceSoleTraitDesc>바닐라 생성 과정에서 일부 특성은 무기의 단독 특성이 될 수 없습니다. 개조 중에도 같은 제한을 적용하려면 활성화하세요.</PWU_EnforceSoleTraitDesc>
+  <!-- EN: Some traits never appear as the only trait on a persona weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
+  <PWU_EnforceSoleTraitDesc>세상에서 발견되는 결속 무기에서는 일부 특성이 단독 특성으로 나타나지 않습니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 기본값: {0}.</PWU_EnforceSoleTraitDesc>
   <!-- EN: Restrict available traits to discovered weapons -->
   <PWU_RestrictTraitsToDiscovered>사용 가능한 특성을 발견한 무기로 제한</PWU_RestrictTraitsToDiscovered>
-  <!-- EN: A lightweight progression system: when enabled, the customization dialog only offers traits found on persona weapons the colony has seen: unfogged and unsealed on a loaded map, or carried in a player-faction caravan. Weapons carried by hostiles count too, but their traits stay disabled until the weapon is captured. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
-  <PWU_RestrictTraitsToDiscoveredDesc>가벼운 진행 시스템입니다. 활성화하면 개조 창은 정착지가 본 결속 무기의 특성만 제공합니다. 불러온 지역에서 안개가 걷히고 봉인이 풀린 무기, 또는 플레이어 세력의 상단이 지니고 있는 무기가 이에 해당합니다. 적이 들고 있는 무기도 포함되지만, 그 특성은 무기를 확보할 때까지 비활성화된 상태로 남습니다. 저장 파일에 별도의 상태가 추가되지 않으며, 이 설정을 끄면 전체 특성 목록이 즉시 복원됩니다.</PWU_RestrictTraitsToDiscoveredDesc>
+  <!-- EN: When enabled, only traits found on persona weapons on your maps or in your caravans can be added. Weapons hidden by fog or sealed away do not count, and a weapon carried by an enemy must be captured first. When disabled, every trait can be added. Default: {0}. -->
+  <PWU_RestrictTraitsToDiscoveredDesc>활성화하면 지도나 상단에 있는 결속 무기에서 발견된 특성만 추가할 수 있습니다. 안개에 가려졌거나 밀봉된 무기는 포함되지 않으며, 적이 들고 있는 무기는 먼저 확보해야 합니다. 비활성화하면 모든 특성을 추가할 수 있습니다. 기본값: {0}.</PWU_RestrictTraitsToDiscoveredDesc>
   <!-- EN: Enable ground weapon right-click menu -->
   <PWU_EnableGroundCustomization>바닥 무기 우클릭 메뉴 활성화</PWU_EnableGroundCustomization>
-  <!-- EN: Show "Customize" options when right-clicking weapons on the ground. Disable this to reduce float menu clutter, especially with storage mods that stack items in the same cell. Weapons can still be customized by selecting them and using the gizmo button. -->
-  <PWU_EnableGroundCustomizationDesc>바닥에 있는 무기를 우클릭할 때 '개조' 항목을 표시합니다. 특히 같은 칸에 물품을 쌓아 두는 보관 모드를 쓸 때 메뉴가 지저분해지는 것을 줄이려면 비활성화하세요. 비활성화해도 무기를 선택한 뒤 명령 버튼으로 개조할 수 있습니다.</PWU_EnableGroundCustomizationDesc>
+  <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize persona button. Default: {0}. -->
+  <PWU_EnableGroundCustomizationDesc>활성화하면 바닥에 있는 무기를 우클릭할 때 개조 항목이 표시됩니다. 비활성화하면 우클릭 메뉴가 짧아지며, 무기를 선택한 뒤 '자아 개조' 버튼을 눌러 개조할 수 있습니다. 기본값: {0}.</PWU_EnableGroundCustomizationDesc>
 
-  <!-- Settings: VEF texture-composition integration (only shown when the extended VEF reflection surface resolved) -->
-  <!-- EN: Integrate VEF texture customization -->
-  <PWU_IntegrateVpweCustomization>VEF 외형 개조 통합</PWU_IntegrateVpweCustomization>
-  <!-- EN: Add a Texture tab to PWU's customization dialog for editing the composed appearance (grip, blade, and similar parts) of any persona weapon built on Vanilla Expanded Framework's texture composition: the weapons from Vanilla Persona Weapons Expanded, the Archoblade from Vanilla Races Expanded - Archons, and anything else using the same system. Also hides VEF's own separate "Customize" ground float-menu option wherever PWU's own customize option is available, giving you one unified place to edit a persona weapon instead of two competing menu entries. Enabled by default; disable this to keep the separate VEF workflow untouched. -->
-  <PWU_IntegrateVpweCustomizationDesc>Vanilla Expanded Framework의 외형 합성 기능을 기반으로 만들어진 결속 무기의 합성된 외형(손잡이, 칼날 등)을 편집할 수 있도록 PWU의 개조 창에 외형 탭을 추가합니다. Vanilla Persona Weapons Expanded의 무기들, Vanilla Races Expanded - Archons의 아르코블레이드, 그리고 같은 시스템을 사용하는 그 밖의 모든 무기가 대상입니다. 또한 PWU의 개조 항목을 사용할 수 있는 곳에서는 VEF 자체의 별도 '개조' 바닥 메뉴 항목을 숨겨, 서로 경쟁하는 두 개의 메뉴 대신 결속 무기를 편집할 단일한 창을 제공합니다. 기본적으로 활성화되어 있습니다. VEF의 별도 작업 방식을 그대로 두려면 비활성화하세요.</PWU_IntegrateVpweCustomizationDesc>
+  <!-- Settings: Texture customization (Vanilla Expanded Framework's texture composition; the row is locked while the framework is missing) -->
+  <!-- EN: Enable the Texture tab -->
+  <PWU_IntegrateVpweCustomization>외형 탭 활성화</PWU_IntegrateVpweCustomization>
+  <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
+  <PWU_IntegrateVpweCustomizationDesc>활성화하면 {0}의 무기처럼 교체 가능한 부품이 있는 결속 무기에 대해 개조 창에 '외형' 탭이 추가됩니다. 이 탭은 우클릭 메뉴에 있는 {1}의 별도 '개조' 항목을 대신합니다. 비활성화하면 그 항목이 그대로 남습니다. 기본값: {2}.</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->
   <PWU_HaulPlannerSequential>순차</PWU_HaulPlannerSequential>
-  <!-- EN: Vanilla behavior. Pawns carry up to one ingredient stack at a time, always grabbing the nearest first. Simple and predictable, but means lots of short trips for resource-heavy customizations. -->
-  <PWU_HaulPlannerSequentialDesc>바닐라 방식입니다. 사람이 한 번에 재료 더미 하나까지만 운반하며, 항상 가장 가까운 것을 먼저 집습니다. 단순하고 예측하기 쉽지만, 자원이 많이 드는 개조에서는 짧은 왕복이 많아집니다.</PWU_HaulPlannerSequentialDesc>
+  <!-- EN: Colonists will carry one stack of ingredients at a time, taking the nearest first, the same way they do for bills. This is simple and predictable, but expensive customizations will take many short trips. -->
+  <PWU_HaulPlannerSequentialDesc>정착민이 한 번에 재료 한 더미씩 가장 가까운 것부터 운반하며, 계획서를 처리할 때와 같은 방식입니다. 단순하고 예측하기 쉽지만, 비용이 큰 개조에서는 짧은 이동이 많아집니다.</PWU_HaulPlannerSequentialDesc>
   <!-- EN: Sweep -->
   <PWU_HaulPlannerSweep>일괄</PWU_HaulPlannerSweep>
-  <!-- EN: Pawns plan ahead and use spare inventory space to carry more at once, while also routing more efficiently between pickups. Far fewer trips than Sequential, with negligible planning overhead. -->
-  <PWU_HaulPlannerSweepDesc>사람이 미리 계획을 세우고 남는 소지 공간을 활용해 한 번에 더 많이 운반하며, 수거 지점 사이를 더 효율적으로 이동합니다. 순차 방식보다 왕복이 훨씬 적고, 계획에 드는 부담은 무시할 수 있는 수준입니다.</PWU_HaulPlannerSweepDesc>
+  <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
+  <PWU_HaulPlannerSweepDesc>정착민이 미리 계획을 세워 남는 소지 공간으로 한 번에 더 많이 운반하고, 수거 지점 사이는 더 짧은 경로로 이동합니다. 순차 방식보다 이동 횟수가 훨씬 적고, 성능에는 거의 영향이 없습니다.</PWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <PWU_HaulPlannerThorough>정밀</PWU_HaulPlannerThorough>
-  <!-- EN: Like Sweep, but also weighs which stacks to draw from when the map has multiple candidates, rather than always taking the closest. Slower to plan, but usually finds the shortest runs when ingredients are scattered or carrying capacity is tight. Falls back to Sweep for hauls too complex to fully analyze. -->
-  <PWU_HaulPlannerThoroughDesc>일괄 방식과 같지만, 지역에 후보가 여러 개 있을 때 항상 가장 가까운 것을 집는 대신 어느 더미에서 가져올지도 함께 저울질합니다. 계획은 더 느리지만, 재료가 흩어져 있거나 운반 용량이 빡빡할 때 보통 가장 짧은 경로를 찾아냅니다. 완전히 분석하기에 너무 복잡한 운반은 일괄 방식으로 대체합니다.</PWU_HaulPlannerThoroughDesc>
+  <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
+  <PWU_HaulPlannerThoroughDesc>일괄 방식과 비슷하지만, 고를 수 있는 더미가 여럿일 때 항상 가장 가까운 것을 가져오는 대신 어느 더미에서 가져올지도 따져 봅니다. 계획에 시간이 더 걸리지만, 재료가 흩어져 있거나 운반 수량이 빠듯할 때 대개 가장 짧은 이동 경로를 찾아냅니다. 완전히 분석하기에는 너무 복잡한 운반은 일괄 방식으로 처리합니다.</PWU_HaulPlannerThoroughDesc>
 
 </LanguageData>

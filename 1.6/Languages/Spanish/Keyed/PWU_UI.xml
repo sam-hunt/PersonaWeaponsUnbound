@@ -49,12 +49,12 @@
   <PWU_TabTexture>Textura</PWU_TabTexture>
 
   <!-- Dialog: Controls -->
-  <!-- EN: This weapon is an ideology relic. Its name can only be changed when forming or reforming an ideoligion. -->
-  <PWU_RelicNameTooltip>Esta arma es una reliquia de ideoligión. Su nombre solo puede cambiarse al crear o reformar una ideoligión.</PWU_RelicNameTooltip>
+  <!-- EN: This weapon is a relic. Its name can only be changed when forming or reforming the ideoligion. -->
+  <PWU_RelicNameTooltip>Esta arma es una reliquia. Su nombre solo puede cambiarse al crear o reformar la ideoligión.</PWU_RelicNameTooltip>
   <!-- EN: Select at least one trait first -->
   <PWU_SelectTraitFirst>Selecciona primero al menos una característica</PWU_SelectTraitFirst>
-  <!-- EN: Auto-regenerate name when traits change -->
-  <PWU_AutoRegenName>Regenerar el nombre automáticamente al cambiar las características</PWU_AutoRegenName>
+  <!-- EN: Rename automatically when traits change -->
+  <PWU_AutoRegenName>Renombrar automáticamente al cambiar las características</PWU_AutoRegenName>
   <!-- EN: Hide negative traits -->
   <PWU_HideNegativeTraits>Ocultar características negativas</PWU_HideNegativeTraits>
 
@@ -67,18 +67,18 @@
   <PWU_NetCost>Coste neto: </PWU_NetCost>
   <!-- EN: Free -->
   <PWU_CostFree>Gratis</PWU_CostFree>
-  <!-- EN: Missing resources -->
-  <PWU_MissingResources>Faltan recursos</PWU_MissingResources>
-  <!-- EN: Required materials are insufficient, forbidden, reserved by another pawn, or unreachable from this pawn's position. -->
-  <PWU_NotEnoughMaterials>Los materiales necesarios son insuficientes, están prohibidos, están reservados para otro personaje o son inalcanzables desde la posición de este personaje.</PWU_NotEnoughMaterials>
-  <!-- EN: Could not customize {0}: no viable haul plan. -->
-  <PWU_CouldNotStartPlanInfeasible>No se pudo personalizar {0}: no hay un plan de transporte viable.</PWU_CouldNotStartPlanInfeasible>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2}. -->
+  <!-- EN: Missing ingredients -->
+  <PWU_MissingResources>Faltan ingredientes</PWU_MissingResources>
+  <!-- EN: Some ingredients are missing, forbidden, reserved by someone else, or out of this colonist's reach. -->
+  <PWU_NotEnoughMaterials>Faltan algunos ingredientes, o están prohibidos, reservados por otro colono o fuera del alcance de este colono.</PWU_NotEnoughMaterials>
+  <!-- EN: Could not customize {0}: could not gather enough ingredients. -->
+  <PWU_CouldNotStartPlanInfeasible>No se pudo personalizar {0}: no se pudieron reunir suficientes ingredientes.</PWU_CouldNotStartPlanInfeasible>
+  <!-- EN: Could not customize {0}: {1} x{2} could not be reserved. -->
   <PWU_CouldNotStartReservationConflict>No se pudo personalizar {0}: no se pudo reservar {1} x{2}.</PWU_CouldNotStartReservationConflict>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2} (held by {3}). -->
-  <PWU_CouldNotStartReservationConflictHeldBy>No se pudo personalizar {0}: no se pudo reservar {1} x{2} (en posesión de {3}).</PWU_CouldNotStartReservationConflictHeldBy>
-  <!-- EN: Could not customize {0}: internal error. See log. -->
-  <PWU_CouldNotStartInternalError>No se pudo personalizar {0}: error interno. Consulta el registro.</PWU_CouldNotStartInternalError>
+  <!-- EN: Could not customize {0}: {1} x{2} is reserved by {3}. -->
+  <PWU_CouldNotStartReservationConflictHeldBy>No se pudo personalizar {0}: {3} ha reservado {1} x{2}.</PWU_CouldNotStartReservationConflictHeldBy>
+  <!-- EN: Could not customize {0}: an error occurred. See error log for more information. -->
+  <PWU_CouldNotStartInternalError>No se pudo personalizar {0}: se produjo un error. Revisa el registro de errores para más información.</PWU_CouldNotStartInternalError>
 
   <!-- Trait tooltips -->
   <!-- EN: Effects: -->
@@ -87,7 +87,7 @@
   <PWU_DamageType>Tipo de daño</PWU_DamageType>
   <!-- EN: Extra damage -->
   <PWU_ExtraDamage>Daño adicional</PWU_ExtraDamage>
-  <!-- EN: Burst speed -->
+  <!-- EN: Fire rate -->
   <PWU_BurstSpeed>Cadencia de tiro</PWU_BurstSpeed>
   <!-- EN: Burst count -->
   <PWU_BurstCount>Tiros por ráfaga</PWU_BurstCount>
@@ -105,35 +105,35 @@
   <PWU_ConflictsWith>Entra en conflicto con "{0}"</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>No puede ser la única característica</PWU_CannotBeOnlyTrait>
-  <!-- EN: Must disarm from hostile -->
-  <PWU_OnlyOnHostiles>Hay que desarmar a un hostil</PWU_OnlyOnHostiles>
-  <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
-  <PWU_LastTraitSourceWarning>Advertencia: esta es la única arma de tu reserva con esta característica. Si la quitas, la característica desaparecerá del conjunto de características que puedes aplicar a otras armas.</PWU_LastTraitSourceWarning>
-  <!-- EN: Adding this trait makes the weapon free-wielding, severing its bond with {0}. -->
-  <PWU_NeverBondSeversBond>Añadir esta característica hace que el arma sea "liberal" y rompe su vínculo con {0}.</PWU_NeverBondSeversBond>
-  <!-- EN: Reverting this weapon to its base form will sever its bond with {0}. Continue? -->
-  <PWU_BondSeveredWarning>Revertir esta arma a su forma base romperá su vínculo con {0}. ¿Continuar?</PWU_BondSeveredWarning>
+  <!-- EN: Only on weapons held by hostiles -->
+  <PWU_OnlyOnHostiles>Solo en armas en manos de hostiles</PWU_OnlyOnHostiles>
+  <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
+  <PWU_LastTraitSourceWarning>Advertencia: esta es tu única arma con esta característica. Si la quitas, no podrás añadirla a otras armas hasta que encuentres otra que la tenga.</PWU_LastTraitSourceWarning>
+  <!-- EN: Adding this trait will sever the weapon's bond with {0}. -->
+  <PWU_NeverBondSeversBond>Añadir esta característica romperá el vínculo del arma con {0}.</PWU_NeverBondSeversBond>
+  <!-- EN: Removing the persona from this weapon will sever its bond with {0}. Continue? -->
+  <PWU_BondSeveredWarning>Quitar la IA de esta arma romperá su vínculo con {0}. ¿Continuar?</PWU_BondSeveredWarning>
   <!-- EN: No traits match your search. -->
   <PWU_NoTraitsMatchSearch>Ninguna característica coincide con tu búsqueda.</PWU_NoTraitsMatchSearch>
-  <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
-  <PWU_NoTraitsDiscovered>Aún no hay características disponibles.\n\nEncuentra armas vinculadas a través de comerciantes imperiales, misiones, reliquias\no enemigos para desbloquear sus características y poder personalizarlas.</PWU_NoTraitsDiscovered>
+  <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
+  <PWU_NoTraitsDiscovered>Aún no hay características disponibles.\n\nEncuentra armas vinculadas a través de comerciantes imperiales, misiones, reliquias o enemigos para desbloquear sus características.</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>Todas las características disponibles para esta arma son negativas. Desactiva "Ocultar características negativas" más abajo para verlas.</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <PWU_NoTraitsAvailable>Ninguna característica es compatible con esta arma.</PWU_NoTraitsAvailable>
 
   <!-- Dialog: Memory tab -->
-  <!-- EN: The weapon must host a persona before its memory can be wiped. -->
-  <PWU_MemoryRequiresPersona>El arma debe albergar una IA para poder borrar su memoria.</PWU_MemoryRequiresPersona>
+  <!-- EN: A weapon must have a persona before its memory can be wiped. -->
+  <PWU_MemoryRequiresPersona>El arma debe tener una IA antes de poder borrar su memoria.</PWU_MemoryRequiresPersona>
   <!-- EN: No change -->
   <PWU_MemoryNoWipe>Sin cambios</PWU_MemoryNoWipe>
   <!-- EN: Wipe bonding -->
   <PWU_MemoryWipeBonding>Borrar el vínculo</PWU_MemoryWipeBonding>
-  <!-- EN: Erase the persona's bond, and its kill memory with it. The weapon returns to bonding with the next pawn to equip it. -->
-  <PWU_MemoryWipeBondingDesc>Borra el vínculo de la IA y, con él, su memoria de muertes. El arma volverá a vincularse con el siguiente personaje que la equipe.</PWU_MemoryWipeBondingDesc>
-  <!-- EN: Wipe kill tracker -->
-  <PWU_MemoryWipeKillTracker>Borrar el registro de muertes</PWU_MemoryWipeKillTracker>
-  <!-- EN: Erase the persona's memory of its kills. The bond is untouched. -->
+  <!-- EN: Erase the persona's bond, and its memory of kills with it. The weapon will bond with the next person who equips it. -->
+  <PWU_MemoryWipeBondingDesc>Borra el vínculo de la IA y, con él, su memoria de muertes. El arma se vinculará con la siguiente persona que la equipe.</PWU_MemoryWipeBondingDesc>
+  <!-- EN: Wipe kill memory -->
+  <PWU_MemoryWipeKillTracker>Borrar la memoria de muertes</PWU_MemoryWipeKillTracker>
+  <!-- EN: Erase the persona's memory of its kills. The bond will not be affected. -->
   <PWU_MemoryWipeKillTrackerDesc>Borra la memoria de muertes de la IA. El vínculo no se altera.</PWU_MemoryWipeKillTrackerDesc>
   <!-- EN: Last kill: {0} days ago -->
   <PWU_MemoryLastKill>Última muerte: hace {0} días</PWU_MemoryLastKill>
@@ -143,7 +143,7 @@
   <PWU_MemoryNoKillMemory>No recuerda ninguna muerte</PWU_MemoryNoKillMemory>
   <!-- EN: The freewielder trait already severs the bond -->
   <PWU_MemoryBondSeveredByTrait>La característica "liberal" ya rompe el vínculo</PWU_MemoryBondSeveredByTrait>
-  <!-- EN: Severing the bond wipes kill memory too -->
+  <!-- EN: Severing the bond wipes the kill memory too -->
   <PWU_MemoryKillWipedByTrait>Romper el vínculo también borra la memoria de muertes</PWU_MemoryKillWipedByTrait>
   <!-- EN: memory wipe -->
   <PWU_MemoryWipeLabel>borrado de memoria</PWU_MemoryWipeLabel>
@@ -161,35 +161,35 @@
   <PWU_WeaponFallback>arma</PWU_WeaponFallback>
 
   <!-- Jobs -->
-  <!-- EN: Customizing {0} -->
-  <PWU_CustomizingWeapon>Personalizando {0}</PWU_CustomizingWeapon>
-  <!-- EN: Adding {0} to {1} -->
-  <PWU_AddingTrait>Añadiendo "{0}" a {1}</PWU_AddingTrait>
-  <!-- EN: Removing {0} from {1} -->
-  <PWU_RemovingTrait>Quitando "{0}" de {1}</PWU_RemovingTrait>
-  <!-- EN: Renaming {0} -->
-  <PWU_RenamingWeapon>Renombrando {0}</PWU_RenamingWeapon>
-  <!-- EN: Wiping memory of {0} -->
-  <PWU_WipingMemory>Borrando la memoria de {0}</PWU_WipingMemory>
-  <!-- EN: Updating appearance of {0} -->
-  <PWU_RestylingWeapon>Actualizando la apariencia de {0}</PWU_RestylingWeapon>
-  <!-- EN: Placing {0} on {1} -->
-  <PWU_PlacingWeapon>Colocando {0} en {1}</PWU_PlacingWeapon>
-  <!-- EN: Gathering materials for {0} -->
-  <PWU_GatheringMaterials>Reuniendo materiales para {0}</PWU_GatheringMaterials>
-  <!-- EN: Admiring work -->
-  <PWU_AdmiringWork>Admirando el trabajo</PWU_AdmiringWork>
-  <!-- EN: {0} customization interrupted: ingredients lost before {1} could be applied. -->
+  <!-- EN: customizing {0}. -->
+  <PWU_CustomizingWeapon>personalizando {0}.</PWU_CustomizingWeapon>
+  <!-- EN: adding {0} to {1}. -->
+  <PWU_AddingTrait>añadiendo "{0}" a {1}.</PWU_AddingTrait>
+  <!-- EN: removing {0} from {1}. -->
+  <PWU_RemovingTrait>quitando "{0}" de {1}.</PWU_RemovingTrait>
+  <!-- EN: renaming {0}. -->
+  <PWU_RenamingWeapon>renombrando {0}.</PWU_RenamingWeapon>
+  <!-- EN: wiping memory of {0}. -->
+  <PWU_WipingMemory>borrando la memoria de {0}.</PWU_WipingMemory>
+  <!-- EN: updating appearance of {0}. -->
+  <PWU_RestylingWeapon>actualizando la apariencia de {0}.</PWU_RestylingWeapon>
+  <!-- EN: placing {0} on {1}. -->
+  <PWU_PlacingWeapon>colocando {0} en {1}.</PWU_PlacingWeapon>
+  <!-- EN: gathering ingredients for {0}. -->
+  <PWU_GatheringMaterials>reuniendo ingredientes para {0}.</PWU_GatheringMaterials>
+  <!-- EN: admiring work. -->
+  <PWU_AdmiringWork>admirando el trabajo.</PWU_AdmiringWork>
+  <!-- EN: {0} customization interrupted: ingredients were lost before {1} could be applied. -->
   <PWU_IngredientShortfall>Personalización de {0} interrumpida: se perdieron ingredientes antes de poder aplicar "{1}".</PWU_IngredientShortfall>
-  <!-- EN: {0} customization interrupted: workbench is no longer available. -->
+  <!-- EN: {0} customization interrupted: the workbench is no longer available. -->
   <PWU_BailWorkbenchUnavailable>Personalización de {0} interrumpida: la mesa de trabajo ya no está disponible.</PWU_BailWorkbenchUnavailable>
-  <!-- EN: {0} customization interrupted: workbench became unreachable. -->
+  <!-- EN: {0} customization interrupted: the workbench can no longer be reached. -->
   <PWU_BailWorkbenchUnreachable>Personalización de {0} interrumpida: la mesa de trabajo se volvió inalcanzable.</PWU_BailWorkbenchUnreachable>
-  <!-- EN: {0} customization interrupted: workbench has no power or fuel. -->
+  <!-- EN: {0} customization interrupted: the workbench has no power or fuel. -->
   <PWU_BailWorkbenchInactive>Personalización de {0} interrumpida: la mesa de trabajo no tiene energía ni combustible.</PWU_BailWorkbenchInactive>
-  <!-- EN: {0} customization interrupted: weapon was lost. -->
+  <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <PWU_BailWeaponLost>Personalización de {0} interrumpida: se perdió el arma.</PWU_BailWeaponLost>
-  <!-- EN: {0} customization interrupted: weapon is no longer accessible. -->
+  <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
   <PWU_BailWeaponInaccessible>Personalización de {0} interrumpida: el arma ya no es accesible.</PWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
   <PWU_BailIngredientLost>Personalización de {0} interrumpida: se perdió un ingrediente durante el transporte.</PWU_BailIngredientLost>
@@ -211,10 +211,10 @@
   <PWU_BailOpRestyleFailed>Personalización de {0} interrumpida: se produjo un error al actualizar su apariencia.</PWU_BailOpRestyleFailed>
   <!-- EN: {0} customization failed unexpectedly. -->
   <PWU_BailUnexpected>La personalización de {0} falló de forma inesperada.</PWU_BailUnexpected>
-  <!-- EN: {0} customization interrupted: the customization dialog could not be opened. See log. -->
-  <PWU_BailDialogOpenFailed>Personalización de {0} interrumpida: no se pudo abrir la ventana de personalización. Consulta el registro.</PWU_BailDialogOpenFailed>
-  <!-- EN: {0} customization dialog errored and was closed. See log. -->
-  <PWU_DialogErrored>La ventana de personalización de {0} dio un error y se cerró. Consulta el registro.</PWU_DialogErrored>
+  <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
+  <PWU_BailDialogOpenFailed>Personalización de {0} interrumpida: no se pudo abrir la ventana de personalización. Revisa el registro de errores para más información.</PWU_BailDialogOpenFailed>
+  <!-- EN: The customization window for {0} closed because of an error. See error log for more information. -->
+  <PWU_DialogErrored>La ventana de personalización de {0} se cerró por un error. Revisa el registro de errores para más información.</PWU_DialogErrored>
 
   <!-- Settings: Section headers -->
   <!-- EN: Persona Weapons Unbound -->
@@ -233,8 +233,8 @@
   <PWU_SettingsHaulPlanner>Transporte de ingredientes</PWU_SettingsHaulPlanner>
   <!-- EN: Miscellaneous -->
   <PWU_SettingsMiscellaneous>Varios</PWU_SettingsMiscellaneous>
-  <!-- EN: VEF texture customization -->
-  <PWU_SettingsVpweIntegration>Personalización de texturas de VEF</PWU_SettingsVpweIntegration>
+  <!-- EN: Texture customization -->
+  <PWU_SettingsVpweIntegration>Personalización de texturas</PWU_SettingsVpweIntegration>
 
   <!-- Settings: Reusable label suffixes (each includes a leading space) -->
   <!-- EN:  (default) -->
@@ -249,104 +249,120 @@
   <PWU_RestartRequiredSuffix> (requiere reiniciar)</PWU_RestartRequiredSuffix>
   <!-- EN:  (unavailable) -->
   <PWU_UnavailableSuffix> (no disponible)</PWU_UnavailableSuffix>
+  <!-- {0} = the name of the mod or DLC a setting needs, e.g. Vanilla Skills Expanded. Shown only while it is missing -->
+  <!-- EN:  (requires {0}) -->
+  <PWU_RequiresSuffix> (requiere {0})</PWU_RequiresSuffix>
+  <!-- A mod's name, used only when the mod is not installed. Do not translate -->
+  <!-- EN: Vanilla Skills Expanded -->
+  <PWU_ModNameVse>Vanilla Skills Expanded</PWU_ModNameVse>
+  <!-- EN: Vanilla Expanded Framework -->
+  <PWU_ModNameVef>Vanilla Expanded Framework</PWU_ModNameVef>
+  <!-- EN: Vanilla Persona Weapons Expanded -->
+  <PWU_ModNameVpwe>Vanilla Persona Weapons Expanded</PWU_ModNameVpwe>
+
+  <!-- Settings: A checkbox's default, as the last argument of its tooltip ("Default: {0}.") -->
+  <!-- EN: enabled -->
+  <PWU_Enabled>activado</PWU_Enabled>
+  <!-- EN: disabled -->
+  <PWU_Disabled>desactivado</PWU_Disabled>
 
   <!-- Settings: Persona costs -->
-  <!-- EN: First trait costs an AI persona core -->
+  <!-- EN: First trait costs a persona core -->
   <PWU_FirstTraitCostsPersonaCore>La primera característica cuesta un núcleo de IA</PWU_FirstTraitCostsPersonaCore>
-  <!-- EN: When enabled (default), adding the first trait to a base weapon installs an AI persona core, which is refunded when the last trait is removed and the weapon reverts to base. When disabled, the first trait added and the last trait removed are priced like any other change: advanced components (scaled by weapon quality per the table below), which are never refunded. -->
-  <PWU_FirstTraitCostsPersonaCoreDesc>Cuando está activado (por defecto), añadir la primera característica a un arma base instala un núcleo de IA, que se reembolsa al quitar la última característica y revertir el arma a su forma base. Cuando está desactivado, la primera característica añadida y la última quitada se cobran como cualquier otro cambio: componentes avanzados (escalados según la calidad del arma conforme a la tabla de abajo), que nunca se reembolsan.</PWU_FirstTraitCostsPersonaCoreDesc>
+  <!-- EN: When enabled, adding the first trait to a weapon will install a persona core in it, and removing the last trait will return the core. When disabled, both will cost advanced components like any other trait change. Default: {0}. -->
+  <PWU_FirstTraitCostsPersonaCoreDesc>Si está activado, añadir la primera característica a un arma instalará en ella un núcleo de IA, y quitar la última característica devolverá el núcleo. Si está desactivado, ambas cosas costarán componentes avanzados, como cualquier otro cambio de característica. Por defecto: {0}.</PWU_FirstTraitCostsPersonaCoreDesc>
   <!-- EN: Base component cost per trait change: {0} -->
   <PWU_TraitChangeBaseComponentCost>Coste base de componentes por cambio de característica: {0}</PWU_TraitChangeBaseComponentCost>
-  <!-- EN: Advanced components charged for every trait change that doesn't cross the base/persona boundary (both additions and removals cost, neither refunds). Charged regardless of the weapon's quality. Installing a persona core on the first trait, or refunding it on the last, is unaffected by this setting. -->
-  <PWU_TraitChangeBaseComponentCostDesc>Componentes avanzados que se cobran por cada cambio de característica que no cruza la frontera entre la forma base y la forma con IA (tanto añadir como quitar cuestan, y ninguno se reembolsa). Se cobran independientemente de la calidad del arma. Instalar un núcleo de IA con la primera característica, o reembolsarlo con la última, no se ve afectado por este ajuste.</PWU_TraitChangeBaseComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to add or remove a trait, before any quality surcharge. These components are never returned. Default: {0}. -->
+  <PWU_TraitChangeBaseComponentCostDesc>Cantidad de componentes avanzados que cuesta añadir o quitar una característica, antes de cualquier recargo por calidad. Estos componentes nunca se devuelven. Por defecto: {0}.</PWU_TraitChangeBaseComponentCostDesc>
   <!-- EN: Quality surcharge threshold: {0} -->
   <PWU_TraitChangeQualitySurchargeThreshold>Umbral de recargo por calidad: {0}</PWU_TraitChangeQualitySurchargeThreshold>
-  <!-- EN: The weapon quality tier at which the per-level component surcharge below starts applying. Trait changes on weapons at or below this quality cost only the base component amount. -->
-  <PWU_TraitChangeQualitySurchargeThresholdDesc>El nivel de calidad del arma a partir del cual empieza a aplicarse el recargo de componentes por nivel indicado abajo. Los cambios de características en armas de esta calidad o inferior solo cuestan la cantidad base de componentes.</PWU_TraitChangeQualitySurchargeThresholdDesc>
+  <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargeThresholdDesc>La calidad de arma más alta que no paga recargo. Cada nivel de calidad por encima añade el recargo indicado abajo a cada cambio de característica. Por defecto: {0}.</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
   <PWU_TraitChangeQualitySurchargePerLevel>Recargo por nivel de calidad: {0}</PWU_TraitChangeQualitySurchargePerLevel>
-  <!-- EN: Extra advanced components charged per quality tier above the surcharge threshold. For example, at the default threshold (Normal) and per-level value (1), a Masterwork weapon costs 3 more components per trait change than the base amount. -->
-  <PWU_TraitChangeQualitySurchargePerLevelDesc>Componentes avanzados adicionales que se cobran por cada nivel de calidad por encima del umbral de recargo. Por ejemplo, con el umbral por defecto (normal) y el valor por nivel (1), un arma de obra maestra cuesta 3 componentes más por cambio de característica que la cantidad base.</PWU_TraitChangeQualitySurchargePerLevelDesc>
+  <!-- EN: The number of extra advanced components a trait change costs for each quality level above the surcharge threshold. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargePerLevelDesc>Cantidad de componentes avanzados adicionales que cuesta un cambio de característica por cada nivel de calidad por encima del umbral de recargo. Por defecto: {0}.</PWU_TraitChangeQualitySurchargePerLevelDesc>
   <!-- EN: Advanced components required per trait change, by weapon quality: -->
   <PWU_CostTableHeader>Componentes avanzados necesarios por cambio de característica, según la calidad del arma:</PWU_CostTableHeader>
   <!-- EN: - -->
   <PWU_CostTableNotApplicable>-</PWU_CostTableNotApplicable>
   <!-- {0} = minimum weapon quality setting (quality label) -->
-  <!-- EN: Weapons of this quality can't be customized: the minimum weapon quality prerequisite is set to {0}. -->
-  <PWU_CostTableNotApplicableDesc>Las armas de esta calidad no se pueden personalizar: el requisito de calidad mínima del arma está fijado en "{0}".</PWU_CostTableNotApplicableDesc>
+  <!-- EN: Weapons of this quality cannot be customized, because the minimum weapon quality is set to {0}. -->
+  <PWU_CostTableNotApplicableDesc>Las armas de esta calidad no se pueden personalizar, porque la calidad mínima del arma está fijada en "{0}".</PWU_CostTableNotApplicableDesc>
 
   <!-- Settings: Memory costs -->
   <!-- EN: Bond wipe component cost: {0} -->
   <PWU_WipeBondingComponentCost>Coste en componentes para borrar el vínculo: {0}</PWU_WipeBondingComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's bond, returning it to bond-on-next-equip. -->
-  <PWU_WipeBondingComponentCostDesc>Componentes avanzados que se cobran por borrar el vínculo de un arma vinculada, devolviéndola al estado de vincularse con el siguiente personaje que la equipe.</PWU_WipeBondingComponentCostDesc>
-  <!-- EN: Kill tracker wipe component cost: {0} -->
-  <PWU_WipeKillTrackerComponentCost>Coste en componentes para borrar el registro de muertes: {0}</PWU_WipeKillTrackerComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's kill memory. -->
-  <PWU_WipeKillTrackerComponentCostDesc>Componentes avanzados que se cobran por borrar la memoria de muertes de un arma vinculada.</PWU_WipeKillTrackerComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's bond. Default: {0}. -->
+  <PWU_WipeBondingComponentCostDesc>Cantidad de componentes avanzados que cuesta borrar el vínculo de un arma vinculada. Por defecto: {0}.</PWU_WipeBondingComponentCostDesc>
+  <!-- EN: Kill memory wipe component cost: {0} -->
+  <PWU_WipeKillTrackerComponentCost>Coste en componentes para borrar la memoria de muertes: {0}</PWU_WipeKillTrackerComponentCost>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's memory of its kills. Default: {0}. -->
+  <PWU_WipeKillTrackerComponentCostDesc>Cantidad de componentes avanzados que cuesta borrar la memoria de muertes de un arma vinculada. Por defecto: {0}.</PWU_WipeKillTrackerComponentCostDesc>
 
   <!-- Settings: Prerequisites -->
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>Calidad mínima del arma: {0}</PWU_MinimumQuality>
-  <!-- EN: Restrict customization to weapons of at least this quality. Awful imposes no restriction. Weapons below the minimum will still show the customization option, but it will be disabled with an explanation. -->
-  <PWU_MinimumQualityDesc>Restringe la personalización a armas de al menos esta calidad. El valor horrible no impone ninguna restricción. Las armas por debajo del mínimo seguirán mostrando la opción de personalización, pero estará desactivada con una explicación.</PWU_MinimumQualityDesc>
+  <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
+  <PWU_MinimumQualityDesc>La calidad más baja que puede tener un arma para poder personalizarla. Con horrible, cualquier arma sirve. Por defecto: {0}.</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>Exigir la investigación de personalización</PWU_RequireCustomizationResearch>
-  <!-- {0} = bladelink customization (research label) -->
-  <!-- EN: Require the completion of the {0} research project before customizing weapons. When disabled, the project is hidden from the research tree. -->
-  <PWU_RequireCustomizationResearchDesc>Exige completar el proyecto de investigación "{0}" antes de personalizar armas. Cuando está desactivado, el proyecto se oculta del árbol de investigación.</PWU_RequireCustomizationResearchDesc>
+  <!-- {0} = bladelink customization (research label), {1} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, a weapon can only be customized after researching {0}. When disabled, the project will be hidden from the research window. Default: {1}. -->
+  <PWU_RequireCustomizationResearchDesc>Si está activado, un arma solo se podrá personalizar tras investigar "{0}". Si está desactivado, el proyecto se ocultará en la ventana de investigación. Por defecto: {1}.</PWU_RequireCustomizationResearchDesc>
   <!-- EN: Techprints required: {0} -->
   <PWU_TechprintCount>Tecnoplanos necesarios: {0}</PWU_TechprintCount>
-  <!-- {0} = bladelink customization (research label) -->
-  <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
-  <PWU_TechprintCountDesc>Número de tecnoplanos de "{0}" necesarios para completar la investigación, además de su coste en puntos de investigación. Ponerlo a 0 elimina por completo el requisito de tecnoplanos y hace que los comerciantes dejen de tenerlos en stock. Se aplica de inmediato, sin necesidad de reiniciar.</PWU_TechprintCountDesc>
+  <!-- {0} = bladelink customization (research label), {1} = the default count -->
+  <!-- EN: The number of {0} techprints needed to finish the research, on top of its research cost. At 0, no techprint is needed and traders will not stock it. Default: {1}. -->
+  <PWU_TechprintCountDesc>Cantidad de tecnoplanos de "{0}" necesarios para terminar la investigación, además de su coste de investigación. Con 0 no hace falta ningún tecnoplano y los comerciantes no lo pondrán a la venta. Por defecto: {1}.</PWU_TechprintCountDesc>
   <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
   <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
   <PWU_TechprintCountUnavailableDesc>Otro mod ha eliminado del juego el tecnoplano de "{0}", así que la investigación no exigirá ninguno.</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>Exigir habilidad mínima</PWU_SkillCheckEnable>
-  <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
-  <PWU_SkillCheckEnableDesc>Exige una habilidad para poder personalizar la IA de un arma. Elige abajo de quién se comprueba la habilidad, cuál y qué se exige.</PWU_SkillCheckEnableDesc>
+  <!-- EN: When enabled, customizing a weapon will require skill. The options below set whose skill counts, which skill is checked and how much is needed. Default: {0}. -->
+  <PWU_SkillCheckEnableDesc>Si está activado, personalizar un arma exigirá habilidad. Las opciones de abajo definen de quién se tiene en cuenta la habilidad, qué habilidad se comprueba y cuánta hace falta. Por defecto: {0}.</PWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
   <PWU_SkillCheckSubject>La comprobación de habilidad se aplica a</PWU_SkillCheckSubject>
-  <!-- EN: Whose skill is checked. Which skill, and what is required, are set below. -->
-  <PWU_SkillCheckSubjectDesc>De quién se comprueba la habilidad. Cuál y qué se exige se define abajo.</PWU_SkillCheckSubjectDesc>
+  <!-- EN: The colonist whose skill must meet the requirement. -->
+  <PWU_SkillCheckSubjectDesc>El colono cuya habilidad debe cumplir el requisito.</PWU_SkillCheckSubjectDesc>
   <!-- EN: No one -->
   <PWU_SkillCheckSubjectNone>Nadie</PWU_SkillCheckSubjectNone>
-  <!-- EN: Any pawn can customize persona weapons. -->
-  <PWU_SkillCheckSubjectNoneDesc>Cualquier personaje puede personalizar armas vinculadas.</PWU_SkillCheckSubjectNoneDesc>
-  <!-- EN: The pawn doing the customization -->
-  <PWU_SkillCheckSubjectPawn>El personaje que realiza la personalización</PWU_SkillCheckSubjectPawn>
-  <!-- EN: The pawn ordered to customize the weapon must meet the requirement. When selecting a pawn for a weapon on the ground, hovering an under-skilled colonist shows their shortfall. -->
-  <PWU_SkillCheckSubjectPawnDesc>El personaje al que se ordena personalizar el arma debe cumplir el requisito. Al elegir un personaje para un arma que está en el suelo, si pasas el cursor sobre un colono con poca habilidad se muestra lo que le falta.</PWU_SkillCheckSubjectPawnDesc>
+  <!-- EN: Anyone can customize persona weapons. -->
+  <PWU_SkillCheckSubjectNoneDesc>Cualquiera puede personalizar armas vinculadas.</PWU_SkillCheckSubjectNoneDesc>
+  <!-- EN: The colonist doing the work -->
+  <PWU_SkillCheckSubjectPawn>El colono que hace el trabajo</PWU_SkillCheckSubjectPawn>
+  <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
+  <PWU_SkillCheckSubjectPawnDesc>El colono al que se ordena personalizar el arma debe tener la habilidad.</PWU_SkillCheckSubjectPawnDesc>
   <!-- EN: The most skilled colonist on the map -->
   <PWU_SkillCheckSubjectMap>El colono más hábil del mapa</PWU_SkillCheckSubjectMap>
-  <!-- EN: Any colonist on the weapon's map may meet the requirement on the colony's behalf. The pawn doing the work does not need the skill themselves. -->
-  <PWU_SkillCheckSubjectMapDesc>Cualquier colono del mapa del arma puede cumplir el requisito en nombre de la colonia. El personaje que hace el trabajo no necesita tener la habilidad.</PWU_SkillCheckSubjectMapDesc>
+  <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
+  <PWU_SkillCheckSubjectMapDesc>Al menos un colono del mapa del arma debe tener la habilidad. El colono que hace el trabajo no la necesita.</PWU_SkillCheckSubjectMapDesc>
   <!-- EN: The most skilled colonist anywhere -->
   <PWU_SkillCheckSubjectWorld>El colono más hábil de todo el mundo</PWU_SkillCheckSubjectWorld>
-  <!-- EN: Any colonist anywhere in the world, including caravans and transports, may meet the requirement on the colony's behalf. -->
-  <PWU_SkillCheckSubjectWorldDesc>Cualquier colono del mundo, incluidos los de caravanas y transportes, puede cumplir el requisito en nombre de la colonia.</PWU_SkillCheckSubjectWorldDesc>
-  <!-- EN: Has no effect while the skill check applies to no one. -->
-  <PWU_SkillCheckNoEffect>No tiene efecto mientras la comprobación de habilidad no se aplique a nadie.</PWU_SkillCheckNoEffect>
+  <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
+  <PWU_SkillCheckSubjectWorldDesc>Al menos uno de tus colonos debe tener la habilidad, esté donde esté, incluso en caravanas y transportes.</PWU_SkillCheckSubjectWorldDesc>
+  <!-- EN: This setting has no effect while the skill check applies to no one. -->
+  <PWU_SkillCheckNoEffect>Este ajuste no tiene efecto mientras la comprobación de habilidad no se aplique a nadie.</PWU_SkillCheckNoEffect>
   <!-- The radio labels under this heading are vanilla's own skill labels (Intellectual, Crafting) -->
   <!-- EN: Skill checked -->
   <PWU_SkillCheckSkill>Habilidad comprobada</PWU_SkillCheckSkill>
-  <!-- EN: Which skill the check reads. Reprogramming a persona is closer to hacking its AI than reworking the weapon, so Intellectual is the default. Choose Crafting to treat it as workbench craftsmanship instead. -->
-  <PWU_SkillCheckSkillDesc>Qué habilidad se lee en la comprobación. Reprogramar una IA se parece más a hackearla que a reformar el arma, así que por defecto se usa inteligencia. Elige fabricación para tratarlo como un trabajo de artesanía en la mesa.</PWU_SkillCheckSkillDesc>
-  <!-- EN: Check the pawn's Intellectual skill: the persona is reprogrammed by hacking its AI. -->
-  <PWU_SkillCheckSkillIntellectualDesc>Comprueba la habilidad de inteligencia del personaje: la IA se reprograma hackeándola.</PWU_SkillCheckSkillIntellectualDesc>
-  <!-- EN: Check the pawn's Crafting skill: the persona is reworked as a piece of craftsmanship at the bench. -->
-  <PWU_SkillCheckSkillCraftingDesc>Comprueba la habilidad de fabricación del personaje: la IA se reforma como una obra de artesanía en la mesa de trabajo.</PWU_SkillCheckSkillCraftingDesc>
+  <!-- EN: The skill that must meet the requirement. -->
+  <PWU_SkillCheckSkillDesc>La habilidad que debe cumplir el requisito.</PWU_SkillCheckSkillDesc>
+  <!-- EN: Customizing a persona is treated as hacking its AI, so intellectual skill is checked. -->
+  <PWU_SkillCheckSkillIntellectualDesc>Personalizar una IA se trata como hackearla, así que se comprueba la habilidad de inteligencia.</PWU_SkillCheckSkillIntellectualDesc>
+  <!-- EN: Customizing a persona is treated as work on the weapon itself, so crafting skill is checked. -->
+  <PWU_SkillCheckSkillCraftingDesc>Personalizar una IA se trata como un trabajo sobre el arma en sí, así que se comprueba la habilidad de fabricación.</PWU_SkillCheckSkillCraftingDesc>
   <!-- EN: Skill requirement -->
   <PWU_SkillCheckKind>Requisito de habilidad</PWU_SkillCheckKind>
-  <!-- EN: What the checked pawn must have. Every level below is required in the checked skill. -->
-  <PWU_SkillCheckKindDesc>Lo que debe tener el personaje comprobado. Todos los niveles de abajo se exigen en la habilidad comprobada.</PWU_SkillCheckKindDesc>
+  <!-- EN: How much skill is required. -->
+  <PWU_SkillCheckKindDesc>Cuánta habilidad se exige.</PWU_SkillCheckKindDesc>
   <!-- EN: Based on the weapon's crafting recipe -->
   <PWU_SkillCheckKindRecipe>Según la receta de fabricación del arma</PWU_SkillCheckKindRecipe>
   <!-- {0} = comma-separated list of tech-tier entries, each formatted with PWU_SkillCheckTierEntry -->
-  <!-- EN: Require the skill level the weapon's crafting recipe demands, so whoever could craft a weapon could reprogram its persona. Weapons without a recipe, or whose only recipe is disabled above, require a minimum set by tech level: {0}. -->
-  <PWU_SkillCheckKindRecipeDesc>Exige el nivel de habilidad que pide la receta de fabricación del arma, de modo que quien pueda fabricar un arma también pueda reprogramar su IA. Las armas sin receta, o cuya única receta está desactivada arriba, exigen un mínimo fijado por el nivel tecnológico: {0}.</PWU_SkillCheckKindRecipeDesc>
+  <!-- EN: Require the skill level that the weapon's crafting recipe requires. A weapon without a recipe will require a minimum level set by its tech level: {0}. -->
+  <PWU_SkillCheckKindRecipeDesc>Exige el nivel de habilidad que requiere la receta de fabricación del arma. Un arma sin receta exigirá un nivel mínimo fijado por su nivel tecnológico: {0}.</PWU_SkillCheckKindRecipeDesc>
   <!-- {0} = tech level (lowercase), {1} = required level -->
   <!-- EN: {0} {1} -->
   <PWU_SkillCheckTierEntry>{0} {1}</PWU_SkillCheckTierEntry>
@@ -359,87 +375,90 @@
   <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = required level -->
   <!-- EN: Minimum {0} skill: {1} -->
   <PWU_SkillCheckKindFlat>Habilidad mínima de {0}: {1}</PWU_SkillCheckKindFlat>
-  <!-- {0} = skill label (lowercase, e.g. intellectual) -->
-  <!-- EN: Require at least this {0} skill level for every weapon. -->
-  <PWU_SkillCheckKindFlatDesc>Exige como mínimo este nivel de habilidad de {0} para todas las armas.</PWU_SkillCheckKindFlatDesc>
-  <!-- EN: Adjusting this selects the minimum skill option. -->
-  <PWU_SkillCheckFlatSliderSelects>Al ajustar esto se selecciona la opción de habilidad mínima.</PWU_SkillCheckFlatSliderSelects>
-  <!-- {0} = Vanilla Skills Expanded expertise label (Hacking for Intellectual, Weaponsmithing for Crafting) -->
-  <!-- EN: {0} expertise (Vanilla Skills Expanded) -->
-  <PWU_SkillCheckKindExpertise>Pericia en {0} (Vanilla Skills Expanded)</PWU_SkillCheckKindExpertise>
-  <!-- EN: Require the {0} expertise from Vanilla Skills Expanded. -->
-  <PWU_SkillCheckKindExpertiseDesc>Exige la pericia en {0} de Vanilla Skills Expanded.</PWU_SkillCheckKindExpertiseDesc>
+  <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = the default level -->
+  <!-- EN: Require at least this {0} skill level for every weapon. Default: {1}. -->
+  <PWU_SkillCheckKindFlatDesc>Exige como mínimo este nivel de habilidad de {0} para todas las armas. Por defecto: {1}.</PWU_SkillCheckKindFlatDesc>
+  <!-- EN: Adjusting this slider will select the minimum skill option. -->
+  <PWU_SkillCheckFlatSliderSelects>Al ajustar esta barra se selecciona la opción de habilidad mínima.</PWU_SkillCheckFlatSliderSelects>
+  <!-- {0} = Vanilla Skills Expanded expertise label (hacking for Intellectual, weaponsmithing for Crafting); the result is capitalized in code -->
+  <!-- EN: {0} expertise -->
+  <PWU_SkillCheckKindExpertise>Pericia en {0}</PWU_SkillCheckKindExpertise>
+  <!-- {0} = the expertise label as above, {1} = Vanilla Skills Expanded (the mod's name) -->
+  <!-- EN: Require the {0} expertise from {1}. -->
+  <PWU_SkillCheckKindExpertiseDesc>Exige la pericia en {0} de {1}.</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
   <PWU_EnableMonoswordRecipe>Activar la receta de fabricación de la mono-espada</PWU_EnableMonoswordRecipe>
-  <!-- {0} = make monosword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableMonoswordRecipeDesc>Muestra el proyecto "{0}" en la {1} (requiere la investigación "{2}"). Desactivarlo solo lo oculta del menú para añadir proyectos; los proyectos ya en cola siguen produciendo.</PWU_EnableMonoswordRecipeDesc>
+  <!-- {0} = make monosword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableMonoswordRecipeDesc>Si está activado, el proyecto "{0}" se podrá añadir en la {1} una vez investigado "{2}". Si está desactivado, no se podrá añadir, pero los proyectos ya creados seguirán funcionando. Por defecto: {3}.</PWU_EnableMonoswordRecipeDesc>
   <!-- EN: Enable plasmasword crafting recipe -->
   <PWU_EnablePlasmaswordRecipe>Activar la receta de fabricación de la espada de plasma</PWU_EnablePlasmaswordRecipe>
-  <!-- {0} = make plasmasword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnablePlasmaswordRecipeDesc>Muestra el proyecto "{0}" en la {1} (requiere la investigación "{2}"). Desactivarlo solo lo oculta del menú para añadir proyectos; los proyectos ya en cola siguen produciendo.</PWU_EnablePlasmaswordRecipeDesc>
+  <!-- {0} = make plasmasword (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnablePlasmaswordRecipeDesc>Si está activado, el proyecto "{0}" se podrá añadir en la {1} una vez investigado "{2}". Si está desactivado, no se podrá añadir, pero los proyectos ya creados seguirán funcionando. Por defecto: {3}.</PWU_EnablePlasmaswordRecipeDesc>
   <!-- EN: Enable zeushammer crafting recipe -->
   <PWU_EnableZeushammerRecipe>Activar la receta de fabricación del martillo de Zeus</PWU_EnableZeushammerRecipe>
-  <!-- {0} = make zeushammer (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableZeushammerRecipeDesc>Muestra el proyecto "{0}" en la {1} (requiere la investigación "{2}"). Desactivarlo solo lo oculta del menú para añadir proyectos; los proyectos ya en cola siguen produciendo.</PWU_EnableZeushammerRecipeDesc>
+  <!-- {0} = make zeushammer (recipe label), {1} = fabrication bench (vanilla bench label), {2} = bladelink customization (research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableZeushammerRecipeDesc>Si está activado, el proyecto "{0}" se podrá añadir en la {1} una vez investigado "{2}". Si está desactivado, no se podrá añadir, pero los proyectos ya creados seguirán funcionando. Por defecto: {3}.</PWU_EnableZeushammerRecipeDesc>
   <!-- EN: Enable persona core crafting recipe -->
   <PWU_EnablePersonaCoreRecipe>Activar la receta de fabricación del núcleo de IA</PWU_EnablePersonaCoreRecipe>
-  <!-- {0} = make persona core (recipe label), {1} = fabrication bench (vanilla bench label), {2} = machine persuasion (vanilla research label) -->
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Off by default, since vanilla persona cores can only be found or traded for. Bills already queued keep producing either way. -->
-  <PWU_EnablePersonaCoreRecipeDesc>Muestra el proyecto "{0}" en la {1} (requiere la investigación "{2}"). Desactivado por defecto, ya que en vanilla un núcleo de IA solo se puede encontrar o conseguir mediante comercio. Los proyectos ya en cola siguen produciendo en cualquier caso.</PWU_EnablePersonaCoreRecipeDesc>
+  <!-- {0} = make persona core (recipe label), {1} = fabrication bench (vanilla bench label), {2} = machine persuasion (vanilla research label), {3} = the default (enabled or disabled) -->
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, persona cores can only be found or traded for, as in the base game. Default: {3}. -->
+  <PWU_EnablePersonaCoreRecipeDesc>Si está activado, el proyecto "{0}" se podrá añadir en la {1} una vez investigado "{2}". Si está desactivado, los núcleos de IA solo se podrán encontrar o conseguir mediante comercio, como en el juego base. Por defecto: {3}.</PWU_EnablePersonaCoreRecipeDesc>
   <!-- EN: Persona core component cost: {0} -->
   <PWU_PersonaCoreRecipeComponentCost>Coste en componentes del núcleo de IA: {0}</PWU_PersonaCoreRecipeComponentCost>
-  <!-- EN: Advanced components required to craft one persona core. Takes effect immediately, no restart needed; queued bills are repriced too. -->
-  <PWU_PersonaCoreRecipeComponentCostDesc>Componentes avanzados necesarios para fabricar un núcleo de IA. Se aplica de inmediato, sin necesidad de reiniciar; los proyectos en cola también se recalculan.</PWU_PersonaCoreRecipeComponentCostDesc>
+  <!-- EN: The number of advanced components needed to craft one persona core. Default: {0}. -->
+  <PWU_PersonaCoreRecipeComponentCostDesc>Cantidad de componentes avanzados necesarios para fabricar un núcleo de IA. Por defecto: {0}.</PWU_PersonaCoreRecipeComponentCostDesc>
   <!-- EN: Persona core crafting skill required: {0} -->
   <PWU_PersonaCoreRecipeMinSkill>Habilidad de fabricación necesaria para el núcleo de IA: {0}</PWU_PersonaCoreRecipeMinSkill>
-  <!-- EN: Minimum Crafting skill a colonist needs to work the persona core bill. Setting this to 0 removes the skill requirement entirely. Takes effect immediately, no restart needed. -->
-  <PWU_PersonaCoreRecipeMinSkillDesc>Nivel mínimo de Fabricación que necesita un colono para trabajar en el proyecto del núcleo de IA. Ponerlo a 0 elimina por completo el requisito de habilidad. Se aplica de inmediato, sin necesidad de reiniciar.</PWU_PersonaCoreRecipeMinSkillDesc>
+  <!-- EN: The crafting skill a colonist needs to work on the persona core bill. At 0, there is no skill requirement. Default: {0}. -->
+  <PWU_PersonaCoreRecipeMinSkillDesc>El nivel de habilidad de fabricación que necesita un colono para trabajar en el proyecto del núcleo de IA. Con 0 no hay requisito de habilidad. Por defecto: {0}.</PWU_PersonaCoreRecipeMinSkillDesc>
 
   <!-- Settings: Miscellaneous -->
-  <!-- EN: Allow weapon def conversion -->
-  <PWU_AllowDefConversion>Permitir la conversión de def del arma</PWU_AllowDefConversion>
-  <!-- EN: Allow weapons to convert between base and persona defs during customization. When disabled, only already-persona weapons can be customized, and removing all traits keeps the weapon as a zero-trait persona weapon instead of reverting to its base weapon. -->
-  <PWU_AllowDefConversionDesc>Permite que las armas se conviertan entre su def base y su def con IA durante la personalización. Cuando está desactivado, solo se pueden personalizar las armas que ya tienen IA, y quitar todas las características mantiene el arma como un arma con IA y sin características en lugar de revertirla a su arma base.</PWU_AllowDefConversionDesc>
+  <!-- EN: Allow giving weapons a persona -->
+  <PWU_AllowDefConversion>Permitir dotar de IA a las armas</PWU_AllowDefConversion>
+  <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
+  <PWU_AllowDefConversionDesc>Si está activado, al añadir una característica a un arma sin IA se convertirá en su versión vinculada, y al quitarle todas las características volverá a ser el arma base. Si está desactivado, solo se podrán personalizar las armas vinculadas, y la que se quede sin características seguirá siendo vinculada. Por defecto: {0}.</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>Aplicar el límite de características</PWU_EnforceMaxTraitLimit>
-  <!-- EN: Vanilla persona weapons generate with no more than two traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as exclusion restrictions still apply). -->
-  <PWU_EnforceMaxTraitLimitDesc>Las armas vinculadas de vanilla se generan con dos características como máximo. Actívalo para aplicar el mismo límite durante la personalización. Desactívalo para permitir cualquier número de características (otras reglas, como las restricciones de exclusión, siguen aplicándose).</PWU_EnforceMaxTraitLimitDesc>
-  <!-- EN: Enforce sole-trait restrictions -->
+  <!-- {0} = the most traits a persona weapon is generated with (2 in the base game), {1} = the default (enabled or disabled) -->
+  <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
+  <PWU_EnforceMaxTraitLimitDesc>Las armas vinculadas que se encuentran en el mundo nunca tienen más de {0} características. Si está activado, el mismo límite se aplicará a la personalización. Si está desactivado, un arma podrá tener cualquier número de características que no entren en conflicto. Por defecto: {1}.</PWU_EnforceMaxTraitLimitDesc>
+  <!-- EN: Enforce lone trait restrictions -->
   <PWU_EnforceSoleTrait>Aplicar las restricciones de característica única</PWU_EnforceSoleTrait>
-  <!-- EN: Some traits cannot be the only trait on a weapon during vanilla generation. Enable this to enforce the same restriction during customization. -->
-  <PWU_EnforceSoleTraitDesc>Algunas características no pueden ser la única característica de un arma durante la generación de vanilla. Actívalo para aplicar la misma restricción durante la personalización.</PWU_EnforceSoleTraitDesc>
+  <!-- EN: Some traits never appear as the only trait on a persona weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
+  <PWU_EnforceSoleTraitDesc>Algunas características nunca aparecen como la única característica de un arma vinculada hallada en el mundo. Si está activado, la misma restricción se aplicará a la personalización. Por defecto: {0}.</PWU_EnforceSoleTraitDesc>
   <!-- EN: Restrict available traits to discovered weapons -->
   <PWU_RestrictTraitsToDiscovered>Limitar las características disponibles a las armas descubiertas</PWU_RestrictTraitsToDiscovered>
-  <!-- EN: A lightweight progression system: when enabled, the customization dialog only offers traits found on persona weapons the colony has seen: unfogged and unsealed on a loaded map, or carried in a player-faction caravan. Weapons carried by hostiles count too, but their traits stay disabled until the weapon is captured. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
-  <PWU_RestrictTraitsToDiscoveredDesc>Un sistema de progresión ligero: cuando está activado, la ventana de personalización solo ofrece las características encontradas en armas vinculadas que la colonia ha visto: sin niebla y sin sellar en un mapa cargado, o transportadas en una caravana de la facción del jugador. Las armas que llevan los hostiles también cuentan, pero sus características permanecen desactivadas hasta que se captura el arma. No se añade ningún estado persistente a las partidas guardadas; desactivarlo restaura la lista completa de características de inmediato.</PWU_RestrictTraitsToDiscoveredDesc>
+  <!-- EN: When enabled, only traits found on persona weapons on your maps or in your caravans can be added. Weapons hidden by fog or sealed away do not count, and a weapon carried by an enemy must be captured first. When disabled, every trait can be added. Default: {0}. -->
+  <PWU_RestrictTraitsToDiscoveredDesc>Si está activado, solo se podrán añadir las características presentes en armas vinculadas de tus mapas o de tus caravanas. Las armas ocultas por la niebla o selladas no cuentan, y un arma en manos de un enemigo debe capturarse antes. Si está desactivado, se podrá añadir cualquier característica. Por defecto: {0}.</PWU_RestrictTraitsToDiscoveredDesc>
   <!-- EN: Enable ground weapon right-click menu -->
   <PWU_EnableGroundCustomization>Activar el menú contextual de las armas en el suelo</PWU_EnableGroundCustomization>
-  <!-- EN: Show "Customize" options when right-clicking weapons on the ground. Disable this to reduce float menu clutter, especially with storage mods that stack items in the same cell. Weapons can still be customized by selecting them and using the gizmo button. -->
-  <PWU_EnableGroundCustomizationDesc>Muestra las opciones de "Personalizar" al hacer clic derecho sobre armas en el suelo. Desactívalo para reducir el desorden del menú flotante, especialmente con mods de almacenamiento que apilan objetos en la misma casilla. Las armas se pueden seguir personalizando seleccionándolas y usando el botón de comando.</PWU_EnableGroundCustomizationDesc>
+  <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize persona button. Default: {0}. -->
+  <PWU_EnableGroundCustomizationDesc>Si está activado, al hacer clic derecho en un arma del suelo aparecerá la opción de personalizarla. Si está desactivado, el menú contextual será más corto y las armas se podrán seguir personalizando seleccionándolas y pulsando el botón "Personalizar IA". Por defecto: {0}.</PWU_EnableGroundCustomizationDesc>
 
-  <!-- Settings: VEF texture-composition integration (only shown when the extended VEF reflection surface resolved) -->
-  <!-- EN: Integrate VEF texture customization -->
-  <PWU_IntegrateVpweCustomization>Integrar la personalización de texturas de VEF</PWU_IntegrateVpweCustomization>
-  <!-- EN: Add a Texture tab to PWU's customization dialog for editing the composed appearance (grip, blade, and similar parts) of any persona weapon built on Vanilla Expanded Framework's texture composition: the weapons from Vanilla Persona Weapons Expanded, the Archoblade from Vanilla Races Expanded - Archons, and anything else using the same system. Also hides VEF's own separate "Customize" ground float-menu option wherever PWU's own customize option is available, giving you one unified place to edit a persona weapon instead of two competing menu entries. Enabled by default; disable this to keep the separate VEF workflow untouched. -->
-  <PWU_IntegrateVpweCustomizationDesc>Añade una pestaña de Textura a la ventana de personalización de PWU para editar la apariencia compuesta (empuñadura, filo y partes similares) de cualquier arma vinculada construida sobre la composición de texturas de Vanilla Expanded Framework: las armas de Vanilla Persona Weapons Expanded, la Archoblade de Vanilla Races Expanded - Archons y cualquier otra cosa que use el mismo sistema. También oculta la opción "Personalizar" propia de VEF en el menú flotante del suelo siempre que esté disponible la opción de personalizar de PWU, para darte un único lugar unificado donde editar un arma vinculada en lugar de dos entradas de menú que compiten. Activado por defecto; desactívalo para dejar intacto el flujo de trabajo separado de VEF.</PWU_IntegrateVpweCustomizationDesc>
+  <!-- Settings: Texture customization (Vanilla Expanded Framework's texture composition; the row is locked while the framework is missing) -->
+  <!-- {0} = Vanilla Persona Weapons Expanded, {1} = Vanilla Expanded Framework (the mods' names), {2} = the default (enabled or disabled) -->
+  <!-- EN: Enable the Texture tab -->
+  <PWU_IntegrateVpweCustomization>Activar la pestaña "Textura"</PWU_IntegrateVpweCustomization>
+  <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
+  <PWU_IntegrateVpweCustomizationDesc>Si está activado, la ventana de personalización tendrá una pestaña "Textura" para las armas vinculadas con piezas intercambiables, como las de {0}. Sustituirá la opción "Personalizar" independiente de {1} en el menú contextual. Si está desactivado, esa opción se quedará como está. Por defecto: {2}.</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->
   <PWU_HaulPlannerSequential>Secuencial</PWU_HaulPlannerSequential>
-  <!-- EN: Vanilla behavior. Pawns carry up to one ingredient stack at a time, always grabbing the nearest first. Simple and predictable, but means lots of short trips for resource-heavy customizations. -->
-  <PWU_HaulPlannerSequentialDesc>Comportamiento de vanilla. Los personajes llevan como máximo un montón de ingredientes a la vez y siempre cogen primero el más cercano. Simple y predecible, pero implica muchos viajes cortos en personalizaciones que requieren muchos recursos.</PWU_HaulPlannerSequentialDesc>
+  <!-- EN: Colonists will carry one stack of ingredients at a time, taking the nearest first, the same way they do for bills. This is simple and predictable, but expensive customizations will take many short trips. -->
+  <PWU_HaulPlannerSequentialDesc>Los colonos llevarán un montón de ingredientes cada vez y cogerán primero el más cercano, igual que con los proyectos. Es sencillo y predecible, pero las personalizaciones caras requerirán muchos viajes cortos.</PWU_HaulPlannerSequentialDesc>
   <!-- EN: Sweep -->
   <PWU_HaulPlannerSweep>Barrido</PWU_HaulPlannerSweep>
-  <!-- EN: Pawns plan ahead and use spare inventory space to carry more at once, while also routing more efficiently between pickups. Far fewer trips than Sequential, with negligible planning overhead. -->
-  <PWU_HaulPlannerSweepDesc>Los personajes planifican con antelación y usan el espacio libre de su inventario para llevar más de una vez, además de trazar rutas más eficientes entre las recogidas. Muchos menos viajes que con Secuencial, con una sobrecarga de planificación insignificante.</PWU_HaulPlannerSweepDesc>
+  <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
+  <PWU_HaulPlannerSweepDesc>Los colonos planificarán con antelación y aprovecharán el espacio libre del inventario para llevar más a la vez, además de seguir una ruta más corta entre recogidas. Hace muchos menos viajes que Secuencial y apenas afecta al rendimiento.</PWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <PWU_HaulPlannerThorough>Exhaustivo</PWU_HaulPlannerThorough>
-  <!-- EN: Like Sweep, but also weighs which stacks to draw from when the map has multiple candidates, rather than always taking the closest. Slower to plan, but usually finds the shortest runs when ingredients are scattered or carrying capacity is tight. Falls back to Sweep for hauls too complex to fully analyze. -->
-  <PWU_HaulPlannerThoroughDesc>Como Barrido, pero además valora de qué montones conviene coger cuando el mapa tiene varios candidatos, en lugar de tomar siempre el más cercano. Planifica más despacio, pero normalmente encuentra los recorridos más cortos cuando los ingredientes están dispersos o la capacidad de carga es limitada. Recurre a Barrido para transportes demasiado complejos de analizar por completo.</PWU_HaulPlannerThoroughDesc>
+  <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
+  <PWU_HaulPlannerThoroughDesc>Como Barrido, pero los colonos también valorarán de qué montones coger cuando haya varios entre los que elegir, en lugar de coger siempre el más cercano. Planificar lleva más tiempo, pero suele dar los viajes más cortos cuando los ingredientes están dispersos o la capacidad de carga es justa. Recurrirá a Barrido en los transportes demasiado complejos para analizarlos por completo.</PWU_HaulPlannerThoroughDesc>
 
 </LanguageData>

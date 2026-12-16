@@ -49,12 +49,12 @@
   <PWU_TabTexture>外観</PWU_TabTexture>
 
   <!-- Dialog: Controls -->
-  <!-- EN: This weapon is an ideology relic. Its name can only be changed when forming or reforming an ideoligion. -->
-  <PWU_RelicNameTooltip>この武器は思想のレリックです.その名前は,思想の作成時または改変時にのみ変更できます.</PWU_RelicNameTooltip>
+  <!-- EN: This weapon is a relic. Its name can only be changed when forming or reforming the ideoligion. -->
+  <PWU_RelicNameTooltip>この武器はレリックです.名前を変更できるのは,思想を形成または改変するときだけです.</PWU_RelicNameTooltip>
   <!-- EN: Select at least one trait first -->
   <PWU_SelectTraitFirst>先に特性・特徴を1つ以上選択してください</PWU_SelectTraitFirst>
-  <!-- EN: Auto-regenerate name when traits change -->
-  <PWU_AutoRegenName>特性・特徴の変更時に名前を自動で再生成</PWU_AutoRegenName>
+  <!-- EN: Rename automatically when traits change -->
+  <PWU_AutoRegenName>特性・特徴が変わったら名前を自動で付け直す</PWU_AutoRegenName>
   <!-- EN: Hide negative traits -->
   <PWU_HideNegativeTraits>マイナスの特性・特徴を隠す</PWU_HideNegativeTraits>
 
@@ -67,18 +67,18 @@
   <PWU_NetCost>費用合計: </PWU_NetCost>
   <!-- EN: Free -->
   <PWU_CostFree>無料</PWU_CostFree>
-  <!-- EN: Missing resources -->
-  <PWU_MissingResources>資源が不足</PWU_MissingResources>
-  <!-- EN: Required materials are insufficient, forbidden, reserved by another pawn, or unreachable from this pawn's position. -->
-  <PWU_NotEnoughMaterials>必要な材料が不足している,禁止されている,他の人物に予約されている,またはこの人物の位置から到達できない状態です.</PWU_NotEnoughMaterials>
-  <!-- EN: Could not customize {0}: no viable haul plan. -->
-  <PWU_CouldNotStartPlanInfeasible>「{0}」をカスタマイズできません: 実行可能な運搬計画がありません.</PWU_CouldNotStartPlanInfeasible>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2}. -->
-  <PWU_CouldNotStartReservationConflict>「{0}」をカスタマイズできません: {1} x{2}の予約に失敗しました.</PWU_CouldNotStartReservationConflict>
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2} (held by {3}). -->
-  <PWU_CouldNotStartReservationConflictHeldBy>「{0}」をカスタマイズできません: {1} x{2}の予約に失敗しました({3}が保持しています).</PWU_CouldNotStartReservationConflictHeldBy>
-  <!-- EN: Could not customize {0}: internal error. See log. -->
-  <PWU_CouldNotStartInternalError>「{0}」をカスタマイズできません: 内部エラーです.ログを確認してください.</PWU_CouldNotStartInternalError>
+  <!-- EN: Missing ingredients -->
+  <PWU_MissingResources>材料不足</PWU_MissingResources>
+  <!-- EN: Some ingredients are missing, forbidden, reserved by someone else, or out of this colonist's reach. -->
+  <PWU_NotEnoughMaterials>一部の材料が不足しているか,禁止されているか,他の誰かが使用しているか,この入植者の手が届かない場所にあります.</PWU_NotEnoughMaterials>
+  <!-- EN: Could not customize {0}: could not gather enough ingredients. -->
+  <PWU_CouldNotStartPlanInfeasible>「{0}」をカスタマイズできませんでした: 十分な材料を集められませんでした.</PWU_CouldNotStartPlanInfeasible>
+  <!-- EN: Could not customize {0}: {1} x{2} could not be reserved. -->
+  <PWU_CouldNotStartReservationConflict>「{0}」をカスタマイズできませんでした: {1} x{2}を予約できませんでした.</PWU_CouldNotStartReservationConflict>
+  <!-- EN: Could not customize {0}: {1} x{2} is reserved by {3}. -->
+  <PWU_CouldNotStartReservationConflictHeldBy>「{0}」をカスタマイズできませんでした: {1} x{2}は{3}が使用しています.</PWU_CouldNotStartReservationConflictHeldBy>
+  <!-- EN: Could not customize {0}: an error occurred. See error log for more information. -->
+  <PWU_CouldNotStartInternalError>「{0}」をカスタマイズできませんでした: エラーが発生しました.エラーに関する詳細情報は,エラーログを見てください.</PWU_CouldNotStartInternalError>
 
   <!-- Trait tooltips -->
   <!-- EN: Effects: -->
@@ -87,7 +87,7 @@
   <PWU_DamageType>ダメージタイプ</PWU_DamageType>
   <!-- EN: Extra damage -->
   <PWU_ExtraDamage>追加ダメージ</PWU_ExtraDamage>
-  <!-- EN: Burst speed -->
+  <!-- EN: Fire rate -->
   <PWU_BurstSpeed>連射速度</PWU_BurstSpeed>
   <!-- EN: Burst count -->
   <PWU_BurstCount>バースト時の弾数</PWU_BurstCount>
@@ -105,36 +105,36 @@
   <PWU_ConflictsWith>「{0}」と競合する</PWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>唯一の特性・特徴にはできない</PWU_CannotBeOnlyTrait>
-  <!-- EN: Must disarm from hostile -->
-  <PWU_OnlyOnHostiles>敵対者から奪う必要がある</PWU_OnlyOnHostiles>
-  <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
-  <PWU_LastTraitSourceWarning>警告: この特性・特徴を持つ武器は,あなたの手元にこれ1つだけです.取り除くと,他の武器に適用できる特性・特徴の一覧からも失われます.</PWU_LastTraitSourceWarning>
-  <!-- EN: Adding this trait makes the weapon free-wielding, severing its bond with {0}. -->
-  <PWU_NeverBondSeversBond>この特性・特徴を追加すると武器は誰でも使えるようになり,{0}との絆が断たれます.</PWU_NeverBondSeversBond>
-  <!-- EN: Reverting this weapon to its base form will sever its bond with {0}. Continue? -->
-  <PWU_BondSeveredWarning>この武器を基本形態に戻すと,{0}との絆が断たれます.続行しますか?</PWU_BondSeveredWarning>
+  <!-- EN: Only on weapons held by hostiles -->
+  <PWU_OnlyOnHostiles>敵対者が持つ武器でのみ可能</PWU_OnlyOnHostiles>
+  <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
+  <PWU_LastTraitSourceWarning>警告: この特性・特徴を持つ武器は,これ1つだけです.取り除くと,この特性・特徴を持つ別の武器を見つけるまで,他の武器に追加できなくなります.</PWU_LastTraitSourceWarning>
+  <!-- EN: Adding this trait will sever the weapon's bond with {0}. -->
+  <PWU_NeverBondSeversBond>この特性・特徴を追加すると,この武器と{0}との絆が断たれます.</PWU_NeverBondSeversBond>
+  <!-- EN: Removing the persona from this weapon will sever its bond with {0}. Continue? -->
+  <PWU_BondSeveredWarning>この武器からペルソナを取り除くと,{0}との絆が断たれます.続行しますか?</PWU_BondSeveredWarning>
   <!-- EN: No traits match your search. -->
   <PWU_NoTraitsMatchSearch>検索条件に一致する特性・特徴がありません.</PWU_NoTraitsMatchSearch>
-  <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
-  <PWU_NoTraitsDiscovered>利用できる特性・特徴がまだありません.\n\n落日の帝国の貿易商,クエスト,レリック,敵対者を通じてペルソナ武器に出会うと,\nその特性・特徴がカスタマイズ用に解放されます.</PWU_NoTraitsDiscovered>
+  <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
+  <PWU_NoTraitsDiscovered>利用できる特性・特徴がまだありません.\n\n落日の帝国の貿易商,クエスト,レリック,敵対者からペルソナ武器を見つけると,その特性・特徴が解放されます.</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>この武器に利用できる特性・特徴は全てマイナスのものです.表示するには,下の「マイナスの特性・特徴を隠す」を解除してください.</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <PWU_NoTraitsAvailable>この武器に対応する特性・特徴がありません.</PWU_NoTraitsAvailable>
 
   <!-- Dialog: Memory tab -->
-  <!-- EN: The weapon must host a persona before its memory can be wiped. -->
+  <!-- EN: A weapon must have a persona before its memory can be wiped. -->
   <PWU_MemoryRequiresPersona>記憶を消去するには,武器にペルソナが宿っている必要があります.</PWU_MemoryRequiresPersona>
   <!-- EN: No change -->
   <PWU_MemoryNoWipe>変更しない</PWU_MemoryNoWipe>
   <!-- EN: Wipe bonding -->
   <PWU_MemoryWipeBonding>絆を消去</PWU_MemoryWipeBonding>
-  <!-- EN: Erase the persona's bond, and its kill memory with it. The weapon returns to bonding with the next pawn to equip it. -->
-  <PWU_MemoryWipeBondingDesc>ペルソナの絆を,殺害の記憶ごと消去します.この武器は,次に装備した人物と再び絆を結ぶようになります.</PWU_MemoryWipeBondingDesc>
-  <!-- EN: Wipe kill tracker -->
-  <PWU_MemoryWipeKillTracker>殺害記録を消去</PWU_MemoryWipeKillTracker>
-  <!-- EN: Erase the persona's memory of its kills. The bond is untouched. -->
-  <PWU_MemoryWipeKillTrackerDesc>ペルソナが持つ殺害の記憶を消去します.絆はそのまま残ります.</PWU_MemoryWipeKillTrackerDesc>
+  <!-- EN: Erase the persona's bond, and its memory of kills with it. The weapon will bond with the next person who equips it. -->
+  <PWU_MemoryWipeBondingDesc>ペルソナの絆を,殺害の記憶ごと消去します.この武器は,次に装備した人と絆を結びます.</PWU_MemoryWipeBondingDesc>
+  <!-- EN: Wipe kill memory -->
+  <PWU_MemoryWipeKillTracker>殺害の記憶を消去</PWU_MemoryWipeKillTracker>
+  <!-- EN: Erase the persona's memory of its kills. The bond will not be affected. -->
+  <PWU_MemoryWipeKillTrackerDesc>ペルソナが持つ殺害の記憶を消去します.絆には影響しません.</PWU_MemoryWipeKillTrackerDesc>
   <!-- EN: Last kill: {0} days ago -->
   <PWU_MemoryLastKill>最後の殺害: {0}日前</PWU_MemoryLastKill>
   <!-- EN: Not bonded -->
@@ -143,7 +143,7 @@
   <PWU_MemoryNoKillMemory>殺害の記憶なし</PWU_MemoryNoKillMemory>
   <!-- EN: The freewielder trait already severs the bond -->
   <PWU_MemoryBondSeveredByTrait>「自由支配者」の特性・特徴が既に絆を断っている</PWU_MemoryBondSeveredByTrait>
-  <!-- EN: Severing the bond wipes kill memory too -->
+  <!-- EN: Severing the bond wipes the kill memory too -->
   <PWU_MemoryKillWipedByTrait>絆を断つと殺害の記憶も消去される</PWU_MemoryKillWipedByTrait>
   <!-- EN: memory wipe -->
   <PWU_MemoryWipeLabel>記憶の消去</PWU_MemoryWipeLabel>
@@ -161,36 +161,36 @@
   <PWU_WeaponFallback>武器</PWU_WeaponFallback>
 
   <!-- Jobs -->
-  <!-- EN: Customizing {0} -->
+  <!-- EN: customizing {0}. -->
   <PWU_CustomizingWeapon>「{0}」をカスタマイズしている</PWU_CustomizingWeapon>
-  <!-- EN: Adding {0} to {1} -->
+  <!-- EN: adding {0} to {1}. -->
   <PWU_AddingTrait>「{1}」に「{0}」を追加している</PWU_AddingTrait>
-  <!-- EN: Removing {0} from {1} -->
+  <!-- EN: removing {0} from {1}. -->
   <PWU_RemovingTrait>「{1}」から「{0}」を取り除いている</PWU_RemovingTrait>
-  <!-- EN: Renaming {0} -->
+  <!-- EN: renaming {0}. -->
   <PWU_RenamingWeapon>「{0}」の名前を変更している</PWU_RenamingWeapon>
-  <!-- EN: Wiping memory of {0} -->
+  <!-- EN: wiping memory of {0}. -->
   <PWU_WipingMemory>「{0}」の記憶を消去している</PWU_WipingMemory>
-  <!-- EN: Updating appearance of {0} -->
+  <!-- EN: updating appearance of {0}. -->
   <PWU_RestylingWeapon>「{0}」の外観を更新している</PWU_RestylingWeapon>
-  <!-- EN: Placing {0} on {1} -->
+  <!-- EN: placing {0} on {1}. -->
   <PWU_PlacingWeapon>「{1}」に「{0}」を置いている</PWU_PlacingWeapon>
-  <!-- EN: Gathering materials for {0} -->
+  <!-- EN: gathering ingredients for {0}. -->
   <PWU_GatheringMaterials>「{0}」のための材料を集めている</PWU_GatheringMaterials>
-  <!-- EN: Admiring work -->
+  <!-- EN: admiring work. -->
   <PWU_AdmiringWork>出来上がりに見入っている</PWU_AdmiringWork>
-  <!-- EN: {0} customization interrupted: ingredients lost before {1} could be applied. -->
+  <!-- EN: {0} customization interrupted: ingredients were lost before {1} could be applied. -->
   <PWU_IngredientShortfall>「{0}」のカスタマイズが中断されました: 「{1}」を適用する前に材料が失われました.</PWU_IngredientShortfall>
-  <!-- EN: {0} customization interrupted: workbench is no longer available. -->
+  <!-- EN: {0} customization interrupted: the workbench is no longer available. -->
   <PWU_BailWorkbenchUnavailable>「{0}」のカスタマイズが中断されました: 作業台が使用できなくなりました.</PWU_BailWorkbenchUnavailable>
-  <!-- EN: {0} customization interrupted: workbench became unreachable. -->
+  <!-- EN: {0} customization interrupted: the workbench can no longer be reached. -->
   <PWU_BailWorkbenchUnreachable>「{0}」のカスタマイズが中断されました: 作業台に到達できなくなりました.</PWU_BailWorkbenchUnreachable>
-  <!-- EN: {0} customization interrupted: workbench has no power or fuel. -->
+  <!-- EN: {0} customization interrupted: the workbench has no power or fuel. -->
   <PWU_BailWorkbenchInactive>「{0}」のカスタマイズが中断されました: 作業台に電力または燃料がありません.</PWU_BailWorkbenchInactive>
-  <!-- EN: {0} customization interrupted: weapon was lost. -->
+  <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <PWU_BailWeaponLost>「{0}」のカスタマイズが中断されました: 武器が失われました.</PWU_BailWeaponLost>
-  <!-- EN: {0} customization interrupted: weapon is no longer accessible. -->
-  <PWU_BailWeaponInaccessible>「{0}」のカスタマイズが中断されました: 武器を取り出せなくなりました.</PWU_BailWeaponInaccessible>
+  <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
+  <PWU_BailWeaponInaccessible>「{0}」のカスタマイズが中断されました: 武器を扱えなくなりました.</PWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
   <PWU_BailIngredientLost>「{0}」のカスタマイズが中断されました: 運搬中に材料が失われました.</PWU_BailIngredientLost>
   <!-- EN: {0} customization interrupted: a required ingredient became unreachable. -->
@@ -211,10 +211,10 @@
   <PWU_BailOpRestyleFailed>「{0}」のカスタマイズが中断されました: 外観の更新中にエラーが発生しました.</PWU_BailOpRestyleFailed>
   <!-- EN: {0} customization failed unexpectedly. -->
   <PWU_BailUnexpected>「{0}」のカスタマイズが予期せず失敗しました.</PWU_BailUnexpected>
-  <!-- EN: {0} customization interrupted: the customization dialog could not be opened. See log. -->
-  <PWU_BailDialogOpenFailed>「{0}」のカスタマイズが中断されました: カスタマイズ画面を開けませんでした.ログを確認してください.</PWU_BailDialogOpenFailed>
-  <!-- EN: {0} customization dialog errored and was closed. See log. -->
-  <PWU_DialogErrored>「{0}」のカスタマイズ画面でエラーが発生し,画面を閉じました.ログを確認してください.</PWU_DialogErrored>
+  <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
+  <PWU_BailDialogOpenFailed>「{0}」のカスタマイズが中断されました: カスタマイズウィンドウを開けませんでした.エラーに関する詳細情報は,エラーログを見てください.</PWU_BailDialogOpenFailed>
+  <!-- EN: The customization window for {0} closed because of an error. See error log for more information. -->
+  <PWU_DialogErrored>エラーが発生したため,「{0}」のカスタマイズウィンドウを閉じました.エラーに関する詳細情報は,エラーログを見てください.</PWU_DialogErrored>
 
   <!-- Settings: Section headers -->
   <!-- EN: Persona Weapons Unbound -->
@@ -233,8 +233,8 @@
   <PWU_SettingsHaulPlanner>材料の運搬</PWU_SettingsHaulPlanner>
   <!-- EN: Miscellaneous -->
   <PWU_SettingsMiscellaneous>その他</PWU_SettingsMiscellaneous>
-  <!-- EN: VEF texture customization -->
-  <PWU_SettingsVpweIntegration>VEFのテクスチャカスタマイズ</PWU_SettingsVpweIntegration>
+  <!-- EN: Texture customization -->
+  <PWU_SettingsVpweIntegration>外観のカスタマイズ</PWU_SettingsVpweIntegration>
 
   <!-- Settings: Reusable label suffixes (each includes a leading space) -->
   <!-- EN:  (default) -->
@@ -249,101 +249,117 @@
   <PWU_RestartRequiredSuffix>(要再起動)</PWU_RestartRequiredSuffix>
   <!-- EN:  (unavailable) -->
   <PWU_UnavailableSuffix>(利用不可)</PWU_UnavailableSuffix>
+  <!-- {0} = the name of the mod or DLC a setting needs, e.g. Vanilla Skills Expanded. Shown only while it is missing -->
+  <!-- EN:  (requires {0}) -->
+  <PWU_RequiresSuffix>({0}が必要)</PWU_RequiresSuffix>
+  <!-- A mod's name, used only when the mod is not installed. Do not translate -->
+  <!-- EN: Vanilla Skills Expanded -->
+  <PWU_ModNameVse>Vanilla Skills Expanded</PWU_ModNameVse>
+  <!-- EN: Vanilla Expanded Framework -->
+  <PWU_ModNameVef>Vanilla Expanded Framework</PWU_ModNameVef>
+  <!-- EN: Vanilla Persona Weapons Expanded -->
+  <PWU_ModNameVpwe>Vanilla Persona Weapons Expanded</PWU_ModNameVpwe>
+
+  <!-- Settings: A checkbox's default, as the last argument of its tooltip ("Default: {0}.") -->
+  <!-- EN: enabled -->
+  <PWU_Enabled>有効</PWU_Enabled>
+  <!-- EN: disabled -->
+  <PWU_Disabled>無効</PWU_Disabled>
 
   <!-- Settings: Persona costs -->
-  <!-- EN: First trait costs an AI persona core -->
+  <!-- EN: First trait costs a persona core -->
   <PWU_FirstTraitCostsPersonaCore>最初の特性・特徴にAI人格コアを消費</PWU_FirstTraitCostsPersonaCore>
-  <!-- EN: When enabled (default), adding the first trait to a base weapon installs an AI persona core, which is refunded when the last trait is removed and the weapon reverts to base. When disabled, the first trait added and the last trait removed are priced like any other change: advanced components (scaled by weapon quality per the table below), which are never refunded. -->
-  <PWU_FirstTraitCostsPersonaCoreDesc>有効時(デフォルト),基本形態の武器に最初の特性・特徴を追加するとAI人格コアが組み込まれ,最後の特性・特徴を取り除いて武器が基本形態に戻るときに返還されます.無効時は,最初の特性・特徴の追加と最後の特性・特徴の除去も他の変更と同じ費用になります.すなわち先進コンポーネント(下の表のとおり武器の品質に応じて増加)を消費し,これは決して返還されません.</PWU_FirstTraitCostsPersonaCoreDesc>
+  <!-- EN: When enabled, adding the first trait to a weapon will install a persona core in it, and removing the last trait will return the core. When disabled, both will cost advanced components like any other trait change. Default: {0}. -->
+  <PWU_FirstTraitCostsPersonaCoreDesc>有効にすると,武器に最初の特性・特徴を追加したときにAI人格コアが組み込まれ,最後の特性・特徴を取り除いたときにコアが返還されます.無効にすると,どちらも他の特性・特徴の変更と同じく先進コンポーネントを消費します.デフォルト: {0}.</PWU_FirstTraitCostsPersonaCoreDesc>
   <!-- EN: Base component cost per trait change: {0} -->
   <PWU_TraitChangeBaseComponentCost>特性・特徴の変更1回あたりの基本コンポーネント費用: {0}</PWU_TraitChangeBaseComponentCost>
-  <!-- EN: Advanced components charged for every trait change that doesn't cross the base/persona boundary (both additions and removals cost, neither refunds). Charged regardless of the weapon's quality. Installing a persona core on the first trait, or refunding it on the last, is unaffected by this setting. -->
-  <PWU_TraitChangeBaseComponentCostDesc>基本形態とペルソナ形態の境界を越えない特性・特徴の変更ごとに消費される先進コンポーネントです(追加でも除去でも消費し,どちらも返還されません).武器の品質にかかわらず同じ量を消費します.最初の特性・特徴でAI人格コアを組み込む処理と,最後の特性・特徴でそれを返還する処理は,この設定の影響を受けません.</PWU_TraitChangeBaseComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to add or remove a trait, before any quality surcharge. These components are never returned. Default: {0}. -->
+  <PWU_TraitChangeBaseComponentCostDesc>品質による追加費用を加える前の,特性・特徴を追加または除去するのに必要な先進コンポーネントの数です.このコンポーネントは返還されません.デフォルト: {0}.</PWU_TraitChangeBaseComponentCostDesc>
   <!-- EN: Quality surcharge threshold: {0} -->
   <PWU_TraitChangeQualitySurchargeThreshold>品質による追加費用の開始品質: {0}</PWU_TraitChangeQualitySurchargeThreshold>
-  <!-- EN: The weapon quality tier at which the per-level component surcharge below starts applying. Trait changes on weapons at or below this quality cost only the base component amount. -->
-  <PWU_TraitChangeQualitySurchargeThresholdDesc>下にある段階ごとのコンポーネント追加費用が適用され始める武器の品質です.この品質以下の武器では,特性・特徴の変更に基本のコンポーネント量しか必要ありません.</PWU_TraitChangeQualitySurchargeThresholdDesc>
+  <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargeThresholdDesc>追加費用がかからない最高の武器品質です.これを1段階上回るごとに,下の追加費用が特性・特徴の変更1回ごとに加算されます.デフォルト: {0}.</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
   <PWU_TraitChangeQualitySurchargePerLevel>品質1段階あたりの追加費用: {0}</PWU_TraitChangeQualitySurchargePerLevel>
-  <!-- EN: Extra advanced components charged per quality tier above the surcharge threshold. For example, at the default threshold (Normal) and per-level value (1), a Masterwork weapon costs 3 more components per trait change than the base amount. -->
-  <PWU_TraitChangeQualitySurchargePerLevelDesc>追加費用の開始品質を1段階上回るごとに,追加で消費される先進コンポーネントです.例えば,デフォルトの開始品質(標準品)と段階あたりの値(1)では,名品の武器は特性・特徴の変更1回につき基本量より3個多くコンポーネントを消費します.</PWU_TraitChangeQualitySurchargePerLevelDesc>
+  <!-- EN: The number of extra advanced components a trait change costs for each quality level above the surcharge threshold. Default: {0}. -->
+  <PWU_TraitChangeQualitySurchargePerLevelDesc>品質が,追加費用がかからない最高品質を1段階上回るごとに,特性・特徴の変更1回に追加で必要になる先進コンポーネントの数です.デフォルト: {0}.</PWU_TraitChangeQualitySurchargePerLevelDesc>
   <!-- EN: Advanced components required per trait change, by weapon quality: -->
   <PWU_CostTableHeader>武器の品質別,特性・特徴の変更1回に必要な先進コンポーネント:</PWU_CostTableHeader>
   <!-- EN: - -->
   <PWU_CostTableNotApplicable>-</PWU_CostTableNotApplicable>
-  <!-- EN: Weapons of this quality can't be customized: the minimum weapon quality prerequisite is set to {0}. -->
-  <PWU_CostTableNotApplicableDesc>この品質の武器はカスタマイズできません: 武器の最低品質の前提条件が「{0}」に設定されています.</PWU_CostTableNotApplicableDesc>
+  <!-- EN: Weapons of this quality cannot be customized, because the minimum weapon quality is set to {0}. -->
+  <PWU_CostTableNotApplicableDesc>武器の最低品質が「{0}」に設定されているため,この品質の武器はカスタマイズできません.</PWU_CostTableNotApplicableDesc>
 
   <!-- Settings: Memory costs -->
   <!-- EN: Bond wipe component cost: {0} -->
   <PWU_WipeBondingComponentCost>絆の消去に必要なコンポーネント: {0}</PWU_WipeBondingComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's bond, returning it to bond-on-next-equip. -->
-  <PWU_WipeBondingComponentCostDesc>ペルソナ武器の絆を消去し,次に装備した人物と絆を結ぶ状態に戻すために消費される先進コンポーネントです.</PWU_WipeBondingComponentCostDesc>
-  <!-- EN: Kill tracker wipe component cost: {0} -->
-  <PWU_WipeKillTrackerComponentCost>殺害記録の消去に必要なコンポーネント: {0}</PWU_WipeKillTrackerComponentCost>
-  <!-- EN: Advanced components charged to wipe a persona weapon's kill memory. -->
-  <PWU_WipeKillTrackerComponentCostDesc>ペルソナ武器が持つ殺害の記憶を消去するために消費される先進コンポーネントです.</PWU_WipeKillTrackerComponentCostDesc>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's bond. Default: {0}. -->
+  <PWU_WipeBondingComponentCostDesc>ペルソナ武器の絆を消去するのに必要な先進コンポーネントの数です.デフォルト: {0}.</PWU_WipeBondingComponentCostDesc>
+  <!-- EN: Kill memory wipe component cost: {0} -->
+  <PWU_WipeKillTrackerComponentCost>殺害の記憶の消去に必要なコンポーネント: {0}</PWU_WipeKillTrackerComponentCost>
+  <!-- EN: The number of advanced components it costs to wipe a persona weapon's memory of its kills. Default: {0}. -->
+  <PWU_WipeKillTrackerComponentCostDesc>ペルソナ武器が持つ殺害の記憶を消去するのに必要な先進コンポーネントの数です.デフォルト: {0}.</PWU_WipeKillTrackerComponentCostDesc>
 
   <!-- Settings: Prerequisites -->
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>武器の最低品質: {0}</PWU_MinimumQuality>
-  <!-- EN: Restrict customization to weapons of at least this quality. Awful imposes no restriction. Weapons below the minimum will still show the customization option, but it will be disabled with an explanation. -->
-  <PWU_MinimumQualityDesc>カスタマイズできる武器を,この品質以上のものに制限します.「壊れかけ」では制限なしになります.最低品質を下回る武器でもカスタマイズの選択肢は表示されますが,理由が示された上で選択できなくなります.</PWU_MinimumQualityDesc>
+  <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
+  <PWU_MinimumQualityDesc>カスタマイズできる武器の最低品質です.壊れかけにすると,すべての武器が対象になります.デフォルト: {0}.</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>カスタマイズの研究を必須にする</PWU_RequireCustomizationResearch>
-  <!-- EN: Require the completion of the {0} research project before customizing weapons. When disabled, the project is hidden from the research tree. -->
-  <PWU_RequireCustomizationResearchDesc>武器をカスタマイズする前に,研究プロジェクト「{0}」の完了を必須にします.無効時は,このプロジェクトは研究ツリーから隠されます.</PWU_RequireCustomizationResearchDesc>
+  <!-- EN: When enabled, a weapon can only be customized after researching {0}. When disabled, the project will be hidden from the research window. Default: {1}. -->
+  <PWU_RequireCustomizationResearchDesc>有効にすると,「{0}」を研究するまで武器をカスタマイズできません.無効にすると,この研究プロジェクトは研究メニューに表示されなくなります.デフォルト: {1}.</PWU_RequireCustomizationResearchDesc>
   <!-- EN: Techprints required: {0} -->
   <PWU_TechprintCount>必要なテックプリント数: {0}</PWU_TechprintCount>
-  <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
-  <PWU_TechprintCountDesc>研究ポイントの消費に加えて,この研究の完了に必要な「{0}」のテックプリントの枚数です.0に設定するとテックプリントの要求が完全になくなり,貿易商もこのテックプリントを扱わなくなります.設定は即座に反映され,再起動は不要です.</PWU_TechprintCountDesc>
+  <!-- EN: The number of {0} techprints needed to finish the research, on top of its research cost. At 0, no techprint is needed and traders will not stock it. Default: {1}. -->
+  <PWU_TechprintCountDesc>研究コストに加えて,この研究の完了に必要な「{0}」のテックプリントの枚数です.0にするとテックプリントは不要になり,貿易商も扱わなくなります.デフォルト: {1}.</PWU_TechprintCountDesc>
   <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
   <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
   <PWU_TechprintCountUnavailableDesc>別のMODがゲームから「{0}」のテックプリントを削除したため,この研究の完了にテックプリントは必要ありません.</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>最低限のスキルを必要とする</PWU_SkillCheckEnable>
-  <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
-  <PWU_SkillCheckEnableDesc>武器のペルソナをカスタマイズする前にスキルを必要とします.誰のスキルを確認するか,どのスキルか,何を必要とするかは下で選択します.</PWU_SkillCheckEnableDesc>
+  <!-- EN: When enabled, customizing a weapon will require skill. The options below set whose skill counts, which skill is checked and how much is needed. Default: {0}. -->
+  <PWU_SkillCheckEnableDesc>有効にすると,武器のカスタマイズにスキルが必要になります.誰のスキルを見るか,どのスキルを確認するか,どれだけ必要かは,下のオプションで決めます.デフォルト: {0}.</PWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
   <PWU_SkillCheckSubject>スキルチェックの対象</PWU_SkillCheckSubject>
-  <!-- EN: Whose skill is checked. Which skill, and what is required, are set below. -->
-  <PWU_SkillCheckSubjectDesc>スキルを確認する対象です.どのスキルか,何を必要とするかは下で設定します.</PWU_SkillCheckSubjectDesc>
+  <!-- EN: The colonist whose skill must meet the requirement. -->
+  <PWU_SkillCheckSubjectDesc>スキルが条件を満たす必要がある入植者です.</PWU_SkillCheckSubjectDesc>
   <!-- EN: No one -->
   <PWU_SkillCheckSubjectNone>対象なし</PWU_SkillCheckSubjectNone>
-  <!-- EN: Any pawn can customize persona weapons. -->
+  <!-- EN: Anyone can customize persona weapons. -->
   <PWU_SkillCheckSubjectNoneDesc>誰でもペルソナ武器をカスタマイズできます.</PWU_SkillCheckSubjectNoneDesc>
-  <!-- EN: The pawn doing the customization -->
-  <PWU_SkillCheckSubjectPawn>カスタマイズを行う入植者</PWU_SkillCheckSubjectPawn>
-  <!-- EN: The pawn ordered to customize the weapon must meet the requirement. When selecting a pawn for a weapon on the ground, hovering an under-skilled colonist shows their shortfall. -->
-  <PWU_SkillCheckSubjectPawnDesc>武器のカスタマイズを指示された入植者が条件を満たす必要があります.地面にある武器に対して入植者を選択する際,スキルが足りない入植者にカーソルを合わせると,その不足分が表示されます.</PWU_SkillCheckSubjectPawnDesc>
+  <!-- EN: The colonist doing the work -->
+  <PWU_SkillCheckSubjectPawn>作業を行う入植者</PWU_SkillCheckSubjectPawn>
+  <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
+  <PWU_SkillCheckSubjectPawnDesc>武器のカスタマイズを指示された入植者自身が,必要なスキルを持っている必要があります.</PWU_SkillCheckSubjectPawnDesc>
   <!-- EN: The most skilled colonist on the map -->
   <PWU_SkillCheckSubjectMap>マップ上で最も熟練した入植者</PWU_SkillCheckSubjectMap>
-  <!-- EN: Any colonist on the weapon's map may meet the requirement on the colony's behalf. The pawn doing the work does not need the skill themselves. -->
-  <PWU_SkillCheckSubjectMapDesc>武器があるマップ上の入植者の誰かが,コロニーに代わって条件を満たせば構いません.作業を行う入植者自身がスキルを持っている必要はありません.</PWU_SkillCheckSubjectMapDesc>
+  <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
+  <PWU_SkillCheckSubjectMapDesc>武器があるマップ上の入植者のうち,少なくとも1人が必要なスキルを持っている必要があります.作業を行う入植者は持っていなくても構いません.</PWU_SkillCheckSubjectMapDesc>
   <!-- EN: The most skilled colonist anywhere -->
   <PWU_SkillCheckSubjectWorld>世界中で最も熟練した入植者</PWU_SkillCheckSubjectWorld>
-  <!-- EN: Any colonist anywhere in the world, including caravans and transports, may meet the requirement on the colony's behalf. -->
-  <PWU_SkillCheckSubjectWorldDesc>キャラバン隊や輸送中の入植者も含め,世界中のどこにいる入植者でも,コロニーに代わって条件を満たせば構いません.</PWU_SkillCheckSubjectWorldDesc>
-  <!-- EN: Has no effect while the skill check applies to no one. -->
-  <PWU_SkillCheckNoEffect>スキルチェックの対象が「対象なし」の間は,効果がありません.</PWU_SkillCheckNoEffect>
+  <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
+  <PWU_SkillCheckSubjectWorldDesc>キャラバン隊や輸送中も含め,どこにいても,入植者のうち少なくとも1人が必要なスキルを持っている必要があります.</PWU_SkillCheckSubjectWorldDesc>
+  <!-- EN: This setting has no effect while the skill check applies to no one. -->
+  <PWU_SkillCheckNoEffect>スキルチェックの対象が「対象なし」の間は,この設定に効果はありません.</PWU_SkillCheckNoEffect>
   <!-- The radio labels under this heading are vanilla's own skill labels (Intellectual, Crafting) -->
   <!-- EN: Skill checked -->
   <PWU_SkillCheckSkill>確認するスキル</PWU_SkillCheckSkill>
-  <!-- EN: Which skill the check reads. Reprogramming a persona is closer to hacking its AI than reworking the weapon, so Intellectual is the default. Choose Crafting to treat it as workbench craftsmanship instead. -->
-  <PWU_SkillCheckSkillDesc>確認するスキルです.ペルソナの再プログラミングは,武器を作り直すというよりそのAIをハッキングするのに近いため,デフォルトは知力です.作業台での職人技として扱いたい場合は工芸を選択してください.</PWU_SkillCheckSkillDesc>
-  <!-- EN: Check the pawn's Intellectual skill: the persona is reprogrammed by hacking its AI. -->
-  <PWU_SkillCheckSkillIntellectualDesc>入植者の知力スキルを確認します: ペルソナはそのAIをハッキングすることで再プログラミングされます.</PWU_SkillCheckSkillIntellectualDesc>
-  <!-- EN: Check the pawn's Crafting skill: the persona is reworked as a piece of craftsmanship at the bench. -->
-  <PWU_SkillCheckSkillCraftingDesc>入植者の工芸スキルを確認します: ペルソナは作業台で職人技として作り直されます.</PWU_SkillCheckSkillCraftingDesc>
+  <!-- EN: The skill that must meet the requirement. -->
+  <PWU_SkillCheckSkillDesc>条件を満たす必要があるスキルです.</PWU_SkillCheckSkillDesc>
+  <!-- EN: Customizing a persona is treated as hacking its AI, so intellectual skill is checked. -->
+  <PWU_SkillCheckSkillIntellectualDesc>ペルソナのカスタマイズはそのAIへのハッキングとして扱われるため,知力スキルを確認します.</PWU_SkillCheckSkillIntellectualDesc>
+  <!-- EN: Customizing a persona is treated as work on the weapon itself, so crafting skill is checked. -->
+  <PWU_SkillCheckSkillCraftingDesc>ペルソナのカスタマイズは武器そのものへの作業として扱われるため,工芸スキルを確認します.</PWU_SkillCheckSkillCraftingDesc>
   <!-- EN: Skill requirement -->
   <PWU_SkillCheckKind>スキル要件</PWU_SkillCheckKind>
-  <!-- EN: What the checked pawn must have. Every level below is required in the checked skill. -->
-  <PWU_SkillCheckKindDesc>確認対象の入植者が満たすべき内容です.以下のレベルはすべて,確認するスキルで必要となります.</PWU_SkillCheckKindDesc>
+  <!-- EN: How much skill is required. -->
+  <PWU_SkillCheckKindDesc>必要なスキルの高さです.</PWU_SkillCheckKindDesc>
   <!-- EN: Based on the weapon's crafting recipe -->
   <PWU_SkillCheckKindRecipe>武器の製作レシピに基づく</PWU_SkillCheckKindRecipe>
   <!-- {0} = comma-separated list of tech-tier entries, each formatted with PWU_SkillCheckTierEntry -->
-  <!-- EN: Require the skill level the weapon's crafting recipe demands, so whoever could craft a weapon could reprogram its persona. Weapons without a recipe, or whose only recipe is disabled above, require a minimum set by tech level: {0}. -->
-  <PWU_SkillCheckKindRecipeDesc>武器の製作レシピが要求するスキルレベルを必要とします.武器を製作できる入植者なら誰でも,そのペルソナを再プログラミングできます.レシピを持たない武器,または唯一のレシピが上で無効にされている武器には,技術レベルごとの最低レベルが必要です: {0}.</PWU_SkillCheckKindRecipeDesc>
+  <!-- EN: Require the skill level that the weapon's crafting recipe requires. A weapon without a recipe will require a minimum level set by its tech level: {0}. -->
+  <PWU_SkillCheckKindRecipeDesc>武器の製作レシピが要求するスキルレベルを必要とします.レシピのない武器には,技術レベルで決まる最低レベルが必要です: {0}.</PWU_SkillCheckKindRecipeDesc>
   <!-- {0} = tech level (lowercase), {1} = required level -->
   <!-- EN: {0} {1} -->
   <PWU_SkillCheckTierEntry>{0} {1}</PWU_SkillCheckTierEntry>
@@ -356,83 +372,85 @@
   <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = required level -->
   <!-- EN: Minimum {0} skill: {1} -->
   <PWU_SkillCheckKindFlat>最低{0}スキル: {1}</PWU_SkillCheckKindFlat>
-  <!-- {0} = skill label (lowercase, e.g. intellectual) -->
-  <!-- EN: Require at least this {0} skill level for every weapon. -->
-  <PWU_SkillCheckKindFlatDesc>すべての武器に対して,少なくともこのレベルの{0}スキルを必要とします.</PWU_SkillCheckKindFlatDesc>
-  <!-- EN: Adjusting this selects the minimum skill option. -->
-  <PWU_SkillCheckFlatSliderSelects>これを調整すると最低スキルのオプションが選択されます.</PWU_SkillCheckFlatSliderSelects>
-  <!-- {0} = Vanilla Skills Expanded expertise label (Hacking for Intellectual, Weaponsmithing for Crafting) -->
-  <!-- EN: {0} expertise (Vanilla Skills Expanded) -->
-  <PWU_SkillCheckKindExpertise>{0}の専門知識 (Vanilla Skills Expanded)</PWU_SkillCheckKindExpertise>
-  <!-- EN: Require the {0} expertise from Vanilla Skills Expanded. -->
-  <PWU_SkillCheckKindExpertiseDesc>Vanilla Skills Expandedの{0}の専門知識を必要とします.</PWU_SkillCheckKindExpertiseDesc>
+  <!-- {0} = skill label (lowercase, e.g. intellectual), {1} = the default level -->
+  <!-- EN: Require at least this {0} skill level for every weapon. Default: {1}. -->
+  <PWU_SkillCheckKindFlatDesc>すべての武器に,このレベル以上の{0}スキルが必要になります.デフォルト: {1}.</PWU_SkillCheckKindFlatDesc>
+  <!-- EN: Adjusting this slider will select the minimum skill option. -->
+  <PWU_SkillCheckFlatSliderSelects>このスライダーを動かすと,最低スキルのオプションが選択されます.</PWU_SkillCheckFlatSliderSelects>
+  <!-- {0} = Vanilla Skills Expanded expertise label (hacking for Intellectual, weaponsmithing for Crafting); the result is capitalized in code -->
+  <!-- EN: {0} expertise -->
+  <PWU_SkillCheckKindExpertise>{0}の専門知識</PWU_SkillCheckKindExpertise>
+  <!-- {0} = the expertise label as above, {1} = Vanilla Skills Expanded (the mod's name) -->
+  <!-- EN: Require the {0} expertise from {1}. -->
+  <PWU_SkillCheckKindExpertiseDesc>{1}の{0}の専門知識を必要とします.</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
   <PWU_EnableMonoswordRecipe>モノソードの製作レシピを有効化</PWU_EnableMonoswordRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableMonoswordRecipeDesc>「{1}」に「{0}」の加工を表示します(研究「{2}」が必要).無効にしても新しい加工のメニューから隠れるだけで,既に登録された加工は生産を続けます.</PWU_EnableMonoswordRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableMonoswordRecipeDesc>有効にすると,{2}を研究した後,{1}で「{0}」の加工を追加できます.無効にすると追加できなくなりますが,既にある加工はそのまま生産を続けます.デフォルト: {3}.</PWU_EnableMonoswordRecipeDesc>
   <!-- EN: Enable plasmasword crafting recipe -->
   <PWU_EnablePlasmaswordRecipe>プラズマソードの製作レシピを有効化</PWU_EnablePlasmaswordRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnablePlasmaswordRecipeDesc>「{1}」に「{0}」の加工を表示します(研究「{2}」が必要).無効にしても新しい加工のメニューから隠れるだけで,既に登録された加工は生産を続けます.</PWU_EnablePlasmaswordRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnablePlasmaswordRecipeDesc>有効にすると,{2}を研究した後,{1}で「{0}」の加工を追加できます.無効にすると追加できなくなりますが,既にある加工はそのまま生産を続けます.デフォルト: {3}.</PWU_EnablePlasmaswordRecipeDesc>
   <!-- EN: Enable zeushammer crafting recipe -->
   <PWU_EnableZeushammerRecipe>ゼウスハンマーの製作レシピを有効化</PWU_EnableZeushammerRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
-  <PWU_EnableZeushammerRecipeDesc>「{1}」に「{0}」の加工を表示します(研究「{2}」が必要).無効にしても新しい加工のメニューから隠れるだけで,既に登録された加工は生産を続けます.</PWU_EnableZeushammerRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, it cannot be added, but bills already in place will keep working. Default: {3}. -->
+  <PWU_EnableZeushammerRecipeDesc>有効にすると,{2}を研究した後,{1}で「{0}」の加工を追加できます.無効にすると追加できなくなりますが,既にある加工はそのまま生産を続けます.デフォルト: {3}.</PWU_EnableZeushammerRecipeDesc>
   <!-- EN: Enable persona core crafting recipe -->
   <PWU_EnablePersonaCoreRecipe>AI人格コアの製作レシピを有効化</PWU_EnablePersonaCoreRecipe>
-  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Off by default, since vanilla persona cores can only be found or traded for. Bills already queued keep producing either way. -->
-  <PWU_EnablePersonaCoreRecipeDesc>「{1}」に「{0}」の加工を表示します(研究「{2}」が必要).バニラではAI人格コアは発見か交易でしか手に入らないため,デフォルトでは無効です.既に登録された加工は,どちらの設定でも生産を続けます.</PWU_EnablePersonaCoreRecipeDesc>
+  <!-- EN: When enabled, the "{0}" bill can be added at the {1} once {2} is researched. When disabled, persona cores can only be found or traded for, as in the base game. Default: {3}. -->
+  <PWU_EnablePersonaCoreRecipeDesc>有効にすると,{2}を研究した後,{1}で「{0}」の加工を追加できます.無効にすると,AI人格コアはバニラと同じく,発見か交易でしか手に入りません.デフォルト: {3}.</PWU_EnablePersonaCoreRecipeDesc>
   <!-- EN: Persona core component cost: {0} -->
   <PWU_PersonaCoreRecipeComponentCost>AI人格コアのコンポーネント費用: {0}</PWU_PersonaCoreRecipeComponentCost>
-  <!-- EN: Advanced components required to craft one persona core. Takes effect immediately, no restart needed; queued bills are repriced too. -->
-  <PWU_PersonaCoreRecipeComponentCostDesc>AI人格コアを1つ製作するために必要な先進コンポーネントです.設定は即座に反映され,再起動は不要です.既に登録された加工の必要量も変更されます.</PWU_PersonaCoreRecipeComponentCostDesc>
+  <!-- EN: The number of advanced components needed to craft one persona core. Default: {0}. -->
+  <PWU_PersonaCoreRecipeComponentCostDesc>AI人格コアを1つ製作するのに必要な先進コンポーネントの数です.デフォルト: {0}.</PWU_PersonaCoreRecipeComponentCostDesc>
   <!-- EN: Persona core crafting skill required: {0} -->
   <PWU_PersonaCoreRecipeMinSkill>AI人格コアの製作に必要な工芸スキル: {0}</PWU_PersonaCoreRecipeMinSkill>
-  <!-- EN: Minimum Crafting skill a colonist needs to work the persona core bill. Setting this to 0 removes the skill requirement entirely. Takes effect immediately, no restart needed. -->
-  <PWU_PersonaCoreRecipeMinSkillDesc>入植者がAI人格コアの加工を行うために必要な工芸スキルの最低値です.0に設定するとスキルの要求が完全になくなります.設定は即座に反映され,再起動は不要です.</PWU_PersonaCoreRecipeMinSkillDesc>
+  <!-- EN: The crafting skill a colonist needs to work on the persona core bill. At 0, there is no skill requirement. Default: {0}. -->
+  <PWU_PersonaCoreRecipeMinSkillDesc>入植者がAI人格コアの加工を行うために必要な工芸スキルです.0にするとスキルは必要なくなります.デフォルト: {0}.</PWU_PersonaCoreRecipeMinSkillDesc>
 
   <!-- Settings: Miscellaneous -->
-  <!-- EN: Allow weapon def conversion -->
-  <PWU_AllowDefConversion>武器の形態変換を許可</PWU_AllowDefConversion>
-  <!-- EN: Allow weapons to convert between base and persona defs during customization. When disabled, only already-persona weapons can be customized, and removing all traits keeps the weapon as a zero-trait persona weapon instead of reverting to its base weapon. -->
-  <PWU_AllowDefConversionDesc>カスタマイズ中に,武器が基本形態とペルソナ形態の間で変換されることを許可します.無効時は既にペルソナ武器であるものだけがカスタマイズでき,特性・特徴を全て取り除いても基本形態の武器には戻らず,特性・特徴を持たないペルソナ武器のままになります.</PWU_AllowDefConversionDesc>
+  <!-- EN: Allow giving weapons a persona -->
+  <PWU_AllowDefConversion>武器にペルソナを持たせることを許可</PWU_AllowDefConversion>
+  <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
+  <PWU_AllowDefConversionDesc>有効にすると,ペルソナのない武器に特性・特徴を追加したときにペルソナ形態へ変わり,特性・特徴をすべて取り除くと元に戻ります.無効にすると,すでにペルソナ武器であるものだけがカスタマイズでき,特性・特徴がなくなってもペルソナ武器のままです.デフォルト: {0}.</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>特性・特徴の数の上限を適用</PWU_EnforceMaxTraitLimit>
-  <!-- EN: Vanilla persona weapons generate with no more than two traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as exclusion restrictions still apply). -->
-  <PWU_EnforceMaxTraitLimitDesc>バニラのペルソナ武器は,最大2つまでの特性・特徴を持って生成されます.有効にすると,カスタマイズ時にも同じ上限を適用します.無効にすると特性・特徴を何個でも付けられます(排他の制限など,他の規則は引き続き適用されます).</PWU_EnforceMaxTraitLimitDesc>
-  <!-- EN: Enforce sole-trait restrictions -->
-  <PWU_EnforceSoleTrait>唯一の特性・特徴の制限を適用</PWU_EnforceSoleTrait>
-  <!-- EN: Some traits cannot be the only trait on a weapon during vanilla generation. Enable this to enforce the same restriction during customization. -->
-  <PWU_EnforceSoleTraitDesc>バニラの生成では,一部の特性・特徴は武器の唯一の特性・特徴になれません.有効にすると,カスタマイズ時にも同じ制限を適用します.</PWU_EnforceSoleTraitDesc>
+  <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
+  <PWU_EnforceMaxTraitLimitDesc>世界で見つかるペルソナ武器の特性・特徴は,{0}つまでです.有効にすると,カスタマイズにも同じ上限が適用されます.無効にすると,競合しない特性・特徴であれば何個でも付けられます.デフォルト: {1}.</PWU_EnforceMaxTraitLimitDesc>
+  <!-- EN: Enforce lone trait restrictions -->
+  <PWU_EnforceSoleTrait>単独の特性・特徴の制限を適用</PWU_EnforceSoleTrait>
+  <!-- EN: Some traits never appear as the only trait on a persona weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
+  <PWU_EnforceSoleTraitDesc>世界で見つかるペルソナ武器では,一部の特性・特徴が唯一の特性・特徴として付くことはありません.有効にすると,カスタマイズでも同じ制限が適用されます.デフォルト: {0}.</PWU_EnforceSoleTraitDesc>
   <!-- EN: Restrict available traits to discovered weapons -->
   <PWU_RestrictTraitsToDiscovered>発見済みの武器の特性・特徴のみに制限</PWU_RestrictTraitsToDiscovered>
-  <!-- EN: A lightweight progression system: when enabled, the customization dialog only offers traits found on persona weapons the colony has seen: unfogged and unsealed on a loaded map, or carried in a player-faction caravan. Weapons carried by hostiles count too, but their traits stay disabled until the weapon is captured. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
-  <PWU_RestrictTraitsToDiscoveredDesc>軽量なゲーム進行システムです.有効時,カスタマイズ画面はコロニーが目にしたペルソナ武器の特性・特徴だけを提示します.対象になるのは,読み込み済みのマップ上で霧が晴れ,岩に埋まっていない武器,またはプレイヤー派閥のキャラバン隊が運んでいる武器です.敵対者が持つ武器も対象になりますが,その特性・特徴は武器を奪うまで選択できません.セーブデータに永続的なデータは追加されません.無効に戻すと,すぐに全ての特性・特徴の一覧に戻ります.</PWU_RestrictTraitsToDiscoveredDesc>
+  <!-- EN: When enabled, only traits found on persona weapons on your maps or in your caravans can be added. Weapons hidden by fog or sealed away do not count, and a weapon carried by an enemy must be captured first. When disabled, every trait can be added. Default: {0}. -->
+  <PWU_RestrictTraitsToDiscoveredDesc>有効にすると,追加できるのは,マップ上やキャラバン隊にあるペルソナ武器で見つかった特性・特徴だけになります.霧に覆われた場所や封印された場所にある武器は数えず,敵対者が持つ武器は先に奪う必要があります.無効にすると,すべての特性・特徴を追加できます.デフォルト: {0}.</PWU_RestrictTraitsToDiscoveredDesc>
   <!-- EN: Enable ground weapon right-click menu -->
   <PWU_EnableGroundCustomization>地面の武器の右クリックメニューを有効化</PWU_EnableGroundCustomization>
-  <!-- EN: Show "Customize" options when right-clicking weapons on the ground. Disable this to reduce float menu clutter, especially with storage mods that stack items in the same cell. Weapons can still be customized by selecting them and using the gizmo button. -->
-  <PWU_EnableGroundCustomizationDesc>地面にある武器を右クリックしたときに「カスタマイズ」の選択肢を表示します.無効にすると右クリックメニューの煩雑さを抑えられます.同じセルにアイテムを積み重ねる収納系MODを使っている場合は特に有効です.無効にしても,武器を選択してコマンドボタンから引き続きカスタマイズできます.</PWU_EnableGroundCustomizationDesc>
+  <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize persona button. Default: {0}. -->
+  <PWU_EnableGroundCustomizationDesc>有効にすると,地面にある武器を右クリックしたときに,カスタマイズの選択肢が表示されます.無効にすると,右クリックメニューは短くなりますが,武器を選択して"ペルソナをカスタマイズ"ボタンを押せば,引き続きカスタマイズできます.デフォルト: {0}.</PWU_EnableGroundCustomizationDesc>
 
-  <!-- Settings: VEF texture-composition integration (only shown when the extended VEF reflection surface resolved) -->
-  <!-- EN: Integrate VEF texture customization -->
-  <PWU_IntegrateVpweCustomization>VEFのテクスチャカスタマイズを統合</PWU_IntegrateVpweCustomization>
-  <!-- EN: Add a Texture tab to PWU's customization dialog for editing the composed appearance (grip, blade, and similar parts) of any persona weapon built on Vanilla Expanded Framework's texture composition: the weapons from Vanilla Persona Weapons Expanded, the Archoblade from Vanilla Races Expanded - Archons, and anything else using the same system. Also hides VEF's own separate "Customize" ground float-menu option wherever PWU's own customize option is available, giving you one unified place to edit a persona weapon instead of two competing menu entries. Enabled by default; disable this to keep the separate VEF workflow untouched. -->
-  <PWU_IntegrateVpweCustomizationDesc>Vanilla Expanded Frameworkのテクスチャ合成を利用するペルソナ武器の合成外観(柄や刃などの部位)を編集するため,PWUのカスタマイズ画面に「外観」タブを追加します.対象はVanilla Persona Weapons Expandedの武器,Vanilla Races Expanded - Archonsのアルコブレード,および同じ仕組みを使う全ての武器です.また,PWU自身のカスタマイズの選択肢が使える場所では,VEFが独自に出す地面の右クリックメニューの「カスタマイズ」を隠し,競合する2つのメニュー項目ではなく1か所でペルソナ武器を編集できるようにします.デフォルトで有効です.VEFの独立した操作手順をそのまま残したい場合は無効にしてください.</PWU_IntegrateVpweCustomizationDesc>
+  <!-- Settings: Texture customization (Vanilla Expanded Framework's texture composition; the row is locked while the framework is missing) -->
+  <!-- {0} = Vanilla Persona Weapons Expanded, {1} = Vanilla Expanded Framework (the mods' names), {2} = the default (enabled or disabled) -->
+  <!-- EN: Enable the Texture tab -->
+  <PWU_IntegrateVpweCustomization>外観タブを有効化</PWU_IntegrateVpweCustomization>
+  <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
+  <PWU_IntegrateVpweCustomizationDesc>有効にすると,カスタマイズウィンドウに"外観"タブが加わります.対象は,{0}の武器など,パーツを付け替えられるペルソナ武器です.右クリックメニューにある{1}の"カスタマイズ"の選択肢は,このタブに置き換わります.無効にすると,その選択肢はそのまま残ります.デフォルト: {2}.</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->
   <PWU_HaulPlannerSequential>順次運搬</PWU_HaulPlannerSequential>
-  <!-- EN: Vanilla behavior. Pawns carry up to one ingredient stack at a time, always grabbing the nearest first. Simple and predictable, but means lots of short trips for resource-heavy customizations. -->
-  <PWU_HaulPlannerSequentialDesc>バニラの挙動です.人物は一度に最大1つの材料のスタックだけを運び,常に最も近いものから取ります.単純で予測しやすい反面,材料を多く使うカスタマイズでは短い往復が何度も発生します.</PWU_HaulPlannerSequentialDesc>
+  <!-- EN: Colonists will carry one stack of ingredients at a time, taking the nearest first, the same way they do for bills. This is simple and predictable, but expensive customizations will take many short trips. -->
+  <PWU_HaulPlannerSequentialDesc>入植者は材料のスタックを一度に1つずつ,最も近いものから運びます.作業台での加工と同じやり方です.単純で予測しやすい反面,コストの高いカスタマイズでは短い往復が多くなります.</PWU_HaulPlannerSequentialDesc>
   <!-- EN: Sweep -->
   <PWU_HaulPlannerSweep>まとめ運搬</PWU_HaulPlannerSweep>
-  <!-- EN: Pawns plan ahead and use spare inventory space to carry more at once, while also routing more efficiently between pickups. Far fewer trips than Sequential, with negligible planning overhead. -->
-  <PWU_HaulPlannerSweepDesc>人物は事前に計画を立て,持ち物の空きを使って一度に多くを運びつつ,回収地点の間をより効率よく移動します.順次運搬より往復回数がはるかに少なく,計画にかかる負荷は無視できる程度です.</PWU_HaulPlannerSweepDesc>
+  <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
+  <PWU_HaulPlannerSweepDesc>入植者が先を見越して計画を立て,所持品の空きを使って一度に多くの材料を運びつつ,回収地点の間をより短い経路で移動します.「順次運搬」より往復がはるかに少なく,処理への負荷もほとんどありません.</PWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <PWU_HaulPlannerThorough>徹底運搬</PWU_HaulPlannerThorough>
-  <!-- EN: Like Sweep, but also weighs which stacks to draw from when the map has multiple candidates, rather than always taking the closest. Slower to plan, but usually finds the shortest runs when ingredients are scattered or carrying capacity is tight. Falls back to Sweep for hauls too complex to fully analyze. -->
-  <PWU_HaulPlannerThoroughDesc>まとめ運搬と同様ですが,マップに候補が複数ある場合は常に最も近いものを取るのではなく,どのスタックから取るかも検討します.計画に時間がかかりますが,材料が散らばっている場合や運搬能力に余裕がない場合には,たいてい最短の道順を見つけます.完全に解析しきれないほど複雑な運搬では,まとめ運搬に戻ります.</PWU_HaulPlannerThoroughDesc>
+  <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
+  <PWU_HaulPlannerThoroughDesc>「まとめ運搬」と同様ですが,取れるスタックが複数ある場合,常に最も近いものを取るのではなく,どれから取るかも見比べます.計画に時間はかかりますが,材料が散らばっているときや積載量に余裕がないときは,たいてい最短の運搬経路が見つかります.完全に分析するには複雑すぎる運搬では「まとめ運搬」に切り替わります.</PWU_HaulPlannerThoroughDesc>
 
 </LanguageData>
