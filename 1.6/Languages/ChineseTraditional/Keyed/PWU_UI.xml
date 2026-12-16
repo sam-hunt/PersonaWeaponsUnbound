@@ -116,7 +116,7 @@
   <!-- EN: No traits match your search. -->
   <PWU_NoTraitsMatchSearch>沒有符合搜尋條件的特性。</PWU_NoTraitsMatchSearch>
   <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
-  <PWU_NoTraitsDiscovered>目前沒有可用的特性。\n\n從破碎帝國商人、任務、聖物或敵人手中取得羈絆武器，就能解鎖它們的特性。</PWU_NoTraitsDiscovered>
+  <PWU_NoTraitsDiscovered>目前沒有可用的特性。\n\n透過破碎帝國商人、任務、聖物或敵人取得羈絆武器，就能解鎖它們的特性。</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>這把武器所有可用的特性都是負面的。停用下方的「隱藏負面特性」即可檢視。</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
@@ -309,7 +309,7 @@
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>最低武器品質：{0}</PWU_MinimumQuality>
   <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
-  <PWU_MinimumQualityDesc>武器至少要達到此品質才能自訂。設為糟糕時，所有武器都符合。預設值：{0}。</PWU_MinimumQualityDesc>
+  <PWU_MinimumQualityDesc>武器至少要達到此品質才能自訂。設為「糟糕」時，所有武器都符合。預設值：{0}。</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>需要自訂研究</PWU_RequireCustomizationResearch>
   <!-- {0} = bladelink customization (research label), {1} = the default (enabled or disabled) -->
@@ -389,7 +389,7 @@
   <PWU_SkillCheckKindExpertise>{0}專長</PWU_SkillCheckKindExpertise>
   <!-- {0} = the expertise label as above, {1} = Vanilla Skills Expanded (the mod's name) -->
   <!-- EN: Require the {0} expertise from {1}. -->
-  <PWU_SkillCheckKindExpertiseDesc>要求具備 {1} 的{0}專長。</PWU_SkillCheckKindExpertiseDesc>
+  <PWU_SkillCheckKindExpertiseDesc>要求具備 {1} 所提供的{0}專長。</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
@@ -425,7 +425,7 @@
   <!-- EN: Allow giving weapons a persona -->
   <PWU_AllowDefConversion>允許為武器加上人格</PWU_AllowDefConversion>
   <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
-  <PWU_AllowDefConversionDesc>啟用時，為沒有人格的武器加入特性，會使它變成對應的羈絆武器。移除所有特性後，則會變回原本的武器。停用時，只有羈絆武器可以自訂，而且特性被全部移除的羈絆武器仍會維持羈絆武器。預設值：{0}。</PWU_AllowDefConversionDesc>
+  <PWU_AllowDefConversionDesc>啟用時，為沒有人格的武器加入特性，會使它變成對應的羈絆武器。移除所有特性後，則會變回原本的武器。停用時，只有羈絆武器可以自訂，而且特性被全部移除的羈絆武器仍會保持為羈絆武器。預設值：{0}。</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>強制執行特性數量上限</PWU_EnforceMaxTraitLimit>
   <!-- {0} = the most traits a persona weapon is generated with (2 in the base game), {1} = the default (enabled or disabled) -->
@@ -449,7 +449,7 @@
   <!-- EN: Enable the Texture tab -->
   <PWU_IntegrateVpweCustomization>啟用外觀分頁</PWU_IntegrateVpweCustomization>
   <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
-  <PWU_IntegrateVpweCustomizationDesc>啟用時，自訂視窗會為擁有可替換部件的羈絆武器加入「外觀」分頁，例如來自 {0} 的武器。它會取代右鍵選單中 {1} 提供的獨立「自訂」選項。停用時，該選項會維持原樣。預設值：{2}。</PWU_IntegrateVpweCustomizationDesc>
+  <PWU_IntegrateVpweCustomizationDesc>啟用時，自訂視窗會為擁有可替換部件的羈絆武器加入「外觀」分頁，例如來自 {0} 的武器。此分頁會取代右鍵選單中 {1} 提供的獨立「自訂」選項。停用時，該選項會維持原樣。預設值：{2}。</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->
@@ -459,10 +459,10 @@
   <!-- EN: Sweep -->
   <PWU_HaulPlannerSweep>集中</PWU_HaulPlannerSweep>
   <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
-  <PWU_HaulPlannerSweepDesc>殖民者會預先規劃，利用剩餘的攜帶空間一次搬運更多，並在各個取件點之間走較短的路線。往返次數遠少於循序，對效能幾乎沒有影響。</PWU_HaulPlannerSweepDesc>
+  <PWU_HaulPlannerSweepDesc>殖民者會預先規劃，利用剩餘的攜帶空間一次搬運更多，並在各個取件點之間走較短的路線。往返次數遠少於「循序」，對效能幾乎沒有影響。</PWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <PWU_HaulPlannerThorough>徹底</PWU_HaulPlannerThorough>
   <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
-  <PWU_HaulPlannerThoroughDesc>與集中相似，但有多堆材料可選時，殖民者還會權衡該從哪幾堆取用，而不是一律取最近的。規劃較慢，但在材料分散或負重吃緊時，通常能找出最短的路線。搬運過於複雜而無法完整分析時，會退回使用集中。</PWU_HaulPlannerThoroughDesc>
+  <PWU_HaulPlannerThoroughDesc>與「集中」相似，但有多堆材料可選時，殖民者還會權衡該從哪幾堆取用，而不是一律取最近的。規劃較慢，但在材料分散或負重吃緊時，通常能找出最短的路線。搬運過於複雜而無法完整分析時，會退回使用「集中」。</PWU_HaulPlannerThoroughDesc>
 
 </LanguageData>

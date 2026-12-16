@@ -108,7 +108,7 @@
   <!-- EN: Only on weapons held by hostiles -->
   <PWU_OnlyOnHostiles>적이 든 무기에만 있음</PWU_OnlyOnHostiles>
   <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
-  <PWU_LastTraitSourceWarning>경고: 이 특성이 있는 무기는 이것뿐입니다. 특성을 제거하면 이 특성이 있는 다른 무기를 찾기 전까지 다른 무기에 추가할 수 없습니다.</PWU_LastTraitSourceWarning>
+  <PWU_LastTraitSourceWarning>경고: 이 특성을 가진 무기는 이 무기뿐입니다. 특성을 제거하면 같은 특성을 가진 무기를 새로 찾기 전까지 다른 무기에 이 특성을 추가할 수 없습니다.</PWU_LastTraitSourceWarning>
   <!-- EN: Adding this trait will sever the weapon's bond with {0}. -->
   <PWU_NeverBondSeversBond>이 특성을 추가하면 무기와 {0}의 결속이 끊어집니다.</PWU_NeverBondSeversBond>
   <!-- EN: Removing the persona from this weapon will sever its bond with {0}. Continue? -->
@@ -152,7 +152,7 @@
   <!-- EN: This weapon has no texture customization options. -->
   <PWU_NoTextureOptions>이 무기에는 외형 개조 항목이 없습니다.</PWU_NoTextureOptions>
   <!-- EN: Rolling appearance... -->
-  <PWU_TextureRollingPlaceholder>외형 추첨 중...</PWU_TextureRollingPlaceholder>
+  <PWU_TextureRollingPlaceholder>외형 생성 중...</PWU_TextureRollingPlaceholder>
   <!-- EN: Reset appearance -->
   <PWU_ResetTexture>외형 초기화</PWU_ResetTexture>
 
@@ -413,15 +413,15 @@
   <!-- EN: Allow giving weapons a persona -->
   <PWU_AllowDefConversion>무기에 자아 부여 허용</PWU_AllowDefConversion>
   <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
-  <PWU_AllowDefConversionDesc>활성화하면 자아가 없는 무기에 특성을 추가할 때 결속 무기 버전으로 바뀌고, 특성을 모두 제거하면 원래대로 돌아옵니다. 비활성화하면 이미 결속 무기인 무기만 개조할 수 있고, 특성을 모두 제거해도 특성 없는 결속 무기로 남습니다. 기본값: {0}.</PWU_AllowDefConversionDesc>
+  <PWU_AllowDefConversionDesc>활성화하면 자아가 없는 무기에 특성을 추가할 때 결속 형태로 바뀌고, 특성을 모두 제거하면 원래대로 돌아옵니다. 비활성화하면 이미 결속 무기인 무기만 개조할 수 있고, 특성을 모두 제거해도 특성 없는 결속 무기로 남습니다. 기본값: {0}.</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>특성 개수 제한 적용</PWU_EnforceMaxTraitLimit>
   <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
-  <PWU_EnforceMaxTraitLimitDesc>세상에서 발견되는 결속 무기의 특성은 최대 {0}개입니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 비활성화하면 서로 충돌하지 않는 한 특성을 몇 개든 가질 수 있습니다. 기본값: {1}.</PWU_EnforceMaxTraitLimitDesc>
+  <PWU_EnforceMaxTraitLimitDesc>자연적으로 생성되는 결속 무기의 특성은 최대 {0}개입니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 비활성화하면 서로 충돌하지 않는 한 특성을 몇 개든 가질 수 있습니다. 기본값: {1}.</PWU_EnforceMaxTraitLimitDesc>
   <!-- EN: Enforce lone trait restrictions -->
   <PWU_EnforceSoleTrait>단독 특성 제한 적용</PWU_EnforceSoleTrait>
   <!-- EN: Some traits never appear as the only trait on a persona weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
-  <PWU_EnforceSoleTraitDesc>세상에서 발견되는 결속 무기에서는 일부 특성이 단독 특성으로 나타나지 않습니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 기본값: {0}.</PWU_EnforceSoleTraitDesc>
+  <PWU_EnforceSoleTraitDesc>자연적으로 생성되는 결속 무기에서는 일부 특성이 단독 특성으로 나타나지 않습니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 기본값: {0}.</PWU_EnforceSoleTraitDesc>
   <!-- EN: Restrict available traits to discovered weapons -->
   <PWU_RestrictTraitsToDiscovered>사용 가능한 특성을 발견한 무기로 제한</PWU_RestrictTraitsToDiscovered>
   <!-- EN: When enabled, only traits found on persona weapons on your maps or in your caravans can be added. Weapons hidden by fog or sealed away do not count, and a weapon carried by an enemy must be captured first. When disabled, every trait can be added. Default: {0}. -->

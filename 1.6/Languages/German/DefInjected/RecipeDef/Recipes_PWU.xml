@@ -13,7 +13,7 @@
   <!-- EN: make plasmasword -->
   <PWU_Make_PlasmaSword.label>Plasmaschwert herstellen</PWU_Make_PlasmaSword.label>
   <!-- EN: Craft a plasmasword, a metal-cored sword wrapped in a plasma sheath that slices and burns. Afterward, give it a persona at a fabrication bench to awaken its bladelink traits. -->
-  <PWU_Make_PlasmaSword.description>Stelle ein Plasmaschwert her, ein Schwert mit Metallkern, umhüllt von einer Plasmahülle, die das Ziel gleichzeitig schneidet und in Brand steckt. Gib ihm danach an einem Fabrikationstisch eine Persona, um seine Merkmale zu erwecken.</PWU_Make_PlasmaSword.description>
+  <PWU_Make_PlasmaSword.description>Stelle ein Plasmaschwert her, ein Schwert mit Metallkern in einer Plasmahülle, das schneidet und zugleich in Brand steckt. Gib ihm danach an einem Fabrikationstisch eine Persona, um seine Merkmale zu erwecken.</PWU_Make_PlasmaSword.description>
   <!-- EN: Making plasmasword. -->
   <PWU_Make_PlasmaSword.jobString>Stellt Plasmaschwert her.</PWU_Make_PlasmaSword.jobString>
 

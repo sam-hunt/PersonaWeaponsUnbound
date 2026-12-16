@@ -4,6 +4,6 @@
   <!-- EN: bladelink customization -->
   <PWU_BladelinkCustomization.label>personalización de armas vinculadas</PWU_BladelinkCustomization.label>
   <!-- EN: Reprogram the AI personas bonded to bladelink weapons. Install a persona core to awaken a weapon's persona and unlock its traits for editing, then rewire those traits at a fabrication bench using advanced components. -->
-  <PWU_BladelinkCustomization.description>Reprograma las inteligencias artificiales que se vinculan a las armas de filo vinculadas. Instala un núcleo de IA para despertar la de un arma y desbloquear sus características para poder editarlas, y después recablea esas características en una mesa de ensamblaje usando componentes avanzados.</PWU_BladelinkCustomization.description>
+  <PWU_BladelinkCustomization.description>Reprograma la IA de las armas vinculadas. Instala un núcleo de IA para despertar la IA de un arma y desbloquear sus características para poder editarlas, y después recablea esas características en una mesa de ensamblaje usando componentes avanzados.</PWU_BladelinkCustomization.description>
 
 </LanguageData>

@@ -106,9 +106,9 @@
   <!-- EN: Cannot be the only trait -->
   <PWU_CannotBeOnlyTrait>不能作为唯一特性</PWU_CannotBeOnlyTrait>
   <!-- EN: Only on weapons held by hostiles -->
-  <PWU_OnlyOnHostiles>仅限敌人持有的武器</PWU_OnlyOnHostiles>
+  <PWU_OnlyOnHostiles>仅见于敌人持有的武器</PWU_OnlyOnHostiles>
   <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
-  <PWU_LastTraitSourceWarning>警告：这是你唯一拥有该特性的武器。移除该特性后，在找到另一把带有它的武器之前，你将无法把它添加到其他武器上。</PWU_LastTraitSourceWarning>
+  <PWU_LastTraitSourceWarning>警告：这是你唯一一把带有该特性的武器。移除该特性后，在找到另一把带有它的武器之前，你将无法把它添加到其他武器上。</PWU_LastTraitSourceWarning>
   <!-- EN: Adding this trait will sever the weapon's bond with {0}. -->
   <PWU_NeverBondSeversBond>添加该特性会解除这件武器与{0}的绑定。</PWU_NeverBondSeversBond>
   <!-- EN: Removing the persona from this weapon will sever its bond with {0}. Continue? -->
@@ -118,7 +118,7 @@
   <!-- EN: No traits available yet.\n\nFind persona weapons through Empire traders, quests, relics or enemies to unlock their traits. -->
   <PWU_NoTraitsDiscovered>暂无可用特性。\n\n通过破碎帝国商人、任务、圣物或敌人找到人格武器，即可解锁它们的特性。</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
-  <PWU_NoTraitsAfterHideNegative>这件武器可用的特性全部为负面特性。请在下方取消勾选“隐藏负面特性”以查看它们。</PWU_NoTraitsAfterHideNegative>
+  <PWU_NoTraitsAfterHideNegative>这件武器可用的特性全部为负面特性。请在下方取消勾选「隐藏负面特性」以查看它们。</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <PWU_NoTraitsAvailable>没有与这件武器兼容的特性。</PWU_NoTraitsAvailable>
 
@@ -152,7 +152,7 @@
   <!-- EN: This weapon has no texture customization options. -->
   <PWU_NoTextureOptions>这件武器没有可定制的外观选项。</PWU_NoTextureOptions>
   <!-- EN: Rolling appearance... -->
-  <PWU_TextureRollingPlaceholder>正在随机外观……</PWU_TextureRollingPlaceholder>
+  <PWU_TextureRollingPlaceholder>正在随机生成外观……</PWU_TextureRollingPlaceholder>
   <!-- EN: Reset appearance -->
   <PWU_ResetTexture>重置外观</PWU_ResetTexture>
 
@@ -276,13 +276,13 @@
   <!-- EN: The number of advanced components it costs to add or remove a trait, before any quality surcharge. These components are never returned. Default: {0}. -->
   <PWU_TraitChangeBaseComponentCostDesc>添加或移除一项特性所消耗的高级零部件数量，不含品质附加费。这些零部件不会返还。默认：{0}。</PWU_TraitChangeBaseComponentCostDesc>
   <!-- EN: Quality surcharge threshold: {0} -->
-  <PWU_TraitChangeQualitySurchargeThreshold>品质附加费起始档位：{0}</PWU_TraitChangeQualitySurchargeThreshold>
+  <PWU_TraitChangeQualitySurchargeThreshold>品质附加费门槛：{0}</PWU_TraitChangeQualitySurchargeThreshold>
   <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
   <PWU_TraitChangeQualitySurchargeThresholdDesc>不收取附加费的最高武器品质。高于它的每一档品质，都会让每次特性改动多收一份下方设定的附加费。默认：{0}。</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
   <PWU_TraitChangeQualitySurchargePerLevel>每档品质附加费：{0}</PWU_TraitChangeQualitySurchargePerLevel>
   <!-- EN: The number of extra advanced components a trait change costs for each quality level above the surcharge threshold. Default: {0}. -->
-  <PWU_TraitChangeQualitySurchargePerLevelDesc>武器品质每高出附加费起始档位一档，每次特性改动额外消耗的高级零部件数量。默认：{0}。</PWU_TraitChangeQualitySurchargePerLevelDesc>
+  <PWU_TraitChangeQualitySurchargePerLevelDesc>武器品质每高出附加费门槛一档，每次特性改动额外消耗的高级零部件数量。默认：{0}。</PWU_TraitChangeQualitySurchargePerLevelDesc>
   <!-- EN: Advanced components required per trait change, by weapon quality: -->
   <PWU_CostTableHeader>按武器品质划分的每次特性改动所需高级零部件：</PWU_CostTableHeader>
   <!-- EN: - -->
@@ -315,7 +315,7 @@
   <PWU_TechprintCountDesc>除研究点数外，完成研究还需要的“{0}”科研蓝图数量。设为0时不需要科研蓝图，商人也不会进货。默认：{1}。</PWU_TechprintCountDesc>
   <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
   <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
-  <PWU_TechprintCountUnavailableDesc>其他mod已将“{0}”科研蓝图从游戏中移除，因此该研究不再需要科研蓝图。</PWU_TechprintCountUnavailableDesc>
+  <PWU_TechprintCountUnavailableDesc>其他模组已将“{0}”科研蓝图从游戏中移除，因此该研究不再需要科研蓝图。</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>要求最低技能</PWU_SkillCheckEnable>
   <!-- EN: When enabled, customizing a weapon will require skill. The options below set whose skill counts, which skill is checked and how much is needed. Default: {0}. -->
@@ -331,7 +331,7 @@
   <!-- EN: The colonist doing the work -->
   <PWU_SkillCheckSubjectPawn>执行工作的殖民者</PWU_SkillCheckSubjectPawn>
   <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
-  <PWU_SkillCheckSubjectPawnDesc>被命令定制武器的殖民者自己必须具备该技能。</PWU_SkillCheckSubjectPawnDesc>
+  <PWU_SkillCheckSubjectPawnDesc>接到定制命令的殖民者自己必须具备该技能。</PWU_SkillCheckSubjectPawnDesc>
   <!-- EN: The most skilled colonist on the map -->
   <PWU_SkillCheckSubjectMap>地图上技能最高的殖民者</PWU_SkillCheckSubjectMap>
   <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
@@ -339,7 +339,7 @@
   <!-- EN: The most skilled colonist anywhere -->
   <PWU_SkillCheckSubjectWorld>任意位置技能最高的殖民者</PWU_SkillCheckSubjectWorld>
   <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
-  <PWU_SkillCheckSubjectWorldDesc>你的殖民者中至少要有一人具备该技能，无论对方身在何处，包括远行队和运输舱中。</PWU_SkillCheckSubjectWorldDesc>
+  <PWU_SkillCheckSubjectWorldDesc>你的殖民者中至少要有一人具备该技能，无论身在何处，包括远行队和运输舱中。</PWU_SkillCheckSubjectWorldDesc>
   <!-- EN: This setting has no effect while the skill check applies to no one. -->
   <PWU_SkillCheckNoEffect>技能检查对象为“无”时，此设置不起作用。</PWU_SkillCheckNoEffect>
   <!-- The radio labels under this heading are vanilla's own skill labels (Intellectual, Crafting) -->
@@ -348,7 +348,7 @@
   <!-- EN: The skill that must meet the requirement. -->
   <PWU_SkillCheckSkillDesc>必须达到要求的技能。</PWU_SkillCheckSkillDesc>
   <!-- EN: Customizing a persona is treated as hacking its AI, so intellectual skill is checked. -->
-  <PWU_SkillCheckSkillIntellectualDesc>定制人格被视为骇入其AI，因此检查智识技能。</PWU_SkillCheckSkillIntellectualDesc>
+  <PWU_SkillCheckSkillIntellectualDesc>定制人格被视为骇入武器的智能人格，因此检查智识技能。</PWU_SkillCheckSkillIntellectualDesc>
   <!-- EN: Customizing a persona is treated as work on the weapon itself, so crafting skill is checked. -->
   <PWU_SkillCheckSkillCraftingDesc>定制人格被视为对武器本身的加工，因此检查手工技能。</PWU_SkillCheckSkillCraftingDesc>
   <!-- EN: Skill requirement -->
@@ -381,7 +381,7 @@
   <!-- EN: {0} expertise -->
   <PWU_SkillCheckKindExpertise>{0}专精</PWU_SkillCheckKindExpertise>
   <!-- EN: Require the {0} expertise from {1}. -->
-  <PWU_SkillCheckKindExpertiseDesc>要求具备 {1} 中的{0}专精。</PWU_SkillCheckKindExpertiseDesc>
+  <PWU_SkillCheckKindExpertiseDesc>要求具备来自{1}的{0}专精。</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
@@ -413,7 +413,7 @@
   <!-- EN: Allow giving weapons a persona -->
   <PWU_AllowDefConversion>允许为武器赋予智能人格</PWU_AllowDefConversion>
   <!-- EN: When enabled, adding a trait to a weapon without a persona will turn it into its persona version, and removing every trait will turn it back. When disabled, only persona weapons can be customized, and one with no traits left will stay a persona weapon. Default: {0}. -->
-  <PWU_AllowDefConversionDesc>启用后，为没有人格的武器添加特性会将其变为对应的人格版本，移除全部特性则会变回原样。禁用后，只有人格武器可以定制，特性被移除殆尽的武器仍保持为人格武器。默认：{0}。</PWU_AllowDefConversionDesc>
+  <PWU_AllowDefConversionDesc>启用后，为没有人格的武器添加特性会将其变为对应的人格形态，移除全部特性则会变回基础形态。禁用后，只有人格武器可以定制，特性被全部移除的武器仍保持为人格武器。默认：{0}。</PWU_AllowDefConversionDesc>
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>强制执行特性数量上限</PWU_EnforceMaxTraitLimit>
   <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
@@ -434,9 +434,9 @@
   <!-- Settings: Texture customization (Vanilla Expanded Framework's texture composition; the row is locked while the framework is missing) -->
   <!-- {0} = Vanilla Persona Weapons Expanded, {1} = Vanilla Expanded Framework (the mods' names), {2} = the default (enabled or disabled) -->
   <!-- EN: Enable the Texture tab -->
-  <PWU_IntegrateVpweCustomization>启用「外观」页签</PWU_IntegrateVpweCustomization>
+  <PWU_IntegrateVpweCustomization>启用「外观」选项卡</PWU_IntegrateVpweCustomization>
   <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
-  <PWU_IntegrateVpweCustomizationDesc>启用后，对于带有可更换部件的人格武器，例如{0}中的武器，定制窗口会多出一个「外观」页签，并取代右键菜单中{1}提供的独立定制选项。禁用后，该选项保持不变。默认：{2}。</PWU_IntegrateVpweCustomizationDesc>
+  <PWU_IntegrateVpweCustomizationDesc>启用后，对于带有可更换部件的人格武器，例如{0}中的武器，定制窗口会多出一个「外观」选项卡，并取代右键菜单中{1}提供的独立定制选项。禁用后，该选项保持不变。默认：{2}。</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->

@@ -67,3 +67,23 @@ table's terms verbatim.
 The AdvancedFabrication research name (the near-miss this pass corrected in
 the Workshop description) is grounded upstream: see the vocabulary table in
 `l10n/languages/Russian.md`.
+
+## Weapon and trait labels in case slots (2026-12-16 review)
+
+A weapon or trait label arrives in the nominative (`weapon.LabelShort`, a
+`WeaponTraitDef` label) and Russian needs another case in almost every slot,
+so `Настройка {0} прервана` rendered as "Настройка мономеч прервана". Every
+such string now puts a declinable head noun in front and quotes the label:
+`Настройка оружия «{0}» прервана`, `добавляет черту «{0}» оружию «{1}»`,
+`Конфликтует с чертой «{0}»`, `требуется качество «{0}» или выше` (the last
+as Royalty `LetterRoyalTitleApparelQualityRequirement` does). `{lookup: {0};
+Case; 1}` is not used here on purpose: a persona weapon's generated name and
+any modded label miss `Case.txt`, and a miss comes back lowercased, which
+ruins a proper name. Wording reused from Unique Weapons Unbound must keep
+this pattern, so do not copy its bare `{0}` forms back in.
+
+Other decisions from the same review: `изготовление`/`изготовить` for
+crafting in every in-game string (vanilla ru has no `крафт`), `Соблюдать
+правило единственной черты` for the lone trait setting, and the skill check
+radio group headed `Кто должен обладать навыком` so its options stay
+nominative.

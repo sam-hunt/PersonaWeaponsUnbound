@@ -38,7 +38,7 @@
   <!-- EN: no persona variant -->
   <PWU_DevNoPersonaVariant>no tiene variante con IA</PWU_DevNoPersonaVariant>
   <!-- EN: base variant upgrades disabled -->
-  <PWU_DevDefConversionDisabled>mejoras de la variante base desactivadas</PWU_DevDefConversionDisabled>
+  <PWU_DevDefConversionDisabled>conversión de armas base desactivada</PWU_DevDefConversionDisabled>
 
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
@@ -278,7 +278,7 @@
   <!-- EN: Quality surcharge threshold: {0} -->
   <PWU_TraitChangeQualitySurchargeThreshold>Umbral de recargo por calidad: {0}</PWU_TraitChangeQualitySurchargeThreshold>
   <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
-  <PWU_TraitChangeQualitySurchargeThresholdDesc>La calidad de arma más alta que no paga recargo. Cada nivel de calidad por encima añade el recargo indicado abajo a cada cambio de característica. Por defecto: {0}.</PWU_TraitChangeQualitySurchargeThresholdDesc>
+  <PWU_TraitChangeQualitySurchargeThresholdDesc>La calidad de arma más alta sin recargo. Cada nivel de calidad por encima añade el recargo indicado abajo a cada cambio de característica. Por defecto: {0}.</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
   <PWU_TraitChangeQualitySurchargePerLevel>Recargo por nivel de calidad: {0}</PWU_TraitChangeQualitySurchargePerLevel>
   <!-- EN: The number of extra advanced components a trait change costs for each quality level above the surcharge threshold. Default: {0}. -->
@@ -305,7 +305,7 @@
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>Calidad mínima del arma: {0}</PWU_MinimumQuality>
   <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
-  <PWU_MinimumQualityDesc>La calidad más baja que puede tener un arma para poder personalizarla. Con horrible, cualquier arma sirve. Por defecto: {0}.</PWU_MinimumQualityDesc>
+  <PWU_MinimumQualityDesc>La calidad más baja que puede tener un arma para poder personalizarla. Con la calidad "horrible", cualquier arma sirve. Por defecto: {0}.</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>Exigir la investigación de personalización</PWU_RequireCustomizationResearch>
   <!-- {0} = bladelink customization (research label), {1} = the default (enabled or disabled) -->
@@ -340,7 +340,7 @@
   <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
   <PWU_SkillCheckSubjectMapDesc>Al menos un colono del mapa del arma debe tener la habilidad. El colono que hace el trabajo no la necesita.</PWU_SkillCheckSubjectMapDesc>
   <!-- EN: The most skilled colonist anywhere -->
-  <PWU_SkillCheckSubjectWorld>El colono más hábil de todo el mundo</PWU_SkillCheckSubjectWorld>
+  <PWU_SkillCheckSubjectWorld>El colono más hábil, esté donde esté</PWU_SkillCheckSubjectWorld>
   <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
   <PWU_SkillCheckSubjectWorldDesc>Al menos uno de tus colonos debe tener la habilidad, esté donde esté, incluso en caravanas y transportes.</PWU_SkillCheckSubjectWorldDesc>
   <!-- EN: This setting has no effect while the skill check applies to no one. -->
@@ -434,7 +434,7 @@
   <!-- EN: Restrict available traits to discovered weapons -->
   <PWU_RestrictTraitsToDiscovered>Limitar las características disponibles a las armas descubiertas</PWU_RestrictTraitsToDiscovered>
   <!-- EN: When enabled, only traits found on persona weapons on your maps or in your caravans can be added. Weapons hidden by fog or sealed away do not count, and a weapon carried by an enemy must be captured first. When disabled, every trait can be added. Default: {0}. -->
-  <PWU_RestrictTraitsToDiscoveredDesc>Si está activado, solo se podrán añadir las características presentes en armas vinculadas de tus mapas o de tus caravanas. Las armas ocultas por la niebla o selladas no cuentan, y un arma en manos de un enemigo debe capturarse antes. Si está desactivado, se podrá añadir cualquier característica. Por defecto: {0}.</PWU_RestrictTraitsToDiscoveredDesc>
+  <PWU_RestrictTraitsToDiscoveredDesc>Si está activado, solo se podrán añadir las características presentes en armas vinculadas de tus mapas o de tus caravanas. No cuentan las armas selladas ni las que estén en zonas sin revelar, y un arma en manos de un enemigo debe capturarse antes. Si está desactivado, se podrá añadir cualquier característica. Por defecto: {0}.</PWU_RestrictTraitsToDiscoveredDesc>
   <!-- EN: Enable ground weapon right-click menu -->
   <PWU_EnableGroundCustomization>Activar el menú contextual de las armas en el suelo</PWU_EnableGroundCustomization>
   <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize persona button. Default: {0}. -->

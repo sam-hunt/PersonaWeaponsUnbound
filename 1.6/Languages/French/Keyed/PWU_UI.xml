@@ -38,7 +38,7 @@
   <!-- EN: no persona variant -->
   <PWU_DevNoPersonaVariant>aucune variante intelligente</PWU_DevNoPersonaVariant>
   <!-- EN: base variant upgrades disabled -->
-  <PWU_DevDefConversionDisabled>amélioration des variantes de base désactivée</PWU_DevDefConversionDisabled>
+  <PWU_DevDefConversionDisabled>ajout d'une conscience aux armes désactivé</PWU_DevDefConversionDisabled>
 
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
@@ -319,7 +319,7 @@
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>Exiger un niveau minimal de compétence</PWU_SkillCheckEnable>
   <!-- EN: When enabled, customizing a weapon will require skill. The options below set whose skill counts, which skill is checked and how much is needed. Default: {0}. -->
-  <PWU_SkillCheckEnableDesc>Si cette option est activée, la personnalisation d'une arme exige un niveau de compétence. Les options ci-dessous indiquent de qui la compétence est prise en compte, quelle compétence est vérifiée et quel niveau est exigé. Par défaut : {0}.</PWU_SkillCheckEnableDesc>
+  <PWU_SkillCheckEnableDesc>Si cette option est activée, la personnalisation d'une arme exige un niveau de compétence. Les options ci-dessous indiquent quel colon doit avoir la compétence, quelle compétence est vérifiée et quel niveau est exigé. Par défaut : {0}.</PWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
   <PWU_SkillCheckSubject>La vérification de compétence s'applique à</PWU_SkillCheckSubject>
   <!-- EN: The colonist whose skill must meet the requirement. -->
@@ -438,7 +438,7 @@
   <!-- EN: Enable the Texture tab -->
   <PWU_IntegrateVpweCustomization>Activer l'onglet Texture</PWU_IntegrateVpweCustomization>
   <!-- EN: When enabled, the customization window will have a Texture tab for persona weapons with interchangeable parts, such as those from {0}. It will replace the separate Customize option from {1} in the right-click menu. When disabled, that option will stay as it is. Default: {2}. -->
-  <PWU_IntegrateVpweCustomizationDesc>Si cette option est activée, la fenêtre de personnalisation comporte un onglet Texture pour les armes intelligentes à pièces interchangeables, comme celles de {0}. Il remplace l'option « Personnaliser » distincte de {1} dans le menu contextuel. Si elle est désactivée, cette option reste telle quelle. Par défaut : {2}.</PWU_IntegrateVpweCustomizationDesc>
+  <PWU_IntegrateVpweCustomizationDesc>Si cette option est activée, la fenêtre de personnalisation comporte un onglet Texture pour les armes intelligentes à pièces interchangeables, comme celles de {0}. Il remplace l'option « Personnaliser » distincte de {1} dans le menu contextuel. Si elle est désactivée, l'option de {1} reste inchangée. Par défaut : {2}.</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->

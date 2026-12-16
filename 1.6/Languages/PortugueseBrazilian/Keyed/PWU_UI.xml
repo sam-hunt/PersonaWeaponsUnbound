@@ -17,9 +17,9 @@
   <!-- EN: requires {0} expertise -->
   <PWU_RequiresExpertise>requer especialização em {0}</PWU_RequiresExpertise>
   <!-- EN: no colonist has {0} level {1} -->
-  <PWU_NoColonistWithSkill>nenhum colono tem {0} {1}</PWU_NoColonistWithSkill>
+  <PWU_NoColonistWithSkill>nenhum colono tem nível {1} em {0}</PWU_NoColonistWithSkill>
   <!-- EN: no colonist on this map has {0} level {1} -->
-  <PWU_NoColonistOnMapWithSkill>nenhum colono neste mapa tem {0} {1}</PWU_NoColonistOnMapWithSkill>
+  <PWU_NoColonistOnMapWithSkill>nenhum colono neste mapa tem nível {1} em {0}</PWU_NoColonistOnMapWithSkill>
   <!-- EN: no colonist has {0} expertise -->
   <PWU_NoColonistWithExpertise>nenhum colono tem especialização em {0}</PWU_NoColonistWithExpertise>
   <!-- EN: no colonist on this map has {0} expertise -->
@@ -38,7 +38,7 @@
   <!-- EN: no persona variant -->
   <PWU_DevNoPersonaVariant>nenhuma variante persona</PWU_DevNoPersonaVariant>
   <!-- EN: base variant upgrades disabled -->
-  <PWU_DevDefConversionDisabled>melhorias da variante base desativadas</PWU_DevDefConversionDisabled>
+  <PWU_DevDefConversionDisabled>conversão da variante base desativada</PWU_DevDefConversionDisabled>
 
   <!-- Dialog: Tabs -->
   <!-- EN: Traits -->
@@ -142,7 +142,7 @@
   <!-- EN: No kills remembered -->
   <PWU_MemoryNoKillMemory>Nenhuma morte lembrada</PWU_MemoryNoKillMemory>
   <!-- EN: The freewielder trait already severs the bond -->
-  <PWU_MemoryBondSeveredByTrait>O traço de vínculo livre já rompe o vínculo</PWU_MemoryBondSeveredByTrait>
+  <PWU_MemoryBondSeveredByTrait>O traço Vínculo livre já rompe o vínculo</PWU_MemoryBondSeveredByTrait>
   <!-- EN: Severing the bond wipes the kill memory too -->
   <PWU_MemoryKillWipedByTrait>Romper o vínculo também apaga a memória de mortes</PWU_MemoryKillWipedByTrait>
   <!-- EN: memory wipe -->
@@ -208,7 +208,7 @@
   <!-- EN: {0} customization interrupted: an error occurred while wiping the persona's memory. -->
   <PWU_BailOpMemoryFailed>Personalização de {0} interrompida: ocorreu um erro ao apagar a memória da persona.</PWU_BailOpMemoryFailed>
   <!-- EN: {0} customization interrupted: an error occurred while updating its appearance. -->
-  <PWU_BailOpRestyleFailed>Personalização de {0} interrompida: ocorreu um erro ao atualizar sua aparência.</PWU_BailOpRestyleFailed>
+  <PWU_BailOpRestyleFailed>Personalização de {0} interrompida: ocorreu um erro ao atualizar a aparência da arma.</PWU_BailOpRestyleFailed>
   <!-- EN: {0} customization failed unexpectedly. -->
   <PWU_BailUnexpected>Personalização de {0} falhou inesperadamente.</PWU_BailUnexpected>
   <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
@@ -305,7 +305,7 @@
   <!-- EN: Minimum weapon quality: {0} -->
   <PWU_MinimumQuality>Qualidade mínima da arma: {0}</PWU_MinimumQuality>
   <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
-  <PWU_MinimumQualityDesc>A menor qualidade que uma arma pode ter para ainda ser personalizada. Em horrível, toda arma é aceita. Padrão: {0}.</PWU_MinimumQualityDesc>
+  <PWU_MinimumQualityDesc>A menor qualidade que uma arma pode ter para ainda ser personalizada. No nível horrível, qualquer arma é aceita. Padrão: {0}.</PWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <PWU_RequireCustomizationResearch>Exigir a pesquisa de personalização</PWU_RequireCustomizationResearch>
   <!-- {0} = bladelink customization (research label), {1} = the default (enabled or disabled) -->
@@ -455,7 +455,7 @@
   <!-- EN: Sweep -->
   <PWU_HaulPlannerSweep>Varredura</PWU_HaulPlannerSweep>
   <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
-  <PWU_HaulPlannerSweepDesc>Os colonos planejarão com antecedência, usando o espaço livre do inventário para carregar mais de uma vez e seguindo um trajeto mais curto entre as coletas. Isso exige muito menos viagens que o modo Sequencial e quase não afeta o desempenho.</PWU_HaulPlannerSweepDesc>
+  <PWU_HaulPlannerSweepDesc>Os colonos planejarão com antecedência, usando o espaço livre do inventário para carregar mais itens de uma só vez e seguindo um trajeto mais curto entre as coletas. Isso exige muito menos viagens que o modo Sequencial e quase não afeta o desempenho.</PWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <PWU_HaulPlannerThorough>Minucioso</PWU_HaulPlannerThorough>
   <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->

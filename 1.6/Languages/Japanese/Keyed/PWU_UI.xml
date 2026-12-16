@@ -190,7 +190,7 @@
   <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <PWU_BailWeaponLost>「{0}」のカスタマイズが中断されました: 武器が失われました.</PWU_BailWeaponLost>
   <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
-  <PWU_BailWeaponInaccessible>「{0}」のカスタマイズが中断されました: 武器を扱えなくなりました.</PWU_BailWeaponInaccessible>
+  <PWU_BailWeaponInaccessible>「{0}」のカスタマイズが中断されました: 武器に手が届かなくなりました.</PWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
   <PWU_BailIngredientLost>「{0}」のカスタマイズが中断されました: 運搬中に材料が失われました.</PWU_BailIngredientLost>
   <!-- EN: {0} customization interrupted: a required ingredient became unreachable. -->
@@ -238,20 +238,20 @@
 
   <!-- Settings: Reusable label suffixes (each includes a leading space) -->
   <!-- EN:  (default) -->
-  <PWU_DefaultSuffix>(デフォルト)</PWU_DefaultSuffix>
+  <PWU_DefaultSuffix> (デフォルト)</PWU_DefaultSuffix>
   <!-- EN:  (recommended) -->
-  <PWU_RecommendedSuffix>(推奨)</PWU_RecommendedSuffix>
+  <PWU_RecommendedSuffix> (推奨)</PWU_RecommendedSuffix>
   <!-- EN:  (vanilla) -->
-  <PWU_VanillaSuffix>(バニラ)</PWU_VanillaSuffix>
+  <PWU_VanillaSuffix> (バニラ)</PWU_VanillaSuffix>
   <!-- EN:  (experimental) -->
-  <PWU_ExperimentalSuffix>(実験的)</PWU_ExperimentalSuffix>
+  <PWU_ExperimentalSuffix> (実験的)</PWU_ExperimentalSuffix>
   <!-- EN:  (requires restart) -->
-  <PWU_RestartRequiredSuffix>(要再起動)</PWU_RestartRequiredSuffix>
+  <PWU_RestartRequiredSuffix> (要再起動)</PWU_RestartRequiredSuffix>
   <!-- EN:  (unavailable) -->
-  <PWU_UnavailableSuffix>(利用不可)</PWU_UnavailableSuffix>
+  <PWU_UnavailableSuffix> (利用不可)</PWU_UnavailableSuffix>
   <!-- {0} = the name of the mod or DLC a setting needs, e.g. Vanilla Skills Expanded. Shown only while it is missing -->
   <!-- EN:  (requires {0}) -->
-  <PWU_RequiresSuffix>({0}が必要)</PWU_RequiresSuffix>
+  <PWU_RequiresSuffix> ({0}が必要)</PWU_RequiresSuffix>
   <!-- A mod's name, used only when the mod is not installed. Do not translate -->
   <!-- EN: Vanilla Skills Expanded -->
   <PWU_ModNameVse>Vanilla Skills Expanded</PWU_ModNameVse>
@@ -276,7 +276,7 @@
   <!-- EN: The number of advanced components it costs to add or remove a trait, before any quality surcharge. These components are never returned. Default: {0}. -->
   <PWU_TraitChangeBaseComponentCostDesc>品質による追加費用を加える前の,特性・特徴を追加または除去するのに必要な先進コンポーネントの数です.このコンポーネントは返還されません.デフォルト: {0}.</PWU_TraitChangeBaseComponentCostDesc>
   <!-- EN: Quality surcharge threshold: {0} -->
-  <PWU_TraitChangeQualitySurchargeThreshold>品質による追加費用の開始品質: {0}</PWU_TraitChangeQualitySurchargeThreshold>
+  <PWU_TraitChangeQualitySurchargeThreshold>追加費用がかからない上限品質: {0}</PWU_TraitChangeQualitySurchargeThreshold>
   <!-- EN: The highest weapon quality that pays no surcharge. Each quality level above it will add the surcharge below to every trait change. Default: {0}. -->
   <PWU_TraitChangeQualitySurchargeThresholdDesc>追加費用がかからない最高の武器品質です.これを1段階上回るごとに,下の追加費用が特性・特徴の変更1回ごとに加算されます.デフォルト: {0}.</PWU_TraitChangeQualitySurchargeThresholdDesc>
   <!-- EN: Quality surcharge per level: {0} -->
@@ -382,7 +382,7 @@
   <PWU_SkillCheckKindExpertise>{0}の専門知識</PWU_SkillCheckKindExpertise>
   <!-- {0} = the expertise label as above, {1} = Vanilla Skills Expanded (the mod's name) -->
   <!-- EN: Require the {0} expertise from {1}. -->
-  <PWU_SkillCheckKindExpertiseDesc>{1}の{0}の専門知識を必要とします.</PWU_SkillCheckKindExpertiseDesc>
+  <PWU_SkillCheckKindExpertiseDesc>{1}で追加される{0}の専門知識を必要とします.</PWU_SkillCheckKindExpertiseDesc>
 
   <!-- Settings: Crafting recipes -->
   <!-- EN: Enable monosword crafting recipe -->
@@ -420,7 +420,7 @@
   <!-- EN: Persona weapons found in the world never have more than {0} traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {1}. -->
   <PWU_EnforceMaxTraitLimitDesc>世界で見つかるペルソナ武器の特性・特徴は,{0}つまでです.有効にすると,カスタマイズにも同じ上限が適用されます.無効にすると,競合しない特性・特徴であれば何個でも付けられます.デフォルト: {1}.</PWU_EnforceMaxTraitLimitDesc>
   <!-- EN: Enforce lone trait restrictions -->
-  <PWU_EnforceSoleTrait>単独の特性・特徴の制限を適用</PWU_EnforceSoleTrait>
+  <PWU_EnforceSoleTrait>唯一の特性・特徴の制限を適用</PWU_EnforceSoleTrait>
   <!-- EN: Some traits never appear as the only trait on a persona weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
   <PWU_EnforceSoleTraitDesc>世界で見つかるペルソナ武器では,一部の特性・特徴が唯一の特性・特徴として付くことはありません.有効にすると,カスタマイズでも同じ制限が適用されます.デフォルト: {0}.</PWU_EnforceSoleTraitDesc>
   <!-- EN: Restrict available traits to discovered weapons -->
