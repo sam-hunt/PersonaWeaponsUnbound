@@ -314,7 +314,7 @@
   <PWU_TechprintCountDesc>Anzahl der Techpläne für '{0}', die zusätzlich zu den Forschungspunkten zum Abschluss der Forschung benötigt werden. Auf 0 gesetzt, entfällt die Techplananforderung vollständig und Händler führen den Plan nicht mehr. Wird sofort wirksam, kein Neustart nötig.</PWU_TechprintCountDesc>
   <!-- Shown in place of the tooltip above while the game has no techprint item for the research. {0} = bladelink customization (research label) -->
   <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
-  <PWU_TechprintCountUnavailableDesc>Ein anderer Mod hat den Techplan für '{0}' aus dem Spiel entfernt, daher benötigt die Forschung keinen.</PWU_TechprintCountUnavailableDesc>
+  <PWU_TechprintCountUnavailableDesc>Eine andere Mod hat den Techplan für '{0}' aus dem Spiel entfernt, daher benötigt die Forschung keinen.</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>Mindestfertigkeit verlangen</PWU_SkillCheckEnable>
   <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->

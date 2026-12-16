@@ -128,7 +128,7 @@
   <!-- EN: No traits match your search. -->
   <PWU_NoTraitsMatchSearch>Aucun trait ne correspond à votre recherche.</PWU_NoTraitsMatchSearch>
   <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
-  <PWU_NoTraitsDiscovered>Aucun trait disponible pour le moment.\n\nRencontrez des armes intelligentes auprès des marchands de l'empire brisé, lors de quêtes, sous forme de reliques ou aux mains d'hostiles\npour débloquer leurs traits et pouvoir les appliquer.</PWU_NoTraitsDiscovered>
+  <PWU_NoTraitsDiscovered>Aucun trait disponible pour le moment.\n\nRencontrez des armes intelligentes auprès des commerçants impériaux, lors de quêtes, sous forme de reliques ou aux mains d'hostiles\npour débloquer leurs traits et pouvoir les appliquer.</PWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>Tous les traits disponibles pour cette arme sont négatifs. Désactivez « Masquer les traits négatifs » ci-dessous pour les afficher.</PWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
