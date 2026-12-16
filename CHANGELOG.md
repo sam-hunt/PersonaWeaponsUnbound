@@ -9,8 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Every setting's tooltip now shows its default.
+
 ### Changed
 
+- English text reworded throughout to read like the base game, with all nine translations updated.
+- Settings that need another mod now show locked with the requirement named, where they used to be hidden.
+- Mod settings rows are indented under their headings and evenly spaced.
 - Customization dialog buttons now use the game's own translations.
 
 ### Fixed
