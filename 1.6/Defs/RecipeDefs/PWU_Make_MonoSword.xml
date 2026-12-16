@@ -12,7 +12,7 @@
   <RecipeDef>
     <defName>PWU_Make_MonoSword</defName>
     <label>make monosword</label>
-    <description>Craft a monosword: a crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. Persona-convert it at a fabrication bench afterward to awaken its bladelink traits.</description>
+    <description>Craft a monosword, a crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. Afterward, give it a persona at a fabrication bench to awaken its bladelink traits.</description>
     <jobString>Making monosword.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <workSkill>Crafting</workSkill>

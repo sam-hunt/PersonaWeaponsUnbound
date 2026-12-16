@@ -12,7 +12,7 @@
   <RecipeDef>
     <defName>PWU_Make_Zeushammer</defName>
     <label>make zeushammer</label>
-    <description>Craft a zeushammer: a warhammer with an embedded EMP capacitor that blasts targets with an EMP burst on impact. Persona-convert it at a fabrication bench afterward to awaken its bladelink traits.</description>
+    <description>Craft a zeushammer, a warhammer with an embedded EMP capacitor that blasts targets with an EMP burst on impact. Afterward, give it a persona at a fabrication bench to awaken its bladelink traits.</description>
     <jobString>Making zeushammer.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <workSkill>Crafting</workSkill>

@@ -60,9 +60,12 @@ namespace PersonaWeaponsUnbound
     // (GetCombinedTexture([])), so we never set one without the other.
     internal static class VPWEIntegration
     {
-        // VPWE's packageId — kept for documentation; the comp itself is VEF's, so
-        // the resolved type (not the packageId) is what proves VEF is present.
-        private const string PackageId = "VanillaExpanded.VPersonaWeaponsE";
+        // VPWE's and VEF's packageIds. The comp itself is VEF's, so the resolved
+        // type (not a packageId) is what proves the surface is present; the ids
+        // serve the settings window, which looks up the mods' names and checks
+        // whether VEF is active.
+        public const string VpwePackageId = "VanillaExpanded.VPersonaWeaponsE";
+        public const string VefPackageId = "OskarPotocki.VanillaFactionsExpanded.Core";
 
         private const string CompTypeName = "VEF.Graphics.CompGraphicCustomization";
         private const string PropsTypeName = "VEF.Graphics.CompProperties_GraphicCustomization";
@@ -166,6 +169,19 @@ namespace PersonaWeaponsUnbound
         public static void ResetPerLoadCaches()
         {
             partCatalogCache.Clear();
+        }
+
+        // The mods' display names for settings text: the About.xml name when
+        // the mod is installed (active or not), else a Keyed fallback, since
+        // nothing in the game knows the name of a mod that is not installed.
+        public static string VpweModName => InstalledModName(VpwePackageId, "PWU_ModNameVpwe");
+
+        public static string VefModName => InstalledModName(VefPackageId, "PWU_ModNameVef");
+
+        private static string InstalledModName(string packageId, string fallbackKey)
+        {
+            ModMetaData installed = ModLister.GetModWithIdentifier(packageId, ignorePostfix: true);
+            return installed != null ? installed.Name : fallbackKey.Translate().Resolve();
         }
 
         private static bool runtimeFailureLogged;

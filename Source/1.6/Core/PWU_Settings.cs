@@ -45,7 +45,7 @@ namespace PersonaWeaponsUnbound
         public bool enforceMaxTraitLimit = true;
         public bool enforceCanGenerateAlone;
 
-        // VPWE Integration (section only shown when VPWEIntegration.UiSurfaceAvailable)
+        // VPWE Integration (the row is locked while VPWEIntegration.UiSurfaceAvailable is false)
         public bool integrateVpweCustomization = true;
 
         public void ResetToDefaults()

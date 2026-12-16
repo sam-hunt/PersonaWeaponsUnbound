@@ -12,7 +12,7 @@
   <RecipeDef>
     <defName>PWU_Make_PlasmaSword</defName>
     <label>make plasmasword</label>
-    <description>Craft a plasmasword: a metal-cored sword wrapped in a plasma sheath that slices and burns. Persona-convert it at a fabrication bench afterward to awaken its bladelink traits.</description>
+    <description>Craft a plasmasword, a metal-cored sword wrapped in a plasma sheath that slices and burns. Afterward, give it a persona at a fabrication bench to awaken its bladelink traits.</description>
     <jobString>Making plasmasword.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <workSkill>Crafting</workSkill>

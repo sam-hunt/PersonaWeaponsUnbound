@@ -32,7 +32,7 @@
     },
     "RecipeDef": {
       "PWU_Make_AIPersonaCore.description": {
-        "english": "Assemble a persona core: a hyper-advanced computer core housing a peak-human-equivalent machine persona. In isolation it is dormant. Installed in a proper support structure, such as a starship or the hilt of a bladelink weapon, it becomes a mind of great power.",
+        "english": "Assemble a persona core, a hyper-advanced computer core housing a peak-human-equivalent machine persona. In isolation it is dormant. Installed in a proper support structure, such as a starship or the hilt of a bladelink weapon, it becomes a mind of great power.",
         "required": true
       },
       "PWU_Make_AIPersonaCore.jobString": {
@@ -44,7 +44,7 @@
         "required": true
       },
       "PWU_Make_MonoSword.description": {
-        "english": "Craft a monosword: a crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. Persona-convert it at a fabrication bench afterward to awaken its bladelink traits.",
+        "english": "Craft a monosword, a crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. Afterward, give it a persona at a fabrication bench to awaken its bladelink traits.",
         "required": true
       },
       "PWU_Make_MonoSword.jobString": {
@@ -56,7 +56,7 @@
         "required": true
       },
       "PWU_Make_PlasmaSword.description": {
-        "english": "Craft a plasmasword: a metal-cored sword wrapped in a plasma sheath that slices and burns. Persona-convert it at a fabrication bench afterward to awaken its bladelink traits.",
+        "english": "Craft a plasmasword, a metal-cored sword wrapped in a plasma sheath that slices and burns. Afterward, give it a persona at a fabrication bench to awaken its bladelink traits.",
         "required": true
       },
       "PWU_Make_PlasmaSword.jobString": {
@@ -68,7 +68,7 @@
         "required": true
       },
       "PWU_Make_Zeushammer.description": {
-        "english": "Craft a zeushammer: a warhammer with an embedded EMP capacitor that blasts targets with an EMP burst on impact. Persona-convert it at a fabrication bench afterward to awaken its bladelink traits.",
+        "english": "Craft a zeushammer, a warhammer with an embedded EMP capacitor that blasts targets with an EMP burst on impact. Afterward, give it a persona at a fabrication bench to awaken its bladelink traits.",
         "required": true
       },
       "PWU_Make_Zeushammer.jobString": {

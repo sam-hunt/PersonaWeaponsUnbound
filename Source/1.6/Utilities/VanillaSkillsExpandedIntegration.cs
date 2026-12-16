@@ -45,6 +45,18 @@ namespace PersonaWeaponsUnbound
 
         public static bool Available => RecordDefField != null;
 
+        // The mod's display name for settings text: its About.xml name when it
+        // is installed (active or not), else a Keyed fallback, since nothing
+        // in the game knows the name of a mod that is not installed.
+        public static string ModName
+        {
+            get
+            {
+                ModMetaData installed = ModLister.GetModWithIdentifier(PackageId, ignorePostfix: true);
+                return installed != null ? installed.Name : "PWU_ModNameVse".Translate().Resolve();
+            }
+        }
+
         private static bool runtimeFailureLogged;
 
         static VanillaSkillsExpandedIntegration()
