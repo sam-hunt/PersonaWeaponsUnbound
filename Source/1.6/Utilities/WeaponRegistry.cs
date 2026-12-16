@@ -338,6 +338,14 @@ namespace PersonaWeaponsUnbound
         // Used by the startup diagnostic to bucket pairs by source mod.
         public static IEnumerable<ThingDef> AllPersonaDefs => personaToBase.Keys;
 
+        // Every def with a customization path: each persona def (paired or
+        // orphan) and each base weapon a persona def resolved to. Matches what
+        // CustomizationRules.IsCustomizable admits before its settings and
+        // research checks; the customize gizmo comp is injected into exactly
+        // this set.
+        public static IEnumerable<ThingDef> AllCustomizableDefs =>
+            personaToBase.Keys.Concat(orphanPersonaDefs).Concat(baseToPersona.Keys);
+
         // Persona-comp ThingDefs that loaded with no detectable base weapon
         // (no descriptionHyperlinks pointing at a non-persona weapon and no
         // matching '{BaseDefName}Bladelink' naming). Still customizable, but
