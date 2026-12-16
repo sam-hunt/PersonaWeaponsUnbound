@@ -310,7 +310,18 @@ namespace PersonaWeaponsUnbound
                     if (desiredTraits[i] != originalTraits[i])
                         return true;
                 }
-                if (desiredName != originalName)
+                // Name, texture and memory live on the persona comps, so they
+                // count only when the result is a persona weapon, the same gate
+                // BuildOperations puts on their ops. A base weapon whose staged
+                // trait was un-staged again still holds the name generated for
+                // it (and any texture picked); none of it reaches the weapon,
+                // and counting it enabled Confirm for a job with nothing to do.
+                if (ResultingDef != personaDef)
+                    return false;
+                // A relic's name is not the player's to edit here. It differs
+                // from the stored name until the first customization writes it,
+                // so it rides along with a real change but is never one itself.
+                if (!isRelic && desiredName != originalName)
                     return true;
                 if (desiredMemoryOp != MemoryOpKind.None)
                     return true;
@@ -332,9 +343,13 @@ namespace PersonaWeaponsUnbound
         {
             desiredTraits.Clear();
             desiredTraits.AddRange(originalTraits);
-            desiredName = originalName;
             desiredMemoryOp = MemoryOpKind.None;
-            nameLocked = !string.IsNullOrEmpty(originalName);
+            // A relic keeps the precept name the constructor gave it.
+            if (!isRelic)
+            {
+                desiredName = originalName;
+                nameLocked = !string.IsNullOrEmpty(originalName);
+            }
             lastAutoName = null;
             traitListScroll = Vector2.zero;
             desiredTraitsScroll = Vector2.zero;
