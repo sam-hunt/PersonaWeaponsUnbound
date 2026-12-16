@@ -51,24 +51,24 @@
 [hr][/hr]
 [h1]모드 호환성[/h1]
 [list]
-[*]Royalty DLC 필요
+[*]로얄티 DLC 필요
 [*]기존 저장 파일에 추가해도 안전합니다
 [*]저장 파일에서 제거해도 안전합니다(무시해도 되는 빨간 오류만 발생합니다)
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url](Odyssey 고유 무기용 자매 모드)와 깔끔하게 공존합니다. 식별자가 겹치지 않고 특성 필터도 상호 보완적이라 함께 사용할 수 있습니다
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url](오디세이 고유 무기용 자매 모드)와 깔끔하게 공존합니다. 식별자가 겹치지 않고 특성 필터도 상호 보완적이라 함께 사용할 수 있습니다
 [*]결속 무기나 특성을 추가하는 대부분의 모드와 자동으로 호환됩니다(예: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]). 하드코딩된 def 참조가 없습니다
 [*]조립 작업대의 레시피를 상속하는 모드 작업대(VEF의 RecipeInheritanceExtension, 예: VFE의 소형 조립 작업대)는 자동으로 인식됩니다
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology와 함께 사용할 수 있으며, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]와 통합됩니다
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], 이데올로기와 함께 사용할 수 있으며, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]와 통합됩니다
 [/list]
 
 [hr][/hr]
 [h1]자주 묻는 질문[/h1]
-[b]질문: Royalty DLC가 필요한가요?[/b]
-답변: 예. 이 모드는 Royalty의 결속 무기 시스템을 기반으로 합니다.
+[b]질문: 로얄티 DLC가 필요한가요?[/b]
+답변: 예. 이 모드는 로얄티의 결속 무기 시스템을 기반으로 합니다.
 
-[b]질문: Odyssey도 필요한가요?[/b]
-답변: 아니요. Royalty 전용입니다. Odyssey 고유 무기는 자매 모드 Unique Weapons Unbound를 확인해 보세요. 두 모드는 충돌 없이 공존합니다.
+[b]질문: 오디세이도 필요한가요?[/b]
+답변: 아니요. 로얄티 전용입니다. 오디세이 고유 무기는 자매 모드 Unique Weapons Unbound를 확인해 보세요. 두 모드는 충돌 없이 공존합니다.
 
-[b]질문: [weapon name](을)를 개조할 수 없는 이유는 무엇인가요?[/b]
+[b]질문: [weapon name] 개조가 불가능한 이유는 무엇인가요?[/b]
 답변: 바닐라 결속 무기 시스템으로 기본/결속 형태 짝을 확인할 수 있는 무기만 지원됩니다. 세 가지 바닐라 결속 무기(단분자검, 플라즈마검, 제우스망치)는 바로 작동하며, CompBladelinkWeapon을 사용하는 모드 추가 무기도 자동 작동합니다.
 
 [b]질문: 다른 모드가 추가한 무기도 개조할 수 있나요?[/b]
@@ -83,11 +83,8 @@
 [b]질문: 결속된 무기의 결속은 어떻게 되나요?[/b]
 답변: 자유 의지 특성 추가나, 결속된 무기를 기본 형태로 되돌리면 결속이 끊어지며, 두 경우 모두 확인 경고가 먼저 표시됩니다.
 
-[b]질문: 이거 LLM의 도움을 받아 만든 건가요?[/b]
-답변: 반복적인 코드 일부와 대부분의 번역이 그렇습니다. 저는 소프트웨어 엔지니어로 25년째 코드를 작성해 왔고, 모든 코드는 직접 검토하고 테스트합니다. 버그 신고와 모드 충돌은 시간과 정보가 허락하는 한 직접 확인합니다. 아트는 사람 작가에게 의뢰했거나 Krita로 직접 그렸거나, 둘 다입니다.
-
 
 [h2]링크[/h2]
 [url=https://github.com/sam-hunt/PersonaWeaponsUnbound]GitHub[/url]: 소스 코드, 버그 신고, 기능 요청
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url]: Odyssey 고유 무기를 위한 자매 모드
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url]: 오디세이 고유 무기를 위한 자매 모드
 메인 일러스트: [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]

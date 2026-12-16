@@ -24,7 +24,7 @@ Os traços de armas persona são facetas da personalidade da persona, não peça
 [h2]Renomear[/h2]
 [list]
 [*]Renomeie a persona usando o gerador de nomes de armas persona do jogo original, ou digite o nome que quiser
-[*]Nomes de relíquias de ideologia permanecem bloqueados e só podem ser alterados por meio da reforma da ideologia, como pretendido
+[*]Nomes de relíquias de ideologia permanecem bloqueados e só podem ser alterados pela reforma da ideologia, como pretendido
 [/list]
 
 [h2]Três Formas de Personalizar[/h2]
@@ -44,7 +44,7 @@ Um único projeto de pesquisa ultratecnológico, personalização de armas perso
 
 [h2]Descoberta Opcional de Traços[/h2]
 [list]
-[*]Restrinja os traços disponíveis àqueles vistos em armas persona que a colônia possui, que estão em uma caravana ou em posse de hostis, sem estado persistente no jogo salvo
+[*]Restrinja os traços disponíveis àqueles vistos em armas persona em posse da colônia, de uma caravana ou de hostis, sem estado persistente no jogo salvo
 [*]Fontes em posse de hostis aparecem na lista, mas não podem ser adicionadas até que a arma seja capturada
 [/list]
 
@@ -52,8 +52,8 @@ Um único projeto de pesquisa ultratecnológico, personalização de armas perso
 [h1]Compatibilidade de Mods[/h1]
 [list]
 [*]Requer o DLC Royalty
-[*]Seguro para adicionar a jogos salvos existentes
-[*]Seguro para remover de jogos salvos (apenas erros em vermelho que podem ser ignorados com segurança)
+[*]Adicionar a jogos salvos existentes é seguro
+[*]Remover de jogos salvos é seguro (só erros em vermelho que podem ser ignorados)
 [*]Coexiste perfeitamente com o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (o mod irmão deste para as armas únicas do Odyssey): identificadores distintos e filtros de traços complementares, permitindo rodar os dois juntos
 [*]Compatível automaticamente com a maioria dos mods que adicionam novas armas persona ou traços de armas persona, por exemplo o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. Nenhuma referência fixa a defs
 [*]Bancadas de mods que herdam as receitas da bancada de fabricação (RecipeInheritanceExtension da VEF, por exemplo a bancada de fabricação compacta da VFE) são detectadas automaticamente
@@ -82,9 +82,6 @@ R: Sim. Cada alteração de traço ou cosmética é uma tarefa de fabricação s
 
 [b]P: O que acontece com o vínculo de uma arma vinculada?[/b]
 R: Adicionar o traço Vínculo livre ou reverter uma arma persona vinculada à sua forma base rompe o vínculo. Nos dois casos, um aviso de confirmação é mostrado antes.
-
-[b]P: Isto foi feito com a ajuda de LLMs?[/b]
-R: Parte do código repetitivo e a maior parte das traduções. Sou engenheiro de software de profissão e escrevo código há 25 anos. Todo o código é revisado e testado manualmente; todos os relatos de bugs e conflitos entre mods recebem acompanhamento pessoal, na medida em que o tempo e os detalhes informados permitem. Todas as artes são encomendadas a artistas humanos, feitas à mão no Krita, ou as duas coisas.
 
 
 [h2]Links[/h2]

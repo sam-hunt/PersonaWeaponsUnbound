@@ -1,23 +1,23 @@
 Personawaffen entfesselt
 
-[h1]Über[/h1]
+[h1]Über diese Mod[/h1]
 Händler des Imperiums und Quests geben dir nie die Persona, die du wirklich willst. Jetzt kannst du diese Lücke schließen: am Fabrikationstisch, mit Techplananforderung, Bauteilkosten und Balance-Einstellungen, die dafür sorgen, dass es sich verdient anfühlt.
 
 [hr][/hr]
 [h2]Merkmalsanpassung[/h2]
 [list]
 [*]Füge am Fabrikationstisch Merkmale von Personawaffen hinzu oder entferne sie
-[*]Verwandle Monoschwert, Plasmaschwert oder Zeushammer aus der Basisform in die Personaform, indem du das erste Merkmal hinzufügst; dabei wird ein Personakern eingebaut
-[*]Entferne alle Merkmale, um eine Personawaffe in ihre Basisform zurückzuverwandeln; der Kern wird dabei erstattet
-[*]Vollständige Vanilla-Validierung: Obergrenze für Merkmalsanzahl, Konflikte durch Ausschluss-Tags und Einzelmerkmal-Beschränkungen werden durchgehend erzwungen
+[*]Verwandle ein Basis-Monoschwert, -Plasmaschwert oder -Zeushammer in seine Personaform, indem du das erste Merkmal hinzufügst und einen Personakern einbaust
+[*]Entferne alle Merkmale, um eine Personawaffe in ihre Basisform zurückzuverwandeln. Der Kern wird erstattet
+[*]Vollständige Vanilla-Validierung: Die Obergrenze für Merkmale, Konflikte durch Ausschluss-Tags und Merkmale, die nicht allein stehen dürfen, werden durchgehend erzwungen
 [/list]
 
 [h2]Neuprogrammierungskosten[/h2]
-Merkmale einer Personawaffe sind Facetten der Persönlichkeit ihrer Persona, keine angeflanschten Teile. Sie zu ändern bedeutet, die Persona gewaltsam mit Hightech-Bauteilen neu zu programmieren, die dabei durchbrennen.
+Merkmale einer Personawaffe sind Facetten der Persönlichkeit ihrer Persona, keine angeflanschten Teile. Die Merkmale zu ändern bedeutet, die Persona gewaltsam mit Hightech-Bauteilen neu zu programmieren, die dabei durchbrennen.
 [list]
 [*]Erstes Merkmal und letztes Merkmal kosten beziehungsweise erstatten genau einen Personakern
-[*]Jede weitere Änderung kostet Hightech-Bauteile in beide Richtungen: sowohl beim Hinzufügen als auch beim Entfernen. Die Neuprogrammierung ist destruktiv, es gibt keine Erstattung
-[*]Die Anzahl der Bauteile skaliert oberhalb einer einstellbaren Schwelle mit der Waffenqualität; die Einstellungsseite zeigt eine Live-Kostentabelle
+[*]Jede weitere Änderung kostet Hightech-Bauteile, beim Hinzufügen wie beim Entfernen. Die Neuprogrammierung ist destruktiv, es gibt keine Erstattung
+[*]Ab einer einstellbaren Schwelle steigt die Anzahl der Bauteile mit der Waffenqualität; die Einstellungsseite zeigt eine Live-Kostentabelle
 [*]Kostenvorschau in Echtzeit, bevor du bestätigst
 [/list]
 
@@ -30,8 +30,8 @@ Merkmale einer Personawaffe sind Facetten der Persönlichkeit ihrer Persona, kei
 [h2]Drei Wege zur Anpassung[/h2]
 [list]
 [*][b]Waffen-Befehlsknopf:[/b] Wähle eine Waffe aus, klicke auf "Persona anpassen" und wähle einen Kolonisten
-[*][b]Werkbankmenü:[/b] Wähle einen Kolonisten aus und klicke mit der rechten Maustaste auf einen Fabrikationstisch, um seine ausgerüsteten oder mitgeführten Waffen anzupassen
-[*][b]Bodenwaffenmenü:[/b] Klicke mit der rechten Maustaste auf eine Waffe am Boden, um einen Kolonisten zum nächsten funktionsfähigen Fabrikationstisch zu schicken
+[*][b]Werkbankmenü:[/b] Wähle einen Kolonisten aus und klicke mit der rechten Maustaste auf einen Fabrikationstisch, um die ausgerüsteten oder mitgeführten Waffen dieses Kolonisten anzupassen
+[*][b]Menü für Waffen am Boden:[/b] Klicke mit der rechten Maustaste auf eine Waffe am Boden, um einen Kolonisten zum nächsten funktionsfähigen Fabrikationstisch zu schicken
 [/list]
 
 [h2]Forschung & Herstellung[/h2]
@@ -44,47 +44,44 @@ Ein einziges Ultratech-Forschungsprojekt, 'Personawaffen anpassen', schaltet all
 
 [h2]Optionale Merkmalsentdeckung[/h2]
 [list]
-[*]Beschränkt die verfügbaren Merkmale auf jene, die auf Personawaffen der Kolonie, in einer Karawane oder im Besitz von Feinden gesehen wurden. Es werden keine dauerhaften Daten im Spielstand gespeichert
-[*]Von Feinden gehaltene Quellen erscheinen in der Liste, können aber erst hinzugefügt werden, wenn die Waffe erbeutet wurde
+[*]Beschränke die verfügbaren Merkmale auf jene, die du an Personawaffen der Kolonie, in einer Karawane oder bei Feinden gesehen hast. Dafür wird nichts dauerhaft im Speicherstand abgelegt
+[*]Merkmale von Waffen in Feindeshand erscheinen in der Liste, können aber erst hinzugefügt werden, wenn die Waffe erbeutet wurde
 [/list]
 
 [hr][/hr]
 [h1]Mod-Kompatibilität[/h1]
 [list]
 [*]Erfordert das Royalty-DLC
-[*]Kann sicher zu bestehenden Spielständen hinzugefügt werden
-[*]Kann sicher aus Spielständen entfernt werden (nur unbedenkliche rote Fehlermeldungen)
-[*]Funktioniert reibungslos neben [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (dem Schwestermod dieses Mods für Odysseys einzigartige Waffen): getrennte Bezeichner und einander ergänzende Merkmalsfilter, sodass beide gemeinsam laufen können
+[*]Kann sicher zu bestehenden Speicherständen hinzugefügt werden
+[*]Kann sicher aus Speicherständen entfernt werden (nur unbedenkliche rote Fehlermeldungen)
+[*]Funktioniert reibungslos neben [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (der Schwestermod dieser Mod für Odysseys einzigartige Waffen): getrennte Bezeichner und einander ergänzende Merkmalsfilter, sodass beide gemeinsam laufen können
 [*]Automatisch kompatibel mit den meisten Mods, die neue Personawaffen oder Merkmale hinzufügen, z. B. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. Keine hartcodierten Def-Verweise
-[*]Modifizierte Werkbänke, die Fabrikationstisch-Aufträge erben (VEFs RecipeInheritanceExtension, z. B. VFEs kompakter Fabrikationstisch), werden automatisch erkannt
+[*]Werkbänke aus Mods, die Fabrikationstisch-Aufträge erben (VEFs RecipeInheritanceExtension, z. B. VFEs kompakter Fabrikationstisch), werden automatisch erkannt
 [*]Funktioniert mit [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology, integriert sich mit [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787]Vanilla Persona Weapons Expanded[/url]
 [/list]
 
 [hr][/hr]
 [h1]FAQ[/h1]
 [b]F: Benötige ich das Royalty-DLC?[/b]
-A: Ja. Dieser Mod baut auf Royaltys Personawaffensystem auf.
+A: Ja. Diese Mod baut auf Royaltys Personawaffensystem auf.
 
 [b]F: Brauche ich auch Odyssey?[/b]
-A: Nein. Dieser Mod ist rein auf Royalty ausgelegt. Wenn du auch Odysseys einzigartige Waffen anpassen möchtest, wirf einen Blick auf den Schwestermod Unique Weapons Unbound: Die beiden funktionieren ohne Konflikte nebeneinander.
+A: Nein. Diese Mod ist rein auf Royalty ausgelegt. Wenn du auch Odysseys einzigartige Waffen anpassen möchtest, wirf einen Blick auf die Schwestermod Unique Weapons Unbound: Die beiden funktionieren ohne Konflikte nebeneinander.
 
 [b]F: Warum kann ich [Waffenname] nicht anpassen?[/b]
-A: Unterstützt werden nur Waffen mit einer über Vanillas Personawaffensystem auflösbaren Basis-/Persona-Zuordnung. Die drei Personawaffen aus Vanilla (Monoschwert, Plasmaschwert, Zeushammer) funktionieren sofort; Personawaffen aus anderen Mods funktionieren automatisch, sofern sie CompBladelinkWeapon verwenden.
+A: Unterstützt werden nur Waffen, deren Basis- und Persona-Variante sich über Vanillas Personawaffensystem einander zuordnen lassen. Die drei Personawaffen aus Vanilla (Monoschwert, Plasmaschwert, Zeushammer) funktionieren sofort; Personawaffen aus anderen Mods funktionieren automatisch, sofern sie CompBladelinkWeapon verwenden.
 
 [b]F: Kann ich Waffen aus anderen Mods anpassen?[/b]
-A: Wenn der Mod Personawaffen über Vanillas CompBladelinkWeapon-System hinzufügt, werden sie automatisch unterstützt, einschließlich ihrer eigenen Merkmale und Namensgeneratoren.
+A: Wenn die Mod Personawaffen über Vanillas CompBladelinkWeapon-System hinzufügt, werden sie automatisch unterstützt, einschließlich ihrer eigenen Merkmale und Namensgeneratoren.
 
 [b]F: Ist das unausgewogen?[/b]
 A: Das liegt bei dir. Die Standardeinstellungen setzen Forschung, einen Techplan und spürbare Bauteilkosten voraus. Wenn es dir schwerer sein soll, erhöhe die Bauteilkosten. Wenn es dir leichter sein soll, senke sie ab oder überspringe die Forschung ganz. Deine Kolonie, deine Regeln.
 
 [b]F: Kann ich einen Anpassungsauftrag sicher unterbrechen?[/b]
-A: Ja. Jede Merkmals- oder optische Änderung ist ein eigener Herstellungsauftrag. Eine Unterbrechung verliert keine Ressourcen; unfertige Arbeit wird einfach abgebrochen.
+A: Ja. Jede Merkmals- oder optische Änderung ist ein eigener Herstellungsauftrag. Beim Unterbrechen gehen keine Ressourcen verloren; unfertige Arbeit wird einfach abgebrochen.
 
 [b]F: Was passiert mit der Bindung einer gebundenen Waffe?[/b]
 A: Das Hinzufügen des Merkmals 'frei schwingend' oder das Zurückverwandeln einer gebundenen Personawaffe in ihre Basisform löst die Bindung. In beiden Fällen wird zuerst eine Bestätigungswarnung angezeigt.
-
-[b]F: Wurde das mit LLM-Unterstützung gemacht?[/b]
-A: Ein Teil des Routinecodes und die meisten Übersetzungen. Ich bin von Beruf Softwareentwickler und schreibe seit 25 Jahren Code. Der gesamte Code wird von Hand überprüft und getestet; alle Fehlerberichte und Mod-Konflikte verfolge ich persönlich nach, soweit Zeit und die gelieferten Details es zulassen. Alle Grafiken sind entweder bei menschlichen Künstlern in Auftrag gegeben, von Hand in Krita erstellt oder beides.
 
 
 [h2]Links[/h2]

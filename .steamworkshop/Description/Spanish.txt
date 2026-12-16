@@ -52,8 +52,8 @@ Un único proyecto de investigación de ultratecnología, "personalización de a
 [h1]Compatibilidad del mod[/h1]
 [list]
 [*]Requiere el DLC Royalty
-[*]Seguro de añadir a partidas guardadas ya existentes
-[*]Seguro de quitar de las partidas guardadas (solo mostrará errores en rojo que se pueden ignorar sin problema)
+[*]Se puede añadir sin riesgo a partidas guardadas ya existentes
+[*]Se puede quitar sin riesgo de las partidas guardadas (solo mostrará errores en rojo que se pueden ignorar sin problema)
 [*]Coexiste sin problemas con [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] (el mod hermano de este para las armas únicas de Odyssey): usan identificadores distintos y filtros de características complementarios, así que ambos pueden funcionar juntos
 [*]Compatible de forma automática con la mayoría de los mods que añaden nuevas armas vinculadas o nuevas características, como [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2863308112]More Persona Traits[/url]. No usa referencias fijas a defs
 [*]Las mesas de trabajo de otros mods que heredan las recetas de la mesa de ensamblaje (RecipeInheritanceExtension de VEF, como la mesa de ensamblaje compacta de VFE) se detectan automáticamente
@@ -82,9 +82,6 @@ R: Sí. Cada cambio de característica o cosmético es un trabajo de fabricació
 
 [b]P: ¿Qué pasa con el vínculo de un arma ya vinculada?[/b]
 R: Añadir la característica "liberal" o revertir un arma vinculada a su forma base rompe el vínculo: en ambos casos se muestra antes un aviso de confirmación.
-
-[b]P: ¿Esto se ha hecho con ayuda de LLM?[/b]
-R: Parte del código repetitivo y la mayoría de las traducciones. Soy ingeniero de software de profesión y llevo 25 años escribiendo código. Todo el código se revisa y se prueba a mano; de todos los informes de errores y conflictos entre mods me ocupo personalmente, en la medida en que el tiempo y los detalles aportados lo permiten. Todas las ilustraciones están encargadas a artistas humanos, hechas a mano en Krita, o ambas cosas.
 
 
 [h2]Enlaces[/h2]

@@ -1,7 +1,7 @@
 Armes intelligentes libérées
 
 [h1]À propos[/h1]
-Les marchands de l'empire brisé et les quêtes ne vous donnent jamais la conscience que vous voulez. Vous pouvez désormais combler cet écart : à l'atelier de fabrication, avec un verrouillage par schéma technique, des coûts en composants, et des paramètres d'équilibrage qui font que tout reste mérité.
+Les commerçants impériaux et les quêtes ne vous donnent jamais la conscience que vous voulez. Vous pouvez désormais combler cet écart : à l'atelier de fabrication, avec un verrouillage par schéma technique, des coûts en composants, et des paramètres d'équilibrage qui font que tout reste mérité.
 
 [hr][/hr]
 [h2]Personnalisation des traits[/h2]
@@ -17,7 +17,7 @@ Les traits d'une arme intelligente sont des facettes de la personnalité de sa c
 [list]
 [*]Le premier trait ajouté ou le dernier trait retiré coûte ou rembourse exactement un noyau IA de personnalité
 [*]Tout autre changement coûte des composants avancés dans les deux sens, ajouts comme retraits : la reprogrammation est destructive, sans remboursement
-[*]Le nombre de composants augmente avec la qualité de l'arme au-delà d'un seuil configurable. La page des paramètres affiche un tableau des coûts
+[*]Le nombre de composants augmente avec la qualité de l'arme au-delà d'un seuil configurable. La page des paramètres affiche un tableau des coûts en direct
 [*]Aperçu du coût en temps réel avant de valider
 [/list]
 
@@ -82,9 +82,6 @@ R : Oui. Chaque changement de trait ou cosmétique est une tâche de fabrication
 
 [b]Q : Qu'arrive-t-il au lien d'une arme liée ?[/b]
 R : Ajouter le trait de porteur libre, ou ramener une arme intelligente liée à sa forme de base, rompt le lien. Les deux cas affichent d'abord un avertissement de confirmation.
-
-[b]Q : Est-ce que tout ça a été fait avec l'aide de LLM ?[/b]
-R : Une partie du code répétitif, et la plupart des traductions. Je suis ingénieur logiciel de métier et j'écris du code depuis 25 ans. Tout le code est relu et testé à la main ; tous les rapports de bogues et conflits entre mods font l'objet d'un suivi personnel, quand le temps et les détails le permettent. Toutes les illustrations sont soit commandées à des artistes humains, soit réalisées à la main dans Krita, soit les deux.
 
 
 [h2]Liens[/h2]
