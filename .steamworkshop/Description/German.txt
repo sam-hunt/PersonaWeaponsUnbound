@@ -1,7 +1,7 @@
 Personawaffen entfesselt
 
 [h1]Über diese Mod[/h1]
-Händler des Imperiums und Quests geben dir nie die Persona, die du wirklich willst. Jetzt kannst du diese Lücke schließen: am Fabrikationstisch, mit Techplänen als Voraussetzung, Bauteilkosten und Balance-Einstellungen, damit du dir jede Persona erst verdienen musst.
+Händler des Imperiums und Quests geben dir nie die Persona, die du wirklich willst. Mit dieser Mod können deine Kolonisten Personawaffen am Fabrikationstisch neu programmieren, gegen einen angemessenen Aufwand an Forschung und Hightech-Bauteilen, den du in den Mod-Einstellungen vollständig anpassen kannst.
 
 [hr][/hr]
 [h2]Merkmalsanpassung[/h2]
@@ -9,7 +9,7 @@ Händler des Imperiums und Quests geben dir nie die Persona, die du wirklich wil
 [*]Füge am Fabrikationstisch Merkmale von Personawaffen hinzu oder entferne sie
 [*]Verwandle ein Basis-Monoschwert, ein Basis-Plasmaschwert oder einen Basis-Zeushammer in seine Personaform, indem du das erste Merkmal hinzufügst und einen Personakern einbaust
 [*]Entferne alle Merkmale, um eine Personawaffe in ihre Basisform zurückzuverwandeln. Der Kern wird erstattet
-[*]Vollständige Vanilla-Validierung: Die Obergrenze für Merkmale, Konflikte durch Ausschluss-Tags und Merkmale, die nicht allein stehen dürfen, werden durchgehend berücksichtigt
+[*]Die Obergrenze für die Merkmalsanzahl und Konflikte zwischen Merkmalen werden standardmäßig wie in Vanilla erzwungen. Die Einschränkungen für alleinstehende Merkmale sind standardmäßig aus und lassen sich in den Mod-Einstellungen einschalten
 [/list]
 
 [h2]Kosten der Neuprogrammierung[/h2]
@@ -17,7 +17,7 @@ Merkmale einer Personawaffe sind Facetten der Persönlichkeit ihrer Persona, kei
 [list]
 [*]Das erste Merkmal kostet genau einen Personakern, beim Entfernen des letzten bekommst du ihn zurück
 [*]Jede weitere Änderung kostet Hightech-Bauteile, beim Hinzufügen wie beim Entfernen. Die Neuprogrammierung ist destruktiv, es gibt keine Erstattung
-[*]Ab einer einstellbaren Schwelle steigt die Anzahl der Bauteile mit der Waffenqualität; die Einstellungsseite zeigt eine Live-Kostentabelle
+[*]Ab einer einstellbaren Schwelle steigt die Anzahl der Bauteile mit der Waffenqualität. Die Einstellungsseite zeigt eine Live-Kostentabelle
 [*]Kostenvorschau in Echtzeit, bevor du bestätigst
 [/list]
 
@@ -78,7 +78,7 @@ A: Wenn die Mod Personawaffen über Vanillas CompBladelinkWeapon-System hinzufü
 A: Das liegt bei dir. Die Standardeinstellungen setzen Forschung, einen Techplan und spürbare Bauteilkosten voraus. Soll es schwerer sein, erhöhe die Bauteilkosten. Soll es leichter sein, senke sie oder überspringe die Forschung ganz. Deine Kolonie, deine Regeln.
 
 [b]F: Kann ich eine Anpassung gefahrlos unterbrechen?[/b]
-A: Ja. Jede Änderung an Merkmalen oder an der Erscheinung ist ein eigener Arbeitsschritt. Beim Unterbrechen gehen keine Ressourcen verloren; unfertige Arbeit wird einfach abgebrochen.
+A: Ja. Jede Änderung an Merkmalen oder an der Erscheinung ist ein eigener Arbeitsschritt. Beim Unterbrechen gehen keine Ressourcen verloren. Unfertige Arbeit wird einfach abgebrochen.
 
 [b]F: Was passiert mit der Bindung einer gebundenen Waffe?[/b]
 A: Das Hinzufügen des Merkmals 'frei schwingend' oder das Zurückverwandeln einer gebundenen Personawaffe in ihre Basisform löst die Bindung. In beiden Fällen wird zuerst eine Bestätigungswarnung angezeigt.

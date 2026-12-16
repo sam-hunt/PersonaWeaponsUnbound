@@ -1,23 +1,23 @@
 Persona Weapons Unbound
 
 [h1]About[/h1]
-Empire traders and quests never give you the persona you want. Now you can close the gap: at the fabrication bench, with techprint gating, component costs, and balance settings that keep it feeling earned.
+Empire traders and quests never give you the persona you want. This mod lets your colonists reprogram persona weapons at the fabrication bench, for a fair cost in research and advanced components that you can fully adjust in mod settings.
 
 [hr][/hr]
 [h2]Trait Customization[/h2]
 [list]
 [*]Add and remove bladelink traits at the fabrication bench
-[*]Convert a base monosword/plasmasword/zeushammer into its persona variant by adding its first trait, installing an AI persona core
+[*]Convert a base monosword/plasmasword/zeushammer into its persona variant by adding its first trait, installing a persona core
 [*]Remove all traits to revert a persona weapon back to its base form, refunding the core
-[*]Full vanilla validation: max trait count, exclusion-tag conflicts, and sole-trait restrictions are all enforced
+[*]Vanilla's trait count limit and trait conflicts are enforced by default. Its lone trait restrictions can be switched on in mod settings
 [/list]
 
 [h2]Reprogramming Costs[/h2]
 Bladelink traits are facets of the persona's personality, not bolt-on parts. Changing them means forcefully reprogramming the persona with advanced components that burn out in the process.
 [list]
-[*]First trait / last trait costs or refunds exactly one AI persona core
+[*]First trait / last trait costs or refunds exactly one persona core
 [*]Every other change costs advanced components in both directions - additions and removals - reprogramming is destructive, there are no refunds
-[*]Component count scales with weapon quality above a configurable threshold; the settings page shows a live cost table
+[*]Component count scales with weapon quality above a configurable threshold. The settings page shows a live cost table
 [*]Real-time cost preview before you commit
 [/list]
 
@@ -78,7 +78,7 @@ A: If the mod adds persona weapons using vanilla's CompBladelinkWeapon system, t
 A: That's up to you. The default settings require research, a techprint, and meaningful component costs. If you want it harder, raise the component costs. If you want it easier, wind them down or skip the research entirely. Your colony, your rules.
 
 [b]Q: Can I interrupt a customization job safely?[/b]
-A: Yes. Each trait or cosmetic change is a separate crafting job. Interrupting won't lose resources; unfinished work is simply cancelled.
+A: Yes. Each trait or cosmetic change is a separate crafting job. Interrupting won't lose resources. Unfinished work is simply cancelled.
 
 [b]Q: What happens to a bonded weapon's bond?[/b]
 A: Adding the free-wielding trait or reverting a bonded persona weapon to its base form severs the bond - both cases show a confirmation warning first.

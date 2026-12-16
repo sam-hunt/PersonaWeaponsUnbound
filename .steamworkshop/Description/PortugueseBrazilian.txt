@@ -1,7 +1,7 @@
 Armas persona liberadas
 
 [h1]Sobre[/h1]
-Os comerciantes imperiais e as missões nunca lhe dão a persona que você quer. Agora você pode preencher essa lacuna na bancada de fabricação, com exigência de projetos técnicos, custos em componentes e configurações de equilíbrio que fazem tudo parecer merecido.
+Os comerciantes imperiais e as missões nunca lhe dão a persona que você quer. Este mod permite que seus colonos reprogramem armas persona na bancada de fabricação, por um preço razoável em pesquisa e componentes avançados, totalmente ajustável nas configurações do mod.
 
 [hr][/hr]
 [h2]Personalização de Traços[/h2]
@@ -9,7 +9,7 @@ Os comerciantes imperiais e as missões nunca lhe dão a persona que você quer.
 [*]Adicione e remova traços de armas persona na bancada de fabricação
 [*]Converta uma espada monomolecular, espada de plasma ou martelo de zeus base em sua variante persona ao adicionar seu primeiro traço, instalando um núcleo de personalidade IA
 [*]Remova todos os traços para reverter uma arma persona à sua forma base, reembolsando o núcleo
-[*]Validação completa do jogo original: o número máximo de traços, os conflitos de tags de exclusão e as restrições de traço isolado são todos aplicados
+[*]O limite de quantidade de traços e os conflitos de traços do jogo original são aplicados por padrão. As restrições de traço isolado podem ser ativadas nas configurações do mod
 [/list]
 
 [h2]Custos de Reprogramação[/h2]

@@ -1,7 +1,7 @@
 Armes intelligentes libérées
 
 [h1]À propos[/h1]
-Les commerçants impériaux et les quêtes ne vous donnent jamais la conscience que vous voulez. Désormais, façonnez-la vous-même à l'atelier de fabrication : un schéma technique à obtenir, des coûts en composants et des paramètres d'équilibrage pour que chaque arme reste méritée.
+Les commerçants impériaux et les quêtes ne vous donnent jamais la conscience que vous voulez. Ce mod permet à vos colons de reprogrammer les armes intelligentes à l'atelier de fabrication, pour un coût raisonnable en recherche et en composants avancés, entièrement réglable dans les paramètres du mod.
 
 [hr][/hr]
 [h2]Personnalisation des traits[/h2]
@@ -9,7 +9,7 @@ Les commerçants impériaux et les quêtes ne vous donnent jamais la conscience 
 [*]Ajoutez et retirez des traits d'arme intelligente à l'atelier de fabrication
 [*]Convertissez une épée mono-moléculaire, une épée plasmique ou un marteau de Zeus de base en sa variante intelligente en lui ajoutant son premier trait, ce qui installe un noyau IA de personnalité
 [*]Retirez tous les traits pour ramener une arme intelligente à sa forme de base, ce qui rembourse le noyau
-[*]Toutes les règles du jeu de base sont appliquées : nombre maximal de traits, traits incompatibles et restrictions sur les traits seuls
+[*]La limite du nombre de traits et les traits incompatibles du jeu de base sont appliqués par défaut. Les restrictions sur les traits seuls sont désactivées par défaut et peuvent être activées dans les paramètres du mod
 [/list]
 
 [h2]Coûts de reprogrammation[/h2]
@@ -78,7 +78,7 @@ R : Si le mod utilise le système CompBladelinkWeapon du jeu de base, ses armes 
 R : Cela dépend de vous. Les paramètres par défaut exigent de la recherche, un schéma technique et des coûts en composants significatifs. Pour plus de difficulté, augmentez les coûts en composants. Pour plus de facilité, réduisez-les ou ignorez la recherche entièrement. Votre colonie, vos règles.
 
 [b]Q : Puis-je interrompre une tâche de personnalisation sans risque ?[/b]
-R : Oui. Chaque changement de trait ou cosmétique est une tâche de fabrication distincte. Interrompre ne fait perdre aucune ressource ; le travail non terminé est simplement annulé.
+R : Oui. Chaque changement de trait ou cosmétique est une tâche de fabrication distincte. Interrompre ne fait perdre aucune ressource. Le travail non terminé est simplement annulé.
 
 [b]Q : Qu'arrive-t-il au lien d'une arme liée ?[/b]
 R : Ajouter le trait de porteur libre, ou ramener une arme intelligente liée à sa forme de base, rompt le lien. Les deux cas affichent d'abord un avertissement de confirmation.
