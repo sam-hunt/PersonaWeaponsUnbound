@@ -235,9 +235,14 @@ namespace PersonaWeaponsUnbound
         // op's settings slider (no quality scaling, unlike trait changes;
         // never refunded). Empty list when the slider is 0 — a free wipe
         // still runs. Mirrors TraitCostUtility.GetChangeCost's cost-list
-        // shape.
-        private static List<ThingDefCountClass> MemoryWipeCost(MemoryOpKind kind)
+        // shape. An instance method for the god-mode check: always empty
+        // there, one of the three places costs enter the dialog (see
+        // ChangeCost).
+        private List<ThingDefCountClass> MemoryWipeCost(MemoryOpKind kind)
         {
+            if (godMode)
+                return new List<ThingDefCountClass>();
+
             int componentCount;
             switch (kind)
             {

@@ -12,9 +12,10 @@ namespace PersonaWeaponsUnbound
     //
     //   .Haul.cs     - pickup/unload routing, drop-cell selection,
     //                  placedIngredients population (TrackAndReservePlaced)
-    //   .Work.cs     - placedIngredients/refundLedger reads + writes,
-    //                  per-op trait/cosmetics mutation, base<->persona
-    //                  def conversion
+    //   .Work.cs     - placedIngredients/refundLedger reads + writes
+    //                  around each op; the weapon mutation itself is
+    //                  CustomizationApplier, shared with the dev god-mode
+    //                  edit, whose job-cancelling hooks also live here
     //   .Recovery.cs - end-of-job cleanup: drop unloaded inventory, queue
     //                  Equip/TakeInventory follow-up so the weapon returns
     //                  to where it started
@@ -101,8 +102,8 @@ namespace PersonaWeaponsUnbound
         }
 
         // Records the standard "ingredients lost mid-customization" bail message
-        // for the given op. Used by the precheck toil and by the per-op consume
-        // paths in ApplyOperation. The op label is null-safe:
+        // for the given op. Used by the precheck toil and by the per-op payment
+        // in ApplyOperationInner. The op label is null-safe:
         // trait ops name their trait, memory ops (which carry no trait) name
         // the generic "memory wipe" label.
         private void RecordShortfallBail(CustomizationOp op)

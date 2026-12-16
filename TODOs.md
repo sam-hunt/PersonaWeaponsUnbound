@@ -9,12 +9,13 @@
 - Mod settings window (reworked 2026-12-16, not yet seen in-game): rows sit one step in from their headings with even gaps, the cost table lines up with them, and every checkbox and slider tooltip ends with its default (enabled in green, disabled in red).
 - Locked settings rows: without Vanilla Expanded Framework, "Enable the Texture tab" is grey, unticked and ends "(requires Vanilla Expanded Framework)" in orange. Without Vanilla Skills Expanded, the expertise radio is grey and ends "(requires Vanilla Skills Expanded)" in yellow, and with it but without Ideology the hacking one ends "(requires Ideology)". With the mods active the suffixes are gone and the rows work. A stored choice survives the mod being removed and added back.
 - Job strings in the inspect pane start with a capital ("Customizing ...") although the English is now lowercase.
+- Dev god-mode edit (ported from UWU `4218858` and `5ee1803` on 2026-12-16, built and unit-tested only): with dev mode and god mode on, a ground weapon shows an iconless "DEV: Customize" gizmo after the real one, alone on a weapon whose real gizmo is hidden, and not in a multi-select. Its dialog shows no costs, lists undiscovered traits, and Confirm applies at once. Check base to persona and back (selection and the forbidden flag follow the new weapon, a VPWE skin is kept), a rename, a restyle, both memory wipes, and a bonded weapon reverted to base (warning first, then the bond is gone from the pawn). Run it on a weapon a colonist is mid-customizing: that job stops, and after a bond wipe the pawn does not re-equip it.
+- Real job flow after the applier refactor (same port, no test covers it): add and remove traits across the base and persona boundary with a rename, a restyle and each memory wipe, and confirm costs are paid, the persona core refund arrives, and a pawn who wore the weapon leaves it on the bench after a bond wipe.
 
 ## Ports from Unique Weapons Unbound
 
 Scanned 2026-12-16 up to UWU `10ea930`. Hashes are UWU commits. Not applicable: `17ecc03`, `c4630c5`, `fc2f28a`, `88347e3`.
 
-- **Free instant customize for dev god mode** (`4218858`, `5ee1803`): a separate iconless DEV: gizmo beside the real one, and the per-op weapon mutation moved out of `JobDriver_CustomizeWeapon` into a shared applier. PWU's bond, memory wipe and VPWE restyle ops need care.
 - **Trait limit by quality** (`cd03968`, `10ea930`): decide the design first. UWU's 0 to 4 scale does not fit PWU's cap, which follows `CompBladelinkWeapon.TraitsRange` (2 in vanilla, changed by More Persona Traits).
 
 ## Workshop

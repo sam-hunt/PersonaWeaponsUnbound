@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using PersonaWeaponsUnbound.HaulPlanning;
 using RimWorld;
@@ -212,9 +213,10 @@ namespace PersonaWeaponsUnbound
         }
 
         // Commits the staged customization: auto-generates a name if needed, builds
-        // the spec, reserves ingredients synchronously (while forcePause holds the
-        // game still — so what the player saw is what they get), hands the spec to
-        // the running job driver, and closes. Invoked directly on confirm, or via a
+        // the spec, then either applies it on the spot (god mode) or reserves
+        // ingredients synchronously (while forcePause holds the game still — so
+        // what the player saw is what they get), hands the spec to the running
+        // job driver, and closes. Invoked directly on confirm, or via a
         // confirmation dialog when the change severs a bond.
         private void CommitCustomization()
         {
@@ -232,6 +234,12 @@ namespace PersonaWeaponsUnbound
             // priced by the same sequential simulation as the live preview
             // (BuildOperations), so what the player saw is what they're charged.
             var spec = BuildCustomizationSpec();
+
+            if (godMode)
+            {
+                ApplyGodModeEdit(spec);
+                return;
+            }
 
             // Explicit CurJob null guard: in a single-player session forcePause
             // + absorbInputAroundWindow makes this impossible, but RimWorld
@@ -266,6 +274,25 @@ namespace PersonaWeaponsUnbound
             // the consumeSpec toil — autosave landing in that gap would
             // otherwise orphan a confirmed customization.
             ((JobDriver_CustomizeWeapon)pawn.jobs.curDriver).SetSpec(spec);
+            Close();
+        }
+
+        // God-mode Confirm: applies the spec to the weapon on the spot, with
+        // no pawn, job or payment. Dev-only, so a failure is a Log.Error (which
+        // opens the log window in dev mode) rather than a player message. The
+        // dialog closes either way; a failed op can leave the weapon partly
+        // edited.
+        private void ApplyGodModeEdit(CustomizationSpec spec)
+        {
+            try
+            {
+                CustomizationApplier.ApplyInstantly(weapon, spec);
+            }
+            catch (Exception ex)
+            {
+                Log.Error("[Persona Weapons Unbound] God-mode customization failed for "
+                    + weapon?.def?.defName + "; the weapon may be partly edited: " + ex);
+            }
             Close();
         }
 

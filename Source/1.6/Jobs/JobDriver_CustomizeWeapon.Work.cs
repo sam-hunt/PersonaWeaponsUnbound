@@ -8,13 +8,13 @@ using Verse.AI;
 namespace PersonaWeaponsUnbound
 {
     // Work phase: ledger reads/writes against placedIngredients (populated
-    // by the Haul phase) and the refundLedger float credits, then per-op
-    // mutation of the weapon Thing. Pays each op's cost from the ledger
-    // before applying the trait/rename/memory-wipe change, and converts
-    // base<->persona atomically when the trait count crosses the 0<->1
-    // boundary. A throw inside an op bails the whole job rather than
-    // continuing onto the next op (which could blow trait limits or
-    // depend on a refund credit that never materialised).
+    // by the Haul phase) and the refundLedger float credits, around the
+    // per-op mutation of the weapon Thing. Pays each op's cost from the
+    // ledger, then hands the trait/rename/memory-wipe/restyle change (and
+    // the base<->persona conversion when the trait count crosses the 0<->1
+    // boundary) to CustomizationApplier. A throw inside an op bails the
+    // whole job rather than continuing onto the next op (which could blow
+    // trait limits or depend on a refund credit that never materialised).
     public partial class JobDriver_CustomizeWeapon
     {
         // Consumes resources from the tracked placedIngredients list rather than
@@ -212,196 +212,119 @@ namespace PersonaWeaponsUnbound
 
         private void ApplyOperationInner(CustomizationOp op)
         {
-            switch (op.type)
+            // Pay the cost first, before any mutation (def conversion, trait
+            // add or removal, memory wipe) can leave a partial state: placed
+            // ingredients may have been destroyed since the precheck (fire,
+            // explosion, deterioration). Trait and memory ops carry a cost
+            // (empty for the boundary-crossing removal, which refunds the
+            // persona core instead, §6); Rename and Restyle carry none, which
+            // TryConsumeOpCost passes straight through.
+            if (!TryConsumeOpCost(op.cost))
             {
-                case OpType.RemoveTrait:
-                    // Non-boundary removals carry a component cost (op.cost is empty
-                    // for the boundary-crossing removal that refunds the persona core
-                    // instead — §6). Pay it before removing the trait so a placed-
-                    // ingredient shortfall can't leave the trait already gone with no
-                    // payment recorded.
-                    if (!TryConsumeOpCost(op.cost))
-                    {
-                        RecordShortfallBail(op);
-                        EndJobWith(JobCondition.Incompletable);
-                        return;
-                    }
+                RecordShortfallBail(op);
+                EndJobWith(JobCondition.Incompletable);
+                return;
+            }
 
-                    WeaponModificationUtility.RemoveTrait(weapon, op.trait);
+            // The mutation itself is shared with the dev god-mode edit; see
+            // CustomizationApplier. This job's parts arrive as the callbacks.
+            CustomizationApplier.ApplyOp(
+                weapon, op, spec?.vpweTexPaths, PWU_Mod.Settings.allowDefConversion,
+                onConverted: AdoptConvertedWeapon,
+                onTraitRemoved: () => CreditRefund(op),
+                onBondWiped: NotifyBondWiped);
+        }
 
-                    // Credit refund to the virtual ledger atomically with the removal.
-                    // Under the persona cost model the only refund is the whole AI
-                    // persona core paid on a boundary-crossing removal (§6) — no
-                    // rates or multipliers to apply, so the op's raw refund count
-                    // is credited as-is.
-                    if (op.refund != null)
-                    {
-                        foreach (ThingDefCountClass refund in op.refund)
-                        {
-                            if (refundLedger.ContainsKey(refund.thingDef))
-                                refundLedger[refund.thingDef] += refund.count;
-                            else
-                                refundLedger[refund.thingDef] = refund.count;
-                        }
-                    }
-
-                    // If removing the last trait, convert persona→base atomically
-                    CompBladelinkWeapon removeComp = weapon.TryGetComp<CompBladelinkWeapon>();
-                    if (removeComp?.TraitsListForReading.Count == 0
-                        && PWU_Mod.Settings.allowDefConversion)
-                    {
-                        ThingDef baseDef = WeaponRegistry.GetBaseVariant(weapon.def);
-                        if (baseDef != null)
-                            ConvertWeaponInPlace(baseDef);
-                    }
-                    break;
-
-                case OpType.Rename:
-                    if (weapon.TryGetComp<CompBladelinkWeapon>() != null)
-                    {
-                        if (op.nameToApply != null)
-                            WeaponModificationUtility.SetName(weapon, op.nameToApply);
-                    }
-                    break;
-
-                case OpType.AddTrait:
-                    // Pay the cost first — if placed ingredients have been destroyed
-                    // (fire, explosion, deterioration), abort cleanly before any
-                    // mutation (def conversion, trait add) leaves a partial state.
-                    if (!TryConsumeOpCost(op.cost))
-                    {
-                        RecordShortfallBail(op);
-                        EndJobWith(JobCondition.Incompletable);
-                        return;
-                    }
-
-                    // If weapon is currently base, convert base→persona first.
-                    // AddTrait then bonds naturally on next equip (biocodeOnEquip);
-                    // the fresh persona weapon must not be pre-bonded (spec §4).
-                    if (!WeaponRegistry.IsPersonaWeapon(weapon.def) && PWU_Mod.Settings.allowDefConversion)
-                    {
-                        ThingDef personaDef = WeaponRegistry.GetPersonaVariant(weapon.def);
-                        if (personaDef != null)
-                            ConvertWeaponInPlace(personaDef);
-                    }
-
-                    WeaponModificationUtility.AddTrait(weapon, op.trait);
-
-                    // Apply a bundled rename (merged from a Rename op that would
-                    // have been a no-op when the weapon was in base state)
-                    if (weapon.TryGetComp<CompBladelinkWeapon>() != null)
-                    {
-                        if (op.nameToApply != null)
-                            WeaponModificationUtility.SetName(weapon, op.nameToApply);
-                    }
-                    break;
-
-                case OpType.WipeMemory:
-                    // Pay the flat component cost first, mirroring the trait ops.
-                    if (!TryConsumeOpCost(op.cost))
-                    {
-                        RecordShortfallBail(op);
-                        EndJobWith(JobCondition.Incompletable);
-                        return;
-                    }
-
-                    CompBladelinkWeapon memoryComp = weapon.TryGetComp<CompBladelinkWeapon>();
-
-                    // defensive; op is only built for persona final states
-                    if (memoryComp == null)
-                        break;
-
-                    switch (op.memoryOp)
-                    {
-                        case MemoryOpKind.WipeBonding:
-                            if (memoryComp.Biocoded)
-                            {
-                                // severs bond, fires Notify_Unbonded per trait, strips bonded hediffs,
-                                // resets lastKillTick (kill memory goes with the bond); biocodeOnEquip
-                                // then re-arms bond-on-next-equip
-                                memoryComp.UnCode();
-
-                                // A pawn who walked in wearing this weapon had it auto-
-                                // queued to reequip; wiping the bond mid-job means an
-                                // auto-reequip would just re-bond it right back, defeating
-                                // the point of the wipe. Once the wipe actually lands,
-                                // leave the weapon on the bench instead. If the job gets
-                                // interrupted before this op runs, returnMode is untouched
-                                // and the pawn reequips as normal.
-                                if (returnMode == WeaponReturnMode.Reequip)
-                                    returnMode = WeaponReturnMode.LeaveOnWorkbench;
-                            }
-                            break;
-                        case MemoryOpKind.WipeKillTracker:
-                            // D18: "cleared" means a fresh kill clock while still
-                            // bonded (TicksAbs — same 20-day grace D9 grants when
-                            // adding NeedKill; −1 would risk an instant kill-thirst
-                            // mood hit), or vanilla's −1 init state when unbonded
-                            // (a freewielder that has killed).
-                            WeaponModificationUtility.LastKillTickField?.SetValue(memoryComp,
-                                memoryComp.Biocoded ? Find.TickManager.TicksAbs : -1);
-                            break;
-                    }
-                    break;
-
-                case OpType.Restyle:
-                    // Marker op — the payload rides spec.vpweTexPaths, not this
-                    // op (see OpType.Restyle's doc comment). No cost to pay.
-                    // Null-safe/no-op on a weapon with no VPWE/VEF comp (base
-                    // weapon, or VPWE/VEF absent) or when nothing was staged;
-                    // ApplyTexPaths now also dirties the map mesh itself when
-                    // the weapon is spawned, so a live re-texture renders
-                    // immediately without any extra plumbing here.
-                    VPWEIntegration.ApplyTexPaths(weapon, spec?.vpweTexPaths);
-                    break;
+        // Credits a removal's refund to the virtual ledger atomically with the
+        // removal. Under the persona cost model the only refund is the whole
+        // persona core paid on a boundary-crossing removal (§6): no rates or
+        // multipliers to apply, so the op's raw refund count is credited as-is.
+        private void CreditRefund(CustomizationOp op)
+        {
+            if (op.refund == null)
+                return;
+            foreach (ThingDefCountClass refund in op.refund)
+            {
+                if (refundLedger.ContainsKey(refund.thingDef))
+                    refundLedger[refund.thingDef] += refund.count;
+                else
+                    refundLedger[refund.thingDef] = refund.count;
             }
         }
 
-        // Converts the weapon to a different ThingDef in-place (base<->persona).
-        // Destroys the current weapon, spawns a new one at the same position,
-        // and updates reservations. Called atomically within an ApplyOperation
-        // step when a trait change crosses the 0<->1 boundary.
-        private void ConvertWeaponInPlace(ThingDef targetDef)
+        // Takes over the replacement weapon a base<->persona conversion just
+        // spawned in place of the old one: moves the reservations across and
+        // repoints the driver at it.
+        private void AdoptConvertedWeapon(Thing newWeapon)
         {
-            // Downgrade (persona→base): sever the bond BEFORE the def swap while
-            // the old weapon still exists, so UnCode clears the coded pawn's
-            // bondedWeapon back-reference and biocode fields (spec §4). Biocode
-            // state is never carried onto the new base weapon. On an upgrade the
-            // old weapon has no CompBladelinkWeapon, so this is skipped.
-            CompBladelinkWeapon oldBladelink = weapon.TryGetComp<CompBladelinkWeapon>();
-            oldBladelink?.UnCode();
-
-            Thing newWeapon = WeaponDefConversion.ConvertWeaponDef(weapon, targetDef);
-
-            // Preserve the weapon's VPWE/VEF skin across the swap: a fresh persona
-            // Thing would otherwise roll a new random skin on first render. Applied
-            // before spawn so the first composition uses these paths. No-op on a
-            // base target (no comp), when VPWE/VEF is absent, or when nothing was
-            // captured (non-VPWE weapon). See VPWEIntegration.
-            VPWEIntegration.ApplyTexPaths(newWeapon, spec?.vpweTexPaths);
-
-            IntVec3 pos = weapon.Position;
-            Map map = weapon.Map;
-
-            // Transfer relic status and authored art BEFORE destroying the old
-            // weapon: relic transfer keeps Thing.Destroy() from firing
-            // Notify_ThingLost on the precept, and art transfer hands off the
-            // TaleReference before PostDestroy would tear it down.
-            WeaponDefConversion.TransferRelicStatus(weapon, newWeapon);
-            WeaponDefConversion.TransferArt(weapon, newWeapon);
-
-            if (weapon.Spawned)
-                weapon.Destroy();
-            else if (!weapon.Destroyed)
-                weapon.Destroy();
-
-            GenSpawn.Spawn(newWeapon, pos, map);
             pawn.Reserve(newWeapon, job);
             pawn.Map.physicalInteractionReservationManager.Reserve(pawn, job, newWeapon);
             weapon = newWeapon;
             // Keep the job target in sync with the live weapon: a save taken
             // after a conversion must not scribe targetB as a destroyed ref.
             job.SetTarget(WeaponIndex, newWeapon);
+        }
+
+        // A bond memory wipe just severed the weapon's bond, in this job's own
+        // op or in a god-mode edit made while the job was running. A pawn who
+        // walked in wearing this weapon had it auto-queued to reequip, and an
+        // auto-reequip would just re-bond it right back, defeating the point
+        // of the wipe. Once the wipe has actually landed, leave the weapon on
+        // the bench instead. If the job is interrupted before the wipe runs,
+        // returnMode is untouched and the pawn reequips as normal.
+        internal void NotifyBondWiped()
+        {
+            if (returnMode == WeaponReturnMode.Reequip)
+                returnMode = WeaponReturnMode.LeaveOnWorkbench;
+        }
+
+        // --- Dev god-mode edit (CustomizationApplier.ApplyInstantly) ---
+
+        // Every customization job currently running against this weapon,
+        // from the walk to a ground weapon through to the work loop. Queued
+        // jobs are left out, ours and the Equip/TakeInventory a previous
+        // interruption queued alike: they hold no spec to go stale, and if
+        // the edit converts the def they find their target destroyed when
+        // they start and end there (a queued customization reports the
+        // weapon as lost). Accepted for a dev-only edit.
+        internal static List<JobDriver_CustomizeWeapon> ActiveOn(Thing weapon)
+        {
+            var result = new List<JobDriver_CustomizeWeapon>();
+            Map map = weapon.MapHeld;
+            if (map == null)
+                return result;
+
+            IReadOnlyList<Pawn> pawns = map.mapPawns.AllPawnsSpawned;
+            for (int i = 0; i < pawns.Count; i++)
+            {
+                if (pawns[i].jobs?.curDriver is JobDriver_CustomizeWeapon driver
+                    && driver.job?.GetTarget(WeaponIndex).Thing == weapon)
+                {
+                    result.Add(driver);
+                }
+            }
+            return result;
+        }
+
+        // A god-mode edit replaced the weapon Thing under this job. Follow it
+        // so the interruption that comes next cleans up against the live
+        // weapon. The field stays null before the acquire toil has set it, as
+        // everywhere else in the driver.
+        internal void RetargetWeapon(Thing newWeapon)
+        {
+            if (weapon != null)
+                weapon = newWeapon;
+            job.SetTarget(WeaponIndex, newWeapon);
+        }
+
+        // Cancels this job because a god-mode edit changed the weapon under
+        // it. An ordinary forced interruption, so the finish action runs as
+        // for a draft or a cancel: carried ingredients are dropped, refunds
+        // already earned are spawned, and the weapon's return is queued.
+        internal void InterruptForInstantEdit()
+        {
+            if (pawn.jobs?.curDriver == this)
+                pawn.jobs.EndCurrentJob(JobCondition.InterruptForced);
         }
     }
 }

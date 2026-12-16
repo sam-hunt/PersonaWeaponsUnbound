@@ -14,9 +14,8 @@ namespace PersonaWeaponsUnbound
         // VPWE/VEF unified texture tab: a marker op only — carries no trait,
         // no cost, no refund. The actual payload rides
         // CustomizationSpec.vpweTexPaths, not this op;
-        // JobDriver_CustomizeWeapon.ApplyOperationInner just re-applies
-        // that field via VPWEIntegration.ApplyTexPaths when it sees this
-        // op type. Staged by Dialog_WeaponCustomization.BuildOperations
+        // CustomizationApplier.ApplyOp just re-applies that field via
+        // VPWEIntegration.ApplyTexPaths when it sees this op type. Staged by Dialog_WeaponCustomization.BuildOperations
         // whenever the Texture tab's selection diverges from the weapon's
         // original skin (see Dialog_WeaponCustomization.Texture.cs's
         // TextureChanged).
@@ -63,7 +62,9 @@ namespace PersonaWeaponsUnbound
     // JobDriver_CustomizeWeapon. The dialog writes this directly to the
     // driver's spec field on confirm via JobDriver_CustomizeWeapon.SetSpec,
     // so the (scribed) field carries it across save/reload taken in the
-    // gap between the dialog's Close() and the consumeSpec toil.
+    // gap between the dialog's Close() and the consumeSpec toil. The dev
+    // god-mode dialog hands it to CustomizationApplier.ApplyInstantly
+    // instead, with every cost and refund list empty.
     public class CustomizationSpec : IExposable
     {
         // Ordered operations: removals -> rename -> additions -> memory wipe.

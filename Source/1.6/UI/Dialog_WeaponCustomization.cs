@@ -50,6 +50,11 @@ namespace PersonaWeaponsUnbound
         private readonly Pawn pawn;
         private readonly Thing weapon;
         private readonly Building_WorkTable workbench;
+        // Dev-only god mode, fixed at construction (never re-read from
+        // DebugSettings). Changes: no pawn or workbench (both null), nothing
+        // costs anything, the progression filter is off, def conversion is
+        // always allowed, and Confirm applies the edit instantly.
+        private readonly bool godMode;
         private readonly ThingDef personaDef;
         private readonly ThingDef baseDef; // null if persona weapon has no detected base
         private readonly List<WeaponTraitDef> originalTraits;
@@ -146,7 +151,20 @@ namespace PersonaWeaponsUnbound
 
         public Dialog_WeaponCustomization(
             Pawn pawn, Thing weapon, Building_WorkTable workbench)
+            : this(pawn, weapon, workbench, false)
         {
+        }
+
+        // God-mode flavour: no pawn, no workbench, everything free.
+        public Dialog_WeaponCustomization(Thing weapon)
+            : this(null, weapon, null, true)
+        {
+        }
+
+        private Dialog_WeaponCustomization(
+            Pawn pawn, Thing weapon, Building_WorkTable workbench, bool godMode)
+        {
+            this.godMode = godMode;
             this.pawn = pawn;
             this.weapon = weapon;
             this.workbench = workbench;
@@ -193,7 +211,7 @@ namespace PersonaWeaponsUnbound
             // RHS list can hide traits the player can't yet see and disable traits only
             // available on hostile-held weapons. Snapshot is dialog-lifetime — see
             // availableResources comment for why it can't change while we're open.
-            if (PWU_Mod.Settings.restrictTraitsToDiscovered)
+            if (!godMode && PWU_Mod.Settings.restrictTraitsToDiscovered)
                 progressionPool = TraitProgressionPool.Build();
 
             // Default to hiding negative traits unless the weapon already has one
@@ -223,6 +241,9 @@ namespace PersonaWeaponsUnbound
 
         // --- Computed properties ---
 
+        // God mode always allows def conversion, whatever the setting says.
+        private bool AllowDefConversion => godMode || PWU_Mod.Settings.allowDefConversion;
+
         private ThingDef ResultingDef
         {
             get
@@ -230,7 +251,7 @@ namespace PersonaWeaponsUnbound
                 if (desiredTraits.Count > 0)
                     return personaDef;
                 // No desired traits — revert to base if one exists
-                if (baseDef != null && PWU_Mod.Settings.allowDefConversion)
+                if (baseDef != null && AllowDefConversion)
                     return baseDef;
                 // Persona weapon with no detected base — keep persona def with zero traits.
                 // This handles edge cases where a persona weapon has no base weapon mapping.
@@ -240,7 +261,7 @@ namespace PersonaWeaponsUnbound
 
         // True when weapon will revert to its base def (no traits, base exists).
         // Name controls are disabled in this state.
-        private bool IsRevertedToBase => desiredTraits.Count == 0 && baseDef != null && PWU_Mod.Settings.allowDefConversion;
+        private bool IsRevertedToBase => desiredTraits.Count == 0 && baseDef != null && AllowDefConversion;
 
         // True when the 0<->1 trait-count boundary actually converts the def (a base
         // pairing exists and def conversion is enabled). When false — orphan persona
@@ -248,7 +269,7 @@ namespace PersonaWeaponsUnbound
         // traits, so no change ever crosses the boundary: the persona core is never
         // charged nor refunded and every change is priced as components (spec §6
         // rules 1-2 tie the core strictly to actual def conversion).
-        private bool ConversionAvailable => baseDef != null && PWU_Mod.Settings.allowDefConversion;
+        private bool ConversionAvailable => baseDef != null && AllowDefConversion;
 
         // True when the weapon is currently bonded (biocoded) to a pawn. Drives the
         // NeverBond "severs the bond" warning and the footer bond-severed confirm.
@@ -391,6 +412,26 @@ namespace PersonaWeaponsUnbound
             return count;
         }
 
+        // God-mode choke point. These two plus MemoryWipeCost are the only
+        // places a cost or refund enters the dialog, so returning empty lists
+        // here zeroes everything in god mode and keeps GetAvailableCount
+        // (which dereferences the null pawn) unreachable: every loop that
+        // calls it iterates a cost list. Do not add a cost source that
+        // bypasses them.
+        private List<ThingDefCountClass> ChangeCost(bool crossesBoundary, bool isRemoval)
+        {
+            if (godMode)
+                return new List<ThingDefCountClass>();
+            return TraitCostUtility.GetChangeCost(weapon, crossesBoundary, isRemoval);
+        }
+
+        private List<ThingDefCountClass> ChangeRefund(bool crossesBoundary, bool isRemoval)
+        {
+            if (godMode)
+                return new List<ThingDefCountClass>();
+            return TraitCostUtility.GetChangeRefund(crossesBoundary, isRemoval);
+        }
+
         // Returns the set of insufficient materials if this trait's cost were added
         // on top of the currently committed resources. Accounts for unused refund
         // surplus that can offset the hypothetical trait's cost. Returns null if
@@ -438,7 +479,7 @@ namespace PersonaWeaponsUnbound
         private List<ThingDefCountClass> PreviewAdditionCost(WeaponTraitDef trait)
         {
             bool crossesBoundary = desiredTraits.Count == 0 && ConversionAvailable;
-            return TraitCostUtility.GetChangeCost(weapon, crossesBoundary, isRemoval: false);
+            return ChangeCost(crossesBoundary, isRemoval: false);
         }
 
         // The real cost of a trait already staged as an addition (in desiredTraits,
@@ -451,7 +492,7 @@ namespace PersonaWeaponsUnbound
             List<WeaponTraitDef> stagedAdds = TraitsToAdd.ToList();
             bool crossesBoundary = KeptOriginalsCount == 0 && ConversionAvailable
                 && stagedAdds.Count > 0 && stagedAdds[0] == trait;
-            return TraitCostUtility.GetChangeCost(weapon, crossesBoundary, isRemoval: false);
+            return ChangeCost(crossesBoundary, isRemoval: false);
         }
 
         // Preview cost for removing a still-kept original trait right
@@ -460,7 +501,7 @@ namespace PersonaWeaponsUnbound
         private List<ThingDefCountClass> PreviewRemovalCost(WeaponTraitDef trait)
         {
             bool crossesBoundary = KeptOriginalsCount == 1 && ConversionAvailable;
-            return TraitCostUtility.GetChangeCost(weapon, crossesBoundary, isRemoval: true);
+            return ChangeCost(crossesBoundary, isRemoval: true);
         }
 
         // Preview refund for removing a still-kept original trait right
@@ -468,7 +509,7 @@ namespace PersonaWeaponsUnbound
         private List<ThingDefCountClass> PreviewRemovalRefund(WeaponTraitDef trait)
         {
             bool crossesBoundary = KeptOriginalsCount == 1 && ConversionAvailable;
-            return TraitCostUtility.GetChangeRefund(crossesBoundary, isRemoval: true);
+            return ChangeRefund(crossesBoundary, isRemoval: true);
         }
 
         // Builds the ordered operation list (removals -> rename -> additions ->
@@ -497,8 +538,8 @@ namespace PersonaWeaponsUnbound
                 {
                     type = OpType.RemoveTrait,
                     trait = trait,
-                    cost = TraitCostUtility.GetChangeCost(weapon, crossesBoundary, isRemoval: true),
-                    refund = TraitCostUtility.GetChangeRefund(crossesBoundary, isRemoval: true),
+                    cost = ChangeCost(crossesBoundary, isRemoval: true),
+                    refund = ChangeRefund(crossesBoundary, isRemoval: true),
                 };
                 simulatedTraitCount--;
 
@@ -521,7 +562,7 @@ namespace PersonaWeaponsUnbound
                 && WeaponRegistry.IsPersonaWeapon(weapon.def)
                 && ConversionAvailable;
             bool startsAsBase = !WeaponRegistry.IsPersonaWeapon(weapon.def)
-                && PWU_Mod.Settings.allowDefConversion;
+                && AllowDefConversion;
             bool deferRename = (willBeBaseAfterRemovals || startsAsBase) && adds.Count > 0;
 
             string deferredName = null;
@@ -556,7 +597,7 @@ namespace PersonaWeaponsUnbound
             // memory-wipe gate below: a restyle only means something for a
             // persona final state (reverting to base has no comp to restyle).
             // Placement here (adjacent to rename) is mostly cosmetic — order
-            // barely matters because ConvertWeaponInPlace re-applies
+            // barely matters because CustomizationApplier re-applies
             // spec.vpweTexPaths on ANY def conversion regardless of which op
             // triggers it. Overall op order: removals → rename → restyle →
             // additions → memory wipe.
@@ -577,7 +618,7 @@ namespace PersonaWeaponsUnbound
                 {
                     type = OpType.AddTrait,
                     trait = trait,
-                    cost = TraitCostUtility.GetChangeCost(weapon, crossesBoundary, isRemoval: false),
+                    cost = ChangeCost(crossesBoundary, isRemoval: false),
                 };
                 simulatedTraitCount++;
 
