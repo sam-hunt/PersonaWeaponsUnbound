@@ -1,7 +1,7 @@
 # Glossary — PWU-specific terminology
 
 These per-language files (`Japanese.md`, `ChineseSimplified.md`,
-`Korean.md`, `German.md`, `Spanish.md`, `French.md`,
+`Korean.md`, `Spanish.md`, `French.md`,
 `PortugueseBrazilian.md`, `Russian.md`) hold everything about a language's
 translation that is specific to Persona Weapons Unbound: mod-coined terms
 (the bladelink-customization research label, haul planner modes, kill
@@ -11,7 +11,7 @@ choices and their per-DLC trait divergence (Royalty's
 `Stat_ThingUniqueWeaponTrait_Label` vs the pawn-trait word — the answer
 differs by language and none of it is generic), the localized Workshop
 title (`PWU_SettingsCategory`), and worked phrasing decisions tied to
-specific `PWU_` strings (e.g. the German/Spanish/French/Portuguese
+specific `PWU_` strings (e.g. the Spanish/French/Portuguese
 grammar-workaround rewrites forced by case/gender/contraction rules on
 `PWU_RequiresWorkbench`, `PWU_RequiresMinimumQuality`, and friends).
 

@@ -86,7 +86,7 @@ strings were rewritten for exactly this during the 2026-07-29 run:
 | pawn / colonist | personagem / colono | peão, boneco | Core Keyed uses personagem (9×); `Colonist` = colono |
 | Empire (faction) | Império Fragmentado | Império alone | Royalty `Empire.label` |
 | Empire traders | comerciantes imperiais | comerciantes do Império | Royalty `Orbital_Empire.label` = comerciante imperial |
-| freewielder (trait label) | Vínculo livre | portador livre, sem vínculo | Royalty `NeverBond.label` — note it is **capitalized** in vanilla, unlike de/fr where trait labels are lowercase |
+| freewielder (trait label) | Vínculo livre | portador livre, sem vínculo | Royalty `NeverBond.label` — note it is **capitalized** in vanilla, unlike fr where trait labels are lowercase |
 | stopping power / burst count / burst speed | Poder de parada / Contagem de tiros por disparo / Taxa de disparo | | Core `StoppingPower`, `BurstShotCount`, `BurstShotFireRate` |
 | armor penetration / damage / accuracy | Penetração de Armadura / Dano / Precisão | | Core `ArmorPenetration`, `Damage`, `Accuracy` |
 | gizmo button | botão de comando | gizmo | no vanilla pt-BR `Gizmo*` key exists; `GameplayTips.RightClickGizmos` establishes "botões no menu de ordens" |
