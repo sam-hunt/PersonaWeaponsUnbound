@@ -88,8 +88,8 @@ Persona weapons' base variants aren't craftable in vanilla. With Bladelink Custo
 | Product     | Ingredients                                    |
 | ----------- | ---------------------------------------------- |
 | Monosword   | 140 plasteel, 4 advanced components            |
-| Plasmasword | 100 plasteel, 6 advanced components            |
-| Zeushammer  | 80 plasteel, 20 uranium, 8 advanced components |
+| Plasmasword | 120 plasteel, 5 advanced components            |
+| Zeushammer  | 70 plasteel, 30 uranium, 6 advanced components |
 
 Craft the base weapon, then install a persona core through customization — a fully in-colony path to a bespoke persona weapon.
 

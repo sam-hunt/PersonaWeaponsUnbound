@@ -66,7 +66,9 @@ notes for the shim or flow edit this repo owes before continuing.
   is NOT such an exception: it is that language's localized Steam Workshop
   title and must equal the title line (line 1) of
   `.steamworkshop/Description/<Language>.txt` (see CLAUDE.md's localization
-  note and `.steamworkshop/README.md`'s title convention).
+  note and `.steamworkshop/README.md`'s title convention). German has no
+  Workshop page, so its value has no title line to match and no `German.txt`
+  is ever created.
 
 ## This mod's grounding domain
 
