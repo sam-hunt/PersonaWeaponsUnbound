@@ -6,7 +6,7 @@
   <modVersion>1.4.3</modVersion>
   <description>Customize the persona weapons from Royalty at a fabrication bench. Colonists can add and remove traits, rename a weapon, wipe its bond or its memory of kills, and give an ordinary monosword, plasmasword or zeushammer a persona by installing a persona core.
 
-Customizing a weapon requires a research project unlocked by an Empire techprint, and each change costs advanced components. The mod also adds recipes for crafting monoswords, plasmaswords and zeushammers. The costs and requirements can be adjusted in the mod options.</description>
+Customizing a weapon requires a research project unlocked by an Empire techprint. Trait changes and memory wipes cost advanced components. The mod also adds recipes for crafting monoswords, plasmaswords and zeushammers. The costs and requirements can be adjusted in the mod options.</description>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
