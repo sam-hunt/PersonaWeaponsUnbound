@@ -3,7 +3,7 @@
   <name>Persona Weapons Unbound</name>
   <author>Sam Hunt</author>
   <packageId>shunter.personaweaponsunbound</packageId>
-  <modVersion>1.4.3</modVersion>
+  <modVersion>1.5.0</modVersion>
   <description>Customize the persona weapons from Royalty at a fabrication bench. Colonists can add and remove traits, rename a weapon, wipe its bond or its memory of kills, and give an ordinary monosword, plasmasword or zeushammer a persona by installing a persona core.
 
 Customizing a weapon requires a research project unlocked by an Empire techprint. Trait changes and memory wipes cost advanced components. The mod also adds recipes for crafting monoswords, plasmaswords and zeushammers. The costs and requirements can be adjusted in the mod options.</description>

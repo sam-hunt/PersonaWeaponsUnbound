@@ -7,11 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Entries are short one-liners ready to paste as Steam Workshop change notes: what changed for the player, no rationale, no def names, no sub-bullets. -->
 
-## [Unreleased]
+## [1.5.0] - 2026-12-26
 
 ### Added
 
 - Every setting's tooltip now shows its default.
+- Dev mode: a free, instant customize button in god mode.
 
 ### Changed
 
@@ -19,12 +20,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Settings that need another mod now show locked with the requirement named, where they used to be hidden.
 - Mod settings rows are indented under their headings and evenly spaced.
 - Customization dialog buttons now use the game's own translations.
+- The Customize persona button on weapons is now delivered more efficiently.
 
 ### Fixed
 
 - Confirm stays disabled until something has actually changed.
 - Weapons in outfit stands, transporters and other containers you own now count as discovered.
 - Resetting a relic's customization no longer changes the name shown.
+- Grammar and wording corrections in all nine translations.
 
 ## [1.4.3] - 2026-12-11
 
@@ -137,6 +140,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - VEF recipe-inheritance benches (e.g. VFE's compact fabrication bench) are recognized as customization benches automatically
 - Deep Vanilla Persona Weapons Expanded / Vanilla Expanded Framework integration: preserves composed weapon skins across persona conversion and dialog previews, adds a Texture tab to PWU's customization dialog for editing appearance parts directly (suppressing VEF's redundant float-menu entry), and links cross-mod persona weapons to their base by reused art when defName conventions don't match
 
+[1.5.0]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.5.0
 [1.4.3]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.4.3
 [1.4.2]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.4.2
 [1.4.1]: https://github.com/sam-hunt/PersonaWeaponsUnbound/releases/tag/v1.4.1
